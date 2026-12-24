@@ -1,4 +1,5 @@
 import { css } from 'styled-components';
+import { Theme } from '@gympass/yoga/Theme';
 import {
   margin,
   marginTop,
@@ -24,7 +25,6 @@ import {
   minHeight,
   spacing,
 } from './spacing';
-import { Theme } from '@gympass/yoga/Theme';
 
 const spacingTokens = {
   zero: 0,

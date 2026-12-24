@@ -1,4 +1,5 @@
 import { css } from 'styled-components';
+import { Theme } from '@gympass/yoga/Theme';
 import {
   fontSize,
   fontWeight,
@@ -10,7 +11,6 @@ import {
 } from './typography';
 
 import { fontWeight as fontWeightAndroid } from '../font-weight/fontWeight.android';
-import { Theme } from '@gympass/yoga/Theme';
 
 const baseFont = {
   family: 'Rubik',

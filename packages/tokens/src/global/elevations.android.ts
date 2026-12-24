@@ -7,7 +7,7 @@ export const elevationSizes = {
   large: 12,
 } as const;
 
-const elevations = {...Object.values(elevationSizes), ...elevationSizes};
+const elevations = { ...Object.values(elevationSizes), ...elevationSizes };
 
 export type ElevationSizes = Partial<typeof elevations>;
 

@@ -1,4 +1,5 @@
-const toUnit = (unit = 'px') =>
+const toUnit =
+  (unit = 'px') =>
   (value: string | number) =>
     Number(value) && value !== 0 ? `${value}${unit}` : value;
 

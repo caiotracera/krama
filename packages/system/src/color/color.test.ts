@@ -1,6 +1,6 @@
 import { css } from 'styled-components';
-import { backgroundColor } from './color';
 import { Theme } from '@gympass/yoga/Theme';
+import { backgroundColor } from './color';
 
 const colorsTheme = {
   vibin: '#D8385E',

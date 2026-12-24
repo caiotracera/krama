@@ -1,4 +1,4 @@
-function hexToRgb(hex: string = '', opacity: number = 1): string {
+function hexToRgb(hex = '', opacity = 1): string {
   const h = hex.replace('#', '');
 
   const shortened = h.length === 3;
@@ -6,8 +6,8 @@ function hexToRgb(hex: string = '', opacity: number = 1): string {
   const bIndex = shortened ? 2 : 4;
 
   const parse = (from: number) => {
-    return (parseInt(h.slice(from, from + step).repeat(shortened ? 2 : 1), 16));
-  }
+    return parseInt(h.slice(from, from + step).repeat(shortened ? 2 : 1), 16);
+  };
 
   const r = parse(0);
   const g = parse(step);

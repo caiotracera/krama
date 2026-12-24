@@ -1,4 +1,5 @@
 import { css } from 'styled-components';
+import { Theme } from '@gympass/yoga/Theme';
 import {
   border,
   borderTop,
@@ -21,7 +22,6 @@ import {
   borderBottomLeftRadius,
   borderBottomRightRadius,
 } from './border';
-import { Theme } from '@gympass/yoga/Theme';
 
 const colors = {
   vibin: '#D8385E',

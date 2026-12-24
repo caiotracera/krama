@@ -13,7 +13,7 @@ import type {
   Layout,
   Overflows,
   Spacing,
-  Typography
+  Typography,
 } from './index';
 
 export type SystemProps = {
@@ -23,7 +23,6 @@ export type SystemProps = {
   fill?: string;
   children?: React.ReactNode;
 } & Borders &
-
   Colors &
   Elevations &
   Flex &
@@ -45,7 +44,11 @@ export interface GeneratorProps {
   props: SystemProps & { theme?: { yoga: Theme } };
   prop: SystemKeys | SystemKeys[];
   cssProperty: string | string[];
-  getter?: ((componentProps: SystemValues) => DesignTokens) | (() => DesignTokens) | (() => object) | (() => SystemProps);
+  getter?:
+    | ((componentProps: SystemValues) => DesignTokens)
+    | (() => DesignTokens)
+    | (() => object)
+    | (() => SystemProps);
   transform?: (value: string | number) => void;
 }
 

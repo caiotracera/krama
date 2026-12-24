@@ -1,6 +1,7 @@
 import { BreakpointsKey } from '@gympass/yoga-tokens';
 
 import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
+
 export type Width = BreakpointsKey | BreakpointsKey[];
 
 export type Media = {
@@ -10,7 +11,7 @@ export type Media = {
 export type Matcher = (
   width: Width,
   isNot?: boolean,
-  range?: 'min' | 'max'
+  range?: 'min' | 'max',
 ) => Match;
 
 export type Hide = {
