@@ -2,6 +2,7 @@
   "scripts": {
     "clean": "lerna clean -y && rm -rf .nx packages/*/dist && yarn --cwd packages/doc gatsby clean",
     "typecheck": "tsc --noEmit",
+    "verify": "yarn -s lint:all && yarn -s typecheck && yarn -s test --changedSince=origin/master --silent",
     "test": "NODE_ENV=test jest --config=./jest/config/config.js",
     "test:coverage": "NODE_ENV=test jest --config=./jest/config/config.js --coverage --ci",
     "pretest": "lerna run prebuild --ignore=@gympass/yoga-doc",

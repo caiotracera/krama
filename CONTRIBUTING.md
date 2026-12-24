@@ -61,12 +61,10 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
 
 1. Create a descriptive branch from `master` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
 2. Write commit messages following [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat:`, `fix:`, `chore:`, `docs:`).
-3. Verify linting, tests, and package builds locally before pushing (see [README.md](README.md#local-development) for the full list of root scripts, or pass a path to `yarn test` such as `yarn test packages/yoga/src/Button` for targeted runs):
+3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
 
    ```bash
-   yarn lint:all
-   yarn test
-   yarn build:packages
+   yarn verify
    ```
 
 4. Push your branch and open a pull request against `master` on [`caiotracera/yoga`](https://github.com/caiotracera/yoga/pulls):

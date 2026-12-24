@@ -1,7 +1,7 @@
 const fs = require('fs');
 
 const editIndexFiles = (name, paths, platform) => {
-  const indexPath = `${paths.base}/index.js`;
+  const indexPath = `${paths.base}/index.ts`;
   const indexNativePath = `${paths.base}/index.native.js`;
   const indexLabnativePath = `${paths.doc.native}/index.js`;
 
@@ -25,7 +25,7 @@ const editIndexFiles = (name, paths, platform) => {
     .forEach(({ path, content }) => {
       const newContent = content
         .replace(/(import.*;\n$)/m, `$1import ${name} from './${name}';\n`)
-        .replace(/};$/m, `  ${name},\n };`);
+        .replace(/};$/m, `  ${name},\n};`);
 
       fs.writeFileSync(path, newContent, () => {});
     });

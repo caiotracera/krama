@@ -7,13 +7,13 @@ import { ThemeProvider, ${name} } from '../..';
 
 describe('<${name} />', () => {
   it('should match snapshot', () => {
-    const { container } = render(
+    const { ${type === 'native' ? 'toJSON' : 'container'} } = render(
       <ThemeProvider>
         <${name} />
       </ThemeProvider>,
     );
 
-    expect(container).toMatchSnapshot();
+    expect(${type === 'native' ? 'toJSON()' : 'container'}).toMatchSnapshot();
   });
 });
 `;
