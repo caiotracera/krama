@@ -269,7 +269,7 @@ const ArrowIcon = styled(({ isOpen, selected, ...props }) => (
 
 const noop = () => {};
 
-/** Gympass Dropdown is a multiple choice type of menu. */
+/** Krama Dropdown is a multiple choice type of menu. */
 const Dropdown = React.forwardRef(
   (
     {

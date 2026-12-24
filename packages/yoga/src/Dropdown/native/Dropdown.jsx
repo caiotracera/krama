@@ -81,7 +81,7 @@ const Label = styled(Text.Body2)`
 const getSelectedOption = options =>
   options.find(item => item.selected === true);
 
-/** Gympass Dropdown is a multiple choice type of menu. */
+/** Krama Dropdown is a multiple choice type of menu. */
 const Dropdown = React.forwardRef(
   (
     {

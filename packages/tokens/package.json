@@ -1,13 +1,13 @@
 {
   "name": "@krama/tokens",
   "version": "3.9.0",
-  "description": "Gympass design tokens definitions",
+  "description": "Krama design tokens definitions",
   "keywords": [
-    "gympass",
+    "krama",
     "design",
     "tokens"
   ],
-  "homepage": "https://github.com/gympass/yoga",
+  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/tokens#readme",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "src/index.ts",
@@ -23,10 +23,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gympass/yoga.git"
+    "url": "git+https://github.com/caiotracera/yoga.git"
   },
   "bugs": {
-    "url": "https://github.com/gympass/yoga/issues"
+    "url": "https://github.com/caiotracera/yoga/issues"
   },
   "tsup": {
     "entry": [

@@ -1,7 +1,7 @@
 {
   "name": "@krama/ui",
   "version": "7.145.5",
-  "description": "Gympass component library",
+  "description": "Krama component library",
   "main": "./src",
   "types": "./src",
   "sideEffects": false,
@@ -15,20 +15,20 @@
     "postbuild": "cp -r ./src/Fonts ./dist/fonts"
   },
   "keywords": [
-    "Gympass",
+    "krama",
     "components",
     "styled-components",
     "react",
     "design-system"
   ],
-  "homepage": "https://github.com/gympass/yoga#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/yoga#readme",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gympass/yoga.git"
+    "url": "git+https://github.com/caiotracera/yoga.git"
   },
   "bugs": {
-    "url": "https://github.com/gympass/yoga/issues"
+    "url": "https://github.com/caiotracera/yoga/issues"
   },
   "dependencies": {
     "@krama/common": "^1.4.2",

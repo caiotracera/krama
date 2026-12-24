@@ -1,6 +1,6 @@
 ---
 name: add-component
-description: Add a new component to the Yoga library (web, native, or both). Use when asked to create, scaffold, or add a component in packages/yoga.
+description: Add a new component to the Krama library (web, native, or both). Use when asked to create, scaffold, or add a component in packages/yoga.
 ---
 
 # Add a component

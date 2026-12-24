@@ -6,24 +6,21 @@ import { version } from '@krama/ui/package.json';
 
 import { GlobalStyle, Home } from 'components';
 
-import Lotus from 'images/lotus.svg';
-import Gympass from 'images/gympass-logo.svg';
+import Mark from 'images/krama-mark.svg';
+import Wordmark from 'images/krama-wordmark.svg';
 
 import './styles.css';
 
-const YogaLogo = styled(Lotus)`
+const KramaMark = styled(Mark)`
   width: 78px;
-
-  path {
-    fill: ${theme.colors.primary};
-  }
+  height: auto;
 
   @media (max-width: 900px) {
     width: 50px;
   }
 `;
 
-const GympassLogo = styled(Gympass)`
+const KramaWordmark = styled(Wordmark)`
   path {
     fill: ${theme.colors.primary};
   }
@@ -85,9 +82,9 @@ const boxes = [
   },
 ];
 
-const metaTitle = 'Yoga • Design System';
+const metaTitle = 'Krama • Design System';
 const metaDescription =
-  'Yoga is a scientific system of practices made to help each one of us achieve our highest potential and experience.';
+  'Krama is Sanskrit for step-by-step progression. A React design system that grows one step at a time.';
 
 const HomePage = () => (
   <>
@@ -110,9 +107,9 @@ const HomePage = () => (
       <GlobalStyle />
       <Wrapper>
         <Home.Header>
-          <YogaLogo fill="#000" />
+          <KramaMark />
           <Version
-            href="https://github.com/gympass/yoga"
+            href="https://github.com/caiotracera/yoga"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -121,10 +118,10 @@ const HomePage = () => (
         </Home.Header>
         <Home.Description>
           <Home.Title>
-            Yoga is a scientific system of practices made to help each one of us
-            achieve our highest potential and experience.
+            Krama is Sanskrit for step-by-step progression. A React design
+            system that grows one step at a time.
           </Home.Title>
-          <GympassLogo />
+          <KramaWordmark />
         </Home.Description>
         <BoxWrapper>
           {boxes.map(({ title, description, href }, index) => (

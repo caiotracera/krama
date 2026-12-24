@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Yoga is a React and React Native design system, a Yarn v1 + Lerna + Nx monorepo. Active work targets the Web library; native packages stay in the repo but their modernization is deferred. Everything in docs, code comments, issues and commits is English.
+Krama is a React and React Native design system, a Yarn v1 + Lerna + Nx monorepo. Active work targets the Web library; native packages stay in the repo but their modernization is deferred. Everything in docs, code comments, issues and commits is English.
 
 ## Repo map
 

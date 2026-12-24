@@ -1,4 +1,4 @@
-# Yoga Illustrations
+# Krama Illustrations
 
 ## Instalation
 
@@ -22,4 +22,4 @@ import { Img2d11 } from '@krama/illustrations';
 export default () => <Img2d11 />;
 ```
 
-Here you can check an example in [web](https://gympass.github.io/yoga/components/illustrations#web) and [native](https://gympass.github.io/yoga/components/illustrations#native) platforms.
+You can check web and native examples in the [Krama docs](https://github.com/caiotracera/yoga/tree/master/packages/doc/content/components/illustrations).

@@ -48,7 +48,7 @@ const SnackbarContainer = styled.View`
 `;
 
 /**
- * Gympass `<Snackbar />` is the proper component to show alert messages.
+ * Krama `<Snackbar />` is the proper component to show alert messages.
  *
  * For web components, the `Snackbar` may have an icon, a custom action and a close button.
  *

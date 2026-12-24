@@ -1,4 +1,4 @@
-# Yoga Icons
+# Krama Icons
 
 <p style="float: left;">
   <img src="./src/svg/star.svg" alt="Star" title="Star" width="12"  />
@@ -34,4 +34,4 @@ import { Star } from '@krama/icons';
 export default () => <Star fill="#f01 />;
 ```
 
-Here you can check an example in [web](https://gympass.github.io/yoga/components/icons#web) and [native](https://gympass.github.io/yoga/components/icons#native) platforms.
+You can check web and native examples in the [Krama docs](https://github.com/caiotracera/yoga/tree/master/packages/doc/content/components/icons).
