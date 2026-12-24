@@ -1,5 +1,5 @@
 import styled, { css } from 'styled-components';
-import { backgroundColor } from '@gympass/yoga-system';
+import { backgroundColor } from '@krama/system';
 
 const StyledHeading = styled.header`
   ${({

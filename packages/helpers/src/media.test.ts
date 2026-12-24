@@ -1,9 +1,5 @@
 /* eslint-disable import/no-named-as-default-member */
-import {
-  breakpoints,
-  BREAKPOINTS_KEYS,
-  BreakpointsKey,
-} from '@gympass/yoga-tokens';
+import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@krama/tokens';
 
 import media, { matcher, not } from './media';
 import { Matcher } from './types';

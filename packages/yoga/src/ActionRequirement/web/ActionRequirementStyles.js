@@ -1,5 +1,5 @@
 import styled, { css } from 'styled-components';
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@krama/helpers';
 import Text from '../../Text';
 import Box from '../../Box';
 import Button from '../../Button';

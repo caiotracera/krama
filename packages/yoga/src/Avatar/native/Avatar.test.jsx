@@ -1,7 +1,7 @@
 import React from 'react';
 import { render } from '@testing-library/react-native';
 
-import { UserFilled } from '@gympass/yoga-icons';
+import { UserFilled } from '@krama/icons';
 import { ThemeProvider } from '../..';
 import Avatar from './Avatar';
 import Text from '../../Text';

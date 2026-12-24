@@ -1,6 +1,6 @@
 const labNative = name => `import React from 'react';
 import { View } from 'react-native';
-import { ${name} } from '@gympass/yoga';
+import { ${name} } from '@krama/ui';
 
 const ${name}Page = () => (
   <View>

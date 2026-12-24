@@ -2,9 +2,9 @@ import React from 'react';
 
 import styled from 'styled-components';
 
-import { Banner } from '@gympass/yoga';
+import { Banner } from '@krama/ui';
 
-import { AlertCircle, AlertTriangle, CheckedFull } from '@gympass/yoga-icons';
+import { AlertCircle, AlertTriangle, CheckedFull } from '@krama/icons';
 import { DocTitle } from '../components';
 
 const ScrollView = styled.ScrollView`

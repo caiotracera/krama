@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { render, fireEvent } from '@testing-library/react-native';
-import { Booking } from '@gympass/yoga-icons';
+import { Booking } from '@krama/icons';
 
 import ThemeProvider, { v3theme } from '../../Theme';
 import Button from '..';

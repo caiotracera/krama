@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react-native';
-import { MapPin, ChevronDown } from '@gympass/yoga-icons';
+import { MapPin, ChevronDown } from '@krama/icons';
 
 import { ThemeProvider, Chips } from '../..';
 

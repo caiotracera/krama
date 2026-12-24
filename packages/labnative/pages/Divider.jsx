@@ -1,5 +1,5 @@
 import React from 'react';
-import { Divider, Text, Box } from '@gympass/yoga';
+import { Divider, Text, Box } from '@krama/ui';
 
 const DividerPage = () => (
   <Box

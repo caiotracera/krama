@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react';
-import { Dumbbell, User, Star } from '@gympass/yoga-icons';
+import { Dumbbell, User, Star } from '@krama/icons';
 import { Text, ThemeProvider } from '../..';
 import ActionRequirement from './ActionRequirement';
 

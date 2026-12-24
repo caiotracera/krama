@@ -2,7 +2,7 @@
 import React, { useState, useRef } from 'react';
 import styled, { withTheme } from 'styled-components';
 import { number, func, shape, bool } from 'prop-types';
-import { StarFilled } from '@gympass/yoga-icons';
+import { StarFilled } from '@krama/icons';
 
 import { max as maxPropType } from '../../shared';
 

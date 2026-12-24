@@ -1,5 +1,5 @@
 import React, { forwardRef } from 'react';
-import { UserFilled } from '@gympass/yoga-icons';
+import { UserFilled } from '@krama/icons';
 
 import Avatar from './Avatar';
 

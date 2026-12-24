@@ -1,7 +1,7 @@
 import { bool } from 'prop-types';
 import styled from 'styled-components';
-import tokens from '@gympass/yoga-tokens';
-import { media } from '@gympass/yoga-helpers';
+import tokens from '@krama/tokens';
+import { media } from '@krama/helpers';
 
 const { breakpoints } = tokens;
 

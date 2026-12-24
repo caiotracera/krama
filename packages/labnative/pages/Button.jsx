@@ -1,14 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Button, theme } from '@gympass/yoga';
-import {
-  Booking,
-  Edit,
-  Add,
-  Check,
-  ChevronLeft,
-  Close,
-} from '@gympass/yoga-icons';
+import { Button, theme } from '@krama/ui';
+import { Booking, Edit, Add, Check, ChevronLeft, Close } from '@krama/icons';
 
 import { DocTitle } from '../components';
 

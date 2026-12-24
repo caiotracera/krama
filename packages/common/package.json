@@ -1,5 +1,5 @@
 {
-  "name": "@gympass/yoga-common",
+  "name": "@krama/common",
   "version": "1.4.2",
   "description": "Shared resources between packages",
   "homepage": "https://github.com/gympass/yoga",

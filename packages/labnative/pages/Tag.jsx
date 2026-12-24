@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Tag } from '@gympass/yoga';
-import { Building } from '@gympass/yoga-icons';
+import { Tag } from '@krama/ui';
+import { Building } from '@krama/icons';
 
 import { DocTitle } from '../components';
 

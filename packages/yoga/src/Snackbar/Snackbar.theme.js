@@ -1,4 +1,4 @@
-import { CheckedFull, AlertTriangle, Info } from '@gympass/yoga-icons';
+import { CheckedFull, AlertTriangle, Info } from '@krama/icons';
 
 const Snackbar = ({ colors, elevations, radii, spacing }) => ({
   border: {

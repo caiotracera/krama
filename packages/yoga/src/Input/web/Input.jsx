@@ -10,7 +10,7 @@ import {
   oneOfType,
   node,
 } from 'prop-types';
-import { Close } from '@gympass/yoga-icons';
+import { Close } from '@krama/icons';
 
 import { theme } from '../../Theme';
 import Field from './Field';

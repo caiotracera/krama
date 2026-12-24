@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ScrollView } from 'react-native';
-import { Input } from '@gympass/yoga';
+import { Input } from '@krama/ui';
 
 const InputPage = () => {
   const [defaultValue, setDefaultValue] = useState('');

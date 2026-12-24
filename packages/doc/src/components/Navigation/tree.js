@@ -1,4 +1,4 @@
-import { merge } from '@gympass/yoga-common';
+import { merge } from '@krama/common';
 
 const createObjectNesting = (routes, { title, url, linkable, order, open }) => {
   const newObj = {};

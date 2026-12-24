@@ -1,7 +1,7 @@
 /* eslint-disable no-undef, no-alert */
 import React from 'react';
-import { Card, PlanCard, EventCard, GymCard, Icon } from '@gympass/yoga';
-import { Dumbbell, Star, User, Checkin } from '@gympass/yoga-icons';
+import { Card, PlanCard, EventCard, GymCard, Icon } from '@krama/ui';
+import { Dumbbell, Star, User, Checkin } from '@krama/icons';
 import { Text, View } from 'react-native';
 import { ScrollView } from 'react-native-gesture-handler';
 

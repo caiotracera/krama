@@ -2,7 +2,7 @@ import { checkPropTypes, oneOf } from 'prop-types';
 import React, { useEffect, useState } from 'react';
 import { Animated, Easing } from 'react-native';
 import styled from 'styled-components';
-import { margins, widths, heights } from '@gympass/yoga-system';
+import { margins, widths, heights } from '@krama/system';
 
 const StyledSkeleton = styled.View`
   display: flex;

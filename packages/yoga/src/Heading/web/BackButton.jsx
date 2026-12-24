@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
 import PropTypes from 'prop-types';
-import { ArrowLeft } from '@gympass/yoga-icons';
+import { ArrowLeft } from '@krama/icons';
 import Button from '../../Button';
 import Box from '../../Box';
 import Icon from '../../Icon';

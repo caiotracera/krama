@@ -1,6 +1,6 @@
 import React from 'react';
 import { ScrollView } from 'react-native';
-import { Progress } from '@gympass/yoga';
+import { Progress } from '@krama/ui';
 
 const ProgressPage = () => (
   <ScrollView

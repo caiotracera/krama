@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@krama/helpers';
 
 type BottomItemsStyledProps = React.HTMLAttributes<HTMLUListElement> & {
   $zIndex?: number;

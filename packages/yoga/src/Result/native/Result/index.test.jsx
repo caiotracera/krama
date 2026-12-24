@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react-native';
-import { BuildingFilled } from '@gympass/yoga-icons';
+import { BuildingFilled } from '@krama/icons';
 
 import { ThemeProvider } from '../../..';
 import Result from '.';

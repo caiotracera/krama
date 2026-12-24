@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react';
-import tokens from '@gympass/yoga-tokens';
+import tokens from '@krama/tokens';
 import theme from '../../theme';
 
 import GlobalStyle from './GlobalStyle';

@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { Theme } from '@gympass/yoga/Theme';
+import { Theme } from '@krama/ui/Theme';
 import {
   border,
   borderTop,

@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme, css } from 'styled-components';
 import { shape, string } from 'prop-types';
-import { Time } from '@gympass/yoga-icons';
+import { Time } from '@krama/icons';
 
 import Card from '../Card';
 import { TextRenderer, Text } from '../../../Text/web/Text';

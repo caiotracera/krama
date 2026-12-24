@@ -1,4 +1,4 @@
-import { BreakpointsKey } from '@gympass/yoga-tokens';
+import { BreakpointsKey } from '@krama/tokens';
 
 import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 

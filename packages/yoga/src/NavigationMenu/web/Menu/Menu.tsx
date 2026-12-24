@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
-import { ChevronDown } from '@gympass/yoga-icons';
+import { ChevronDown } from '@krama/icons';
 import Text from '../../../Text';
 import Icon from '../../../Icon';
 

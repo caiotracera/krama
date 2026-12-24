@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react';
-import { Star, MapPin } from '@gympass/yoga-icons';
+import { Star, MapPin } from '@krama/icons';
 import { ThemeProvider, Button, Icon } from '../../..';
 import PlanCard from '.';
 

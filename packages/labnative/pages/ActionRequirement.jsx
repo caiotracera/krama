@@ -1,8 +1,8 @@
 import React from 'react';
 import { View } from 'react-native';
-import { ActionRequirement, Box, Checkbox, Text } from '@gympass/yoga';
-import { Img2d01 } from '@gympass/yoga-illustrations';
-import { Dumbbell, User, Star } from '@gympass/yoga-icons';
+import { ActionRequirement, Box, Checkbox, Text } from '@krama/ui';
+import { Img2d01 } from '@krama/illustrations';
+import { Dumbbell, User, Star } from '@krama/icons';
 
 function handleGetCheckableContent() {
   return (

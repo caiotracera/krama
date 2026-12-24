@@ -10,7 +10,7 @@ import {
   bool,
   oneOfType,
 } from 'prop-types';
-import { ChevronDown } from '@gympass/yoga-icons';
+import { ChevronDown } from '@krama/icons';
 
 import Helper from '../../Input/web/Helper';
 

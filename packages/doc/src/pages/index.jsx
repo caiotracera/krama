@@ -1,8 +1,8 @@
 import React from 'react';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
-import { ThemeProvider, theme } from '@gympass/yoga';
-import { version } from '@gympass/yoga/package.json';
+import { ThemeProvider, theme } from '@krama/ui';
+import { version } from '@krama/ui/package.json';
 
 import { GlobalStyle, Home } from 'components';
 

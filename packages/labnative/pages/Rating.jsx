@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import { Rating } from '@gympass/yoga';
+import { Rating } from '@krama/ui';
 import {
   CompassFilled,
   DislikeFilled,
@@ -9,7 +9,7 @@ import {
   PlayFilled,
   SmartphoneFilled,
   UserFilled,
-} from '@gympass/yoga-icons';
+} from '@krama/icons';
 
 import { DocTitle } from '../components';
 

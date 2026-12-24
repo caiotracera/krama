@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
 import { node, number, arrayOf, bool, func, oneOfType } from 'prop-types';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 
 import { theme } from '../../Theme';
 import Icon from '../../Icon';
@@ -188,7 +188,7 @@ Chips.propTypes = {
   counter: number,
   /** disable chip */
   disabled: bool,
-  /** a list of max two icons from @gympass/yoga-icons package */
+  /** a list of max two icons from @krama/icons package */
   icons: arrayOf(oneOfType([node, func])),
   /** click event */
   onToggle: func,

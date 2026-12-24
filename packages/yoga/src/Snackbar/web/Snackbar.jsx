@@ -2,9 +2,9 @@ import React, { memo, useEffect, useRef } from 'react';
 import styled, { keyframes, withTheme } from 'styled-components';
 import { func, string, bool, number, oneOf } from 'prop-types';
 
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@krama/helpers';
 
-import { Close } from '@gympass/yoga-icons';
+import { Close } from '@krama/icons';
 
 import { theme } from '../../Theme';
 

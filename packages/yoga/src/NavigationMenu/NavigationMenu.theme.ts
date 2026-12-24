@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { merge } from '@gympass/yoga-common';
+import { merge } from '@krama/common';
 
 const sandy = '#F6EDDF';
 

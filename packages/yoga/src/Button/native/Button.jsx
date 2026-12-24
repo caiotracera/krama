@@ -177,7 +177,7 @@ Button.propTypes = {
   pressed: bool,
   inverted: bool,
   secondary: bool,
-  /** an Icon from yoga-icons package */
+  /** an Icon from @krama/icons package */
   icon: oneOfType([bool, func]),
 };
 

@@ -1,6 +1,6 @@
 import React, { forwardRef } from 'react';
 import styled from 'styled-components';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 import { bool } from 'prop-types';
 
 import Button from './Button';

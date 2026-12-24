@@ -4,11 +4,11 @@ import styled from 'styled-components';
 import MDXRenderer from 'gatsby-plugin-mdx/mdx-renderer';
 import { MDXProvider } from '@mdx-js/react';
 
-import * as components from '@gympass/yoga';
-import * as icons from '@gympass/yoga-icons';
-import * as illustrations from '@gympass/yoga-illustrations';
-import * as helpers from '@gympass/yoga-helpers';
-import * as system from '@gympass/yoga-system';
+import * as components from '@krama/ui';
+import * as icons from '@krama/icons';
+import * as illustrations from '@krama/illustrations';
+import * as helpers from '@krama/helpers';
+import * as system from '@krama/system';
 
 import {
   CodeBlock,

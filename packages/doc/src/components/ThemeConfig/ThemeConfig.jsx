@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { themes } from '@gympass/yoga';
+import { themes } from '@krama/ui';
 import { string, func } from 'prop-types';
 
 import { Dropdown } from '..';

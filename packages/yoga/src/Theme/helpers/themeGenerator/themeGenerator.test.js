@@ -1,4 +1,4 @@
-import * as tokens from '@gympass/yoga-tokens';
+import * as tokens from '@krama/tokens';
 import createTheme from './index';
 
 describe('given theme generator:createTheme()', () => {

@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
-import { Box } from '@gympass/yoga';
+import { Box } from '@krama/ui';
 
 export const Wrapper = styled.div`
   display: flex;

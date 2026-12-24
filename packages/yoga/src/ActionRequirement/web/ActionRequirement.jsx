@@ -1,7 +1,7 @@
 import React from 'react';
 import { arrayOf, bool, node, oneOfType, string, number } from 'prop-types';
 import styled from 'styled-components';
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@krama/helpers';
 import {
   Actions,
   Title,

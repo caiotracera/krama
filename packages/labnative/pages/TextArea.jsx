@@ -1,6 +1,6 @@
 import React from 'react';
 import { ScrollView } from 'react-native';
-import { TextArea } from '@gympass/yoga';
+import { TextArea } from '@krama/ui';
 
 const TextAreaPage = () => (
   <ScrollView

@@ -1,4 +1,4 @@
-import { breakpoints, BreakpointsType } from '@gympass/yoga-tokens';
+import { breakpoints, BreakpointsType } from '@krama/tokens';
 
 import { css } from 'styled-components';
 

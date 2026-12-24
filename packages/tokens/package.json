@@ -1,5 +1,5 @@
 {
-  "name": "@gympass/yoga-tokens",
+  "name": "@krama/tokens",
   "version": "3.9.0",
   "description": "Gympass design tokens definitions",
   "keywords": [
@@ -19,7 +19,7 @@
     "prebuild": "rm -rf ./dist"
   },
   "dependencies": {
-    "@gympass/yoga-common": "^1.4.2"
+    "@krama/common": "^1.4.2"
   },
   "repository": {
     "type": "git",

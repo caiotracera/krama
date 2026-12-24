@@ -1,4 +1,4 @@
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 
 const CheckboxSwitch = ({
   colors,

@@ -3,7 +3,7 @@ import { render, fireEvent } from '@testing-library/react-native';
 
 import * as RN from 'react-native';
 
-import { CheckedFull } from '@gympass/yoga-icons';
+import { CheckedFull } from '@krama/icons';
 import { ThemeProvider, Snackbar } from '../..';
 import Button from '../../Button';
 

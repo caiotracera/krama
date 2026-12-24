@@ -1,6 +1,6 @@
 import React from 'react';
 import { Alert } from 'react-native';
-import { Text, List } from '@gympass/yoga';
+import { Text, List } from '@krama/ui';
 
 const listItemData = [
   { key: 'Devin' },

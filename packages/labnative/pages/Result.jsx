@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Result, Avatar } from '@gympass/yoga';
+import { Result, Avatar } from '@krama/ui';
 import {
   BuildingFilled,
   Youtube,
@@ -8,7 +8,7 @@ import {
   SmartphoneFilled,
   HomeFilled,
   Accessibility,
-} from '@gympass/yoga-icons';
+} from '@krama/icons';
 import avatar from '../assets/images/avatarIcons/avatar.png';
 import classAvatar from '../assets/images/avatarIcons/class.png';
 import { DocTitle } from '../components';

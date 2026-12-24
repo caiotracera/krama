@@ -1,6 +1,6 @@
 import React from 'react';
 import { View } from 'react-native';
-import { Dropdown } from '@gympass/yoga';
+import { Dropdown } from '@krama/ui';
 
 import { DocTitle } from '../components';
 

@@ -1,11 +1,11 @@
 import React, { forwardRef } from 'react';
-import { BuildingFilled } from '@gympass/yoga-icons';
+import { BuildingFilled } from '@krama/icons';
 import { string, func, number } from 'prop-types';
 import { ImagePropTypes } from 'deprecated-react-native-prop-types';
 import { Image } from 'react-native';
 
 import styled from 'styled-components';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 import Box from '../../Box';
 import Icon from '../../Icon';
 

@@ -1,4 +1,4 @@
-import { colors } from '@gympass/yoga-tokens';
+import { colors } from '@krama/tokens';
 
 type ColorsValues = typeof colors | string;
 

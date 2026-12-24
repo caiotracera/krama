@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 
 import Button from './Button';
 

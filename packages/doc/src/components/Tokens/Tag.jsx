@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@krama/common';
 
 const Tag = styled.span`
   ${({

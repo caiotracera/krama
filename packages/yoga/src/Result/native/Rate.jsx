@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { string } from 'prop-types';
-import { StarFilled } from '@gympass/yoga-icons';
+import { StarFilled } from '@krama/icons';
 import Icon from '../../Icon';
 import Text from '../../Text';
 

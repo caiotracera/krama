@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
 import { ScrollView } from 'react-native';
-import { Slider } from '@gympass/yoga';
+import { Slider } from '@krama/ui';
 
 import { DocTitle } from '../components';
 

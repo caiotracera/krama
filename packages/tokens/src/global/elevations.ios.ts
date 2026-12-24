@@ -1,4 +1,4 @@
-import { elevate } from '@gympass/yoga-common';
+import { elevate } from '@krama/common';
 import colors from './colors';
 
 const elevateOptions = {

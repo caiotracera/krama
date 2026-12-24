@@ -1,6 +1,6 @@
 import React from 'react';
 import { withTheme } from 'styled-components';
-import { Box } from '@gympass/yoga';
+import { Box } from '@krama/ui';
 
 import { Table } from './Breakpoints';
 

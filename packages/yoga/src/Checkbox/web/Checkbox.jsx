@@ -1,8 +1,8 @@
 import React, { useEffect, useRef } from 'react';
 import { bool, string, shape, oneOfType, node } from 'prop-types';
 import styled, { withTheme } from 'styled-components';
-import { hexToRgb } from '@gympass/yoga-common';
-import { Check, Rectangle } from '@gympass/yoga-icons';
+import { hexToRgb } from '@krama/common';
+import { Check, Rectangle } from '@krama/icons';
 
 import { useId } from '../../hooks';
 import { HiddenInput } from '../../shared';

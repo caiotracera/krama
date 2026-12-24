@@ -1,6 +1,6 @@
 import React from 'react';
 import { View } from 'react-native';
-import { Skeleton } from '@gympass/yoga';
+import { Skeleton } from '@krama/ui';
 
 function SkeletonPage() {
   return (

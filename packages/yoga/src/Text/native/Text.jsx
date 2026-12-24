@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { oneOf, bool } from 'prop-types';
-import { newSystem } from '@gympass/yoga-system';
+import { newSystem } from '@krama/system';
 import textStyle from '../textStyle';
 import { deprecated } from '../../shared';
 

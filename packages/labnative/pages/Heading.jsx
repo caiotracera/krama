@@ -1,6 +1,6 @@
 import React from 'react';
 import { View } from 'react-native';
-import { Heading } from '@gympass/yoga';
+import { Heading } from '@krama/ui';
 
 const HeadingPage = () => (
   <View>

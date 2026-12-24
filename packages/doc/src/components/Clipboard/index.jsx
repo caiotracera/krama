@@ -1,9 +1,9 @@
 /* eslint-disable no-undef */
 import React, { useState, useRef } from 'react';
-import { Button, Box } from '@gympass/yoga';
+import { Button, Box } from '@krama/ui';
 import { string } from 'prop-types';
 
-import { CheckedFull, Copy } from '@gympass/yoga-icons/src';
+import { CheckedFull, Copy } from '@krama/icons/src';
 
 const Clipboard = ({ copyText }) => {
   const [isCopied, setIsCopied] = useState(false);

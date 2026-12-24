@@ -10,7 +10,7 @@ import {
   oneOfType,
 } from 'prop-types';
 import { TouchableWithoutFeedback, View } from 'react-native';
-import { ChevronDown } from '@gympass/yoga-icons';
+import { ChevronDown } from '@krama/icons';
 
 import Options from './Options';
 import Backdrop from './Backdrop';

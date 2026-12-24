@@ -1,9 +1,9 @@
 import React from 'react';
 import { node, bool, oneOf } from 'prop-types';
-import yogaPkg from '@gympass/yoga/package.json';
-import iconsPkg from '@gympass/yoga-icons/package.json';
-import illustrationsPkg from '@gympass/yoga-illustrations/package.json';
-import systemPkg from '@gympass/yoga-system/package.json';
+import yogaPkg from '@krama/ui/package.json';
+import iconsPkg from '@krama/icons/package.json';
+import illustrationsPkg from '@krama/illustrations/package.json';
+import systemPkg from '@krama/system/package.json';
 
 import CodeBlockContext from './CodeBlockContext';
 import { ReactLive, PrismHighlight, SnackEmbed } from '.';
@@ -20,7 +20,7 @@ import {
 const buildImportString = (code, modules) => {
   const findComponents = /(?:<|: |{)(\w*)(?=\s*?\/?>*)/gm;
   const findStyledComponents = /styled\(\w*/gm;
-  const sortModules = /(@gympass\/yoga*)/gm;
+  const sortModules = /@krama\//;
   const imports = [];
   const foundComponents = code.match(findComponents) || [];
   const foundStyledComponents = code.match(findStyledComponents) || [];
@@ -59,12 +59,12 @@ const buildImportString = (code, modules) => {
 };
 
 const packages = [
-  { name: YogaIcons, path: '@gympass/yoga-icons' },
-  { name: YogaHelpers, path: '@gympass/yoga-helpers' },
-  { name: YogaComponents, path: '@gympass/yoga' },
-  { name: YogaSystem, path: '@gympass/yoga-system' },
+  { name: YogaIcons, path: '@krama/icons' },
+  { name: YogaHelpers, path: '@krama/helpers' },
+  { name: YogaComponents, path: '@krama/ui' },
+  { name: YogaSystem, path: '@krama/system' },
   { name: NativeComponents, path: 'react-native' },
-  { name: YogaIllustrations, path: '@gympass/yoga-illustrations' },
+  { name: YogaIllustrations, path: '@krama/illustrations' },
 ];
 
 const peerDependencies = Object.keys({
