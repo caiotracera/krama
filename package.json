@@ -63,7 +63,7 @@
     "babel-plugin-module-resolver": "^3.2.0",
     "commander": "^11.0.0",
     "core-js": "^2.6.5",
-    "esbuild": "^0.18.2",
+    "esbuild": "^0.25.0",
     "esbuild-plugin-replace": "^1.4.0",
     "fs-extra": "^11.2.0",
     "glob": "^10.3.12",
