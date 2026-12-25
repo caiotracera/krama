@@ -1,0 +1,36 @@
+/* The font of the v3 theme, from the repository instead of Google Fonts. */
+@font-face {
+  font-family: Inter;
+  font-weight: 300;
+  src: url("../src/Fonts/Inter-300.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 400;
+  src: url("../src/Fonts/Inter.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 500;
+  src: url("../src/Fonts/Inter-500.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 600;
+  src: url("../src/Fonts/Inter-600.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 700;
+  src: url("../src/Fonts/Inter-700.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 800;
+  src: url("../src/Fonts/Inter-800.ttf");
+}
+@font-face {
+  font-family: Inter;
+  font-weight: 900;
+  src: url("../src/Fonts/Inter-900.ttf");
+}

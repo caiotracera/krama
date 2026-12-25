@@ -79,3 +79,6 @@ build
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Output of yarn test:visual
+packages/yoga/visual/.output

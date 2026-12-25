@@ -1,0 +1,28 @@
+{
+  "Default": {
+    "svg-img-alt (serious)": 4
+  },
+  "Focus": {},
+  "Hover": {},
+  "Icon": {},
+  "Link": {
+    "color-contrast (serious)": 2,
+    "svg-img-alt (serious)": 4
+  },
+  "LinkHover": {
+    "color-contrast (serious)": 1
+  },
+  "Loading": {
+    "svg-img-alt (serious)": 1
+  },
+  "Outline": {
+    "svg-img-alt (serious)": 4
+  },
+  "OutlineHover": {},
+  "Text": {
+    "svg-img-alt (serious)": 4
+  },
+  "TextHover": {
+    "color-contrast (serious)": 1
+  }
+}
