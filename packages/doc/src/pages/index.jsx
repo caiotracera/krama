@@ -88,7 +88,7 @@ const HomePage = () => (
       <link
         rel="icon"
         type="image/png"
-        href="/yoga/favicon.png"
+        href="/krama/favicon.png"
         sizes="32x32"
       />
       <title>{metaTitle}</title>
@@ -105,7 +105,7 @@ const HomePage = () => (
         <Home.Header>
           <KramaMark />
           <Version
-            href="https://github.com/caiotracera/yoga"
+            href="https://github.com/caiotracera/krama"
             rel="noopener noreferrer"
             target="_blank"
           >

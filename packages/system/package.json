@@ -7,7 +7,7 @@
     "react",
     "krama"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/system#readme",
+  "homepage": "https://github.com/caiotracera/krama/tree/main/packages/system#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
@@ -17,7 +17,7 @@
   "types": "./src",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/caiotracera/yoga.git"
+    "url": "git+https://github.com/caiotracera/krama.git"
   },
   "scripts": {
     "build": "yarn build:types && yarn build:cjs && yarn build:esm",
@@ -28,7 +28,7 @@
     "prepack": "node ../../scripts/prepare-publish.js"
   },
   "bugs": {
-    "url": "https://github.com/caiotracera/yoga/issues"
+    "url": "https://github.com/caiotracera/krama/issues"
   },
   "dependencies": {
     "@kramaui/tokens": "^3.9.0",

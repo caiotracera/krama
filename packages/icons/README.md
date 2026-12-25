@@ -34,4 +34,4 @@ import { Star } from '@kramaui/icons';
 export default () => <Star fill="#f01 />;
 ```
 
-You can check web and native examples in the [Krama docs](https://github.com/caiotracera/yoga/tree/main/packages/doc/content/components/icons).
+You can check web and native examples in the [Krama docs](https://github.com/caiotracera/krama/tree/main/packages/doc/content/components/icons).

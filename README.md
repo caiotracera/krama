@@ -24,7 +24,7 @@ Krama is a Web-first revival of the MIT-licensed Yoga design system by Gympass, 
 
 ## Web-first roadmap
 
-Work is tracked in [GitHub milestones](https://github.com/caiotracera/yoga/milestones) across four phases:
+Work is tracked in [GitHub milestones](https://github.com/caiotracera/krama/milestones) across four phases:
 
 1. **Phase 1: stabilize vital signs (done).** Legacy company tooling and polyfills are gone, builds and Jest are reliable, `yarn typecheck` passes, and the Node, Yarn and Prettier setup is standardized.
 2. **Phase 2: Web DX, CI, and Krama identity (in progress).** The packages, documentation and default `Header` logo are now Krama, `yarn verify` runs the main checks locally, and CI runs only the checks and builds a change needs. The documentation build also writes `llms.txt` and a markdown copy of each page. Published packages point to their build output, and Web work no longer installs the React Native dependencies.
@@ -58,7 +58,7 @@ Common root commands:
 ## Contributing and issues
 
 - Read [CONTRIBUTING.md](CONTRIBUTING.md) for full local setup, testing, and pull request steps.
-- Track active work or report bugs in [GitHub issues](https://github.com/caiotracera/yoga/issues).
+- Track active work or report bugs in [GitHub issues](https://github.com/caiotracera/krama/issues).
 
 ## License
 

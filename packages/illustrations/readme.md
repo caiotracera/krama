@@ -22,4 +22,4 @@ import { Img2d11 } from '@kramaui/illustrations';
 export default () => <Img2d11 />;
 ```
 
-You can check web and native examples in the [Krama docs](https://github.com/caiotracera/yoga/tree/main/packages/doc/content/components/illustrations).
+You can check web and native examples in the [Krama docs](https://github.com/caiotracera/krama/tree/main/packages/doc/content/components/illustrations).
