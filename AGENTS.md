@@ -32,6 +32,7 @@ Run from the repo root.
 yarn verify                                  # definition of done, see below
 yarn lint:all                                # ESLint over packages (js, jsx, ts, tsx)
 yarn typecheck                               # tsc --noEmit
+yarn typecheck:dist                          # typecheck the built types, after build:packages
 yarn test packages/yoga/src/Tag              # tests for one path
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
 yarn pack:packages                           # build and pack what npm would get, into .packs/
@@ -51,6 +52,7 @@ CI runs the same lint and typecheck, the full test suite, and the builds your fi
 
 - Web/native split. A component folder has `index.js` (web) and `index.native.js` (native) entry points, plus `web/` and `native/` folders with the implementation and a test each. Never import across the split.
 - Each component has a `<Name>.theme.js` beside its folder entry and must be registered in `packages/yoga/src/Theme/theme/componentThemes.js`.
+- The public types of a web component are written by hand in `index.d.ts`, beside its `index.js`, because TypeScript cannot infer them from `propTypes`. Change both together: `packages/yoga/src/types.test.jsx` compares them. Usage examples are in `packages/yoga/type-tests`.
 - Components are exported from `packages/yoga/src/index.ts` (web) and `index.native.js` (native).
 - Tests use Testing Library and snapshots. Update snapshots only when the visual change is intended.
 - Prettier: single quotes, trailing commas, no parens on single-arg arrows. Do not reformat unrelated code.

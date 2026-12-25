@@ -59,6 +59,8 @@ jobs:
       - uses: ./.github/actions/setup
       - name: Build packages
         run: yarn build:packages
+      - name: Typecheck the published types
+        run: yarn typecheck:dist
 
   build_docs:
     needs: changes

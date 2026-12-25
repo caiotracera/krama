@@ -1,5 +1,4 @@
 import React from 'react';
-import YogaIcon from '../../../Icon';
 
 import * as Styles from './styles';
 
@@ -7,7 +6,7 @@ type ItemProps = {
   active?: boolean;
   children?: React.ReactNode;
   expanded?: boolean;
-  icon?: React.ReactElement<typeof YogaIcon>;
+  icon?: React.ReactElement;
   label: string;
   responsive?: boolean;
   tag?: string;

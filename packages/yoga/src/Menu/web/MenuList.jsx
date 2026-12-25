@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 import styled from 'styled-components';
 import { Content as MenuListRoot, Portal } from '@radix-ui/react-dropdown-menu';
-import { node, number, oneOf, string } from 'prop-types';
+import { node, number, oneOf, oneOfType, string } from 'prop-types';
 
 import Box from '../../Box';
 
@@ -79,7 +79,7 @@ MenuList.propTypes = {
   sideOffset: number,
 
   /** Add z-index value to Menu.List. Set to 'auto' by default */
-  zIndex: string || number,
+  zIndex: oneOfType([string, number]),
 };
 
 MenuList.displayName = 'Menu.List';

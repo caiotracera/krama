@@ -3,6 +3,7 @@ import styled, { css } from 'styled-components';
 import { Text } from '@kramaui/react';
 import Icon from '../../../Icon';
 import Box from '../../../Box';
+import type { IconType } from '../../../shared/types';
 
 const StyledText = styled(Text.SmallestException)`
   ${({
@@ -130,7 +131,7 @@ const StyledTextContainer = styled(Box)`
 
 type BottomItemProps = {
   active?: boolean;
-  icon?: React.ReactNode;
+  icon?: IconType;
   label: string;
   wrapper: React.FunctionComponent<any>;
 };
@@ -145,7 +146,7 @@ const BottomItem = ({
     <StyledItem isActive={active}>
       <Wrapper>
         <StyledTextContainer>
-          <Icon as={icon} />
+          <Icon as={icon as IconType} />
 
           <StyledText>{label}</StyledText>
         </StyledTextContainer>

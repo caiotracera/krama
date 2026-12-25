@@ -40,7 +40,7 @@ const StyledItems = styled.ul`
 
 type BottomItemsProps = Omit<BottomItemsStyledProps, '$zIndex'> & {
   children: React.ReactNode;
-  zIndex: number;
+  zIndex?: number;
 };
 
 const BottomItems = ({ children, ...containerProps }: BottomItemsProps) => {
