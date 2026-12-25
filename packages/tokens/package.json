@@ -7,7 +7,7 @@
     "design",
     "tokens"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/tokens#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/tokens#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",

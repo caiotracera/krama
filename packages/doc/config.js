@@ -8,7 +8,7 @@ const config = {
     description: 'Documentation',
     github: {
       componentsPath:
-        'https://github.com/caiotracera/yoga/blob/master/packages/yoga/src/',
+        'https://github.com/caiotracera/yoga/blob/main/packages/yoga/src/',
     },
   },
 };

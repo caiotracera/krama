@@ -22,7 +22,7 @@
     "react",
     "design-system"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/yoga#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/yoga#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",

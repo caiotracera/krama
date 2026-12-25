@@ -7,7 +7,7 @@
     "react",
     "krama"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/system#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/system#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",

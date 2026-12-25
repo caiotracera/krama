@@ -4,7 +4,7 @@
     "install:native": "yarn --cwd packages/labnative --ignore-scripts --frozen-lockfile",
     "typecheck": "tsc --noEmit",
     "typecheck:dist": "tsc -p packages/yoga/type-tests",
-    "verify": "yarn -s lint:all && yarn -s typecheck && yarn -s test --changedSince=origin/master --silent",
+    "verify": "yarn -s lint:all && yarn -s typecheck && yarn -s test --changedSince=origin/main --silent",
     "test": "NODE_ENV=test jest --config=./jest/config/config.js",
     "test:coverage": "NODE_ENV=test jest --config=./jest/config/config.js --coverage --ci",
     "pretest": "lerna run prebuild --ignore=@kramaui/doc",

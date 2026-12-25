@@ -3,14 +3,14 @@ name: Yoga
 on:
   pull_request:
   push:
-    branches: [master]
+    branches: [main]
 
 permissions:
   contents: read
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  # A new push replaces the running checks of a pull request, never of master.
+  # A new push replaces the running checks of a pull request, never of main.
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # The branch rules require every job below. A job skipped by its `if` counts as

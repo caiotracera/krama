@@ -65,7 +65,7 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
 
 ## Verification and pull requests
 
-1. Create a descriptive branch from `master` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
+1. Create a descriptive branch from `main` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
 2. Write commit messages following [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat:`, `fix:`, `chore:`, `docs:`).
 3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. It skips the native tests unless you ran `yarn install:native`. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
 
@@ -73,7 +73,7 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
    yarn verify
    ```
 
-4. Push your branch and open a pull request against `master` on [`caiotracera/yoga`](https://github.com/caiotracera/yoga/pulls):
+4. Push your branch and open a pull request against `main` on [`caiotracera/yoga`](https://github.com/caiotracera/yoga/pulls):
    - Fill in the pull request template, and link any related issue (for example, `Closes #2`).
    - Attach screenshots or recordings for visual changes.
    - Wait for GitHub Actions checks to pass before merging.

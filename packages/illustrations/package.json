@@ -7,7 +7,7 @@
     "illustrations",
     "react"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/illustrations#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/illustrations#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",

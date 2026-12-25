@@ -7,7 +7,7 @@
     "icon",
     "react"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/icons#readme",
+  "homepage": "https://github.com/caiotracera/yoga/tree/main/packages/icons#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
