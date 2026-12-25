@@ -5,8 +5,8 @@
   "buildCommand": "yarn build",
   "ignoreCommand": "bash scripts/skip-deploy.sh",
   "redirects": [
-    { "source": "/components", "destination": "/components/getting-started" },
-    { "source": "/guidelines", "destination": "/guidelines/tokens/borders" },
-    { "source": "/system", "destination": "/system/getting-started" }
+    { "source": "/components/", "destination": "/components/getting-started/" },
+    { "source": "/guidelines/", "destination": "/guidelines/tokens/borders/" },
+    { "source": "/system/", "destination": "/system/getting-started/" }
   ]
 }
