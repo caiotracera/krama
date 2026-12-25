@@ -1,0 +1,5 @@
+{
+  "title": "Button",
+  "defaultOpen": true,
+  "pages": ["default", "outline", "text", "link", "icon"]
+}

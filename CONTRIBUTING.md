@@ -73,6 +73,15 @@ yarn dev:web
 
 This starts the Gatsby development server for `packages/doc` and opens it in your browser.
 
+A Next.js site in `packages/docs` will replace it. It has its own dependencies:
+
+```bash
+yarn install:docs
+yarn dev:docs
+```
+
+Then open <http://localhost:3000>. Pull requests that change components or documentation also get a preview deployment on Vercel.
+
 ## Verification and pull requests
 
 1. Create a descriptive branch from `main` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).

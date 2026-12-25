@@ -34,6 +34,12 @@
       "groupName": "runtime dependencies"
     },
     {
+      "description": "Dependencies of the documentation site: one pull request a week.",
+      "matchFileNames": ["packages/docs/**"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "documentation site"
+    },
+    {
       "description": "A new browser or new axe rules can change the baseline of the visual tests, so they get their own pull request.",
       "matchPackageNames": ["@playwright/test", "axe-core"],
       "groupName": "visual tests"
@@ -56,7 +62,8 @@
       "enabled": false
     },
     {
-      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two.",
+      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two. The new site has its own.",
+      "matchFileNames": ["!packages/docs/**"],
       "matchPackageNames": ["react-dom", "sharp"],
       "enabled": false
     }

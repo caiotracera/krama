@@ -1,0 +1,100 @@
+---
+title: Button.Text
+description: Button text looks and behavior
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+#### Primary
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Text>Find an activity</Button.Text>
+</Box>
+```
+
+#### Secondary
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Text secondary>Find an activity</Button.Text>
+</Box>
+```
+
+#### As an anchor
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Text href="https://example.com" target="blank">
+    Find an activity (external link)
+  </Button.Text>
+</Box>
+```
+
+#### With icon
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Text icon={Booking}>Find an activity</Button.Text>
+  <Button.Text icon={Booking} secondary>
+    Find an activity
+  </Button.Text>
+</Box>
+```
+
+#### Inverted
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%" bg="stamina" padding="medium">
+  <Button.Text inverted>Find an activity</Button.Text>
+</Box>
+```
+
+#### Disabled
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Text disabled>Find an activity</Button.Text>
+</Box>
+```
+
+### Props
+
+<PropsTable component="Button" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Button />` component implements all our design guidelines such as default spacings, borders and color palette tokens.
+You can use all different compounds like `<Button.Outline />` and `<Button />` combining with their props such as `small` or `inverted` so the button become the desired variation.
+
+### Usage
+
+#### Default
+
+```jsx
+<>
+  <Button.Text>Find an activity</Button.Text>
+  <Button.Text secondary>Find an activity</Button.Text>
+</>
+```
+
+#### With icon
+
+```jsx
+<Button.Text icon={Booking}>Find an activity</Button.Text>
+```
+
+### Props
+
+<PropsTable component="Button" platform="native" />
+
+</Platform>
+</Platforms>

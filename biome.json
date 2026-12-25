@@ -42,6 +42,14 @@
   },
   "overrides": [
     {
+      "includes": ["packages/docs/**"],
+      "javascript": {
+        "jsxRuntime": "transparent",
+        "globals": ["LayoutProps", "PageProps", "RouteContext"]
+      },
+      "css": { "parser": { "tailwindDirectives": true } }
+    },
+    {
       "includes": ["packages/*/src/**", "!packages/doc/**", "!**/*.test.*"],
       "linter": {
         "rules": {

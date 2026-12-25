@@ -1,0 +1,78 @@
+---
+title: Button.Link
+description: Button Link looks and behavior
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Primary
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Link>Find an activity</Button.Link>
+</Box>
+```
+
+### Secondary
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Link secondary>Find an activity</Button.Link>
+</Box>
+```
+
+### As an anchor
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Link href="https://example.com" target="blank">
+    Find an activity (external link)
+  </Button.Link>
+</Box>
+```
+
+### With icon
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Link icon={Booking}>
+    Find an activity
+  </Button.Link>
+  <Button.Link secondary icon={Booking}>
+    Find an activity
+  </Button.Link>
+</Box>
+```
+
+### Disabled
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button.Link disabled>Find an activity</Button.Link>
+</Box>
+```
+
+### Props
+
+<PropsTable component="Button.Link" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+```jsx
+<Button.Link>Find an activity</Button.Link>
+```
+
+### Props
+
+<PropsTable component="Button.Link" platform="native" />
+
+</Platform>
+</Platforms>
