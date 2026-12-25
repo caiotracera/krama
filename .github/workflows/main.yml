@@ -89,3 +89,12 @@ jobs:
         env:
           # In CI each Gatsby process waits up to a minute to send telemetry.
           GATSBY_TELEMETRY_DISABLED: 1
+      # The Next.js site that will replace the one above, see issue 58.
+      - name: Install the dependencies of the new docs site
+        if: ${{ !cancelled() }}
+        run: yarn install:docs
+      - name: Build and typecheck the new docs site
+        if: ${{ !cancelled() }}
+        run: yarn build:docs
+        env:
+          NEXT_TELEMETRY_DISABLED: 1

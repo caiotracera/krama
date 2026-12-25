@@ -1,0 +1,124 @@
+---
+title: Getting started
+description: Install Krama and wrap your app in its theme
+---
+
+Krama follows design guidelines specification, we developed a React and React Native UI library that contains a set of high quality components that defines our interfaces.
+
+An important note is that the **styled-components** is a peerDependency [see why](https://styled-components.com/docs/faqs#i-am-a-library-author-should-i-bundle-styledcomponents-with-my-library), if you dont have styled-components installed you'll [need to install](https://styled-components.com/docs/basics#installation).
+
+## Installing
+
+In order to install our design-system just run:
+
+```bash
+yarn add @kramaui/react
+
+# or
+
+npm install @kramaui/react
+```
+
+## Usage
+
+An important point in using it is that your whole application must be wrapped in our `ThemeProvider` component:
+
+```jsx
+import { ThemeProvider, Button } from '@kramaui/react';
+
+const App = () => (
+  <ThemeProvider>
+    <Button>Find an activity</Button>
+  </ThemeProvider>
+);
+```
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Adding the Krama fonts to your project
+
+Make sure to import and use `FontLoader` inside `ThemeProvider`.
+
+```jsx
+import { ThemeProvider, Button, FontLoader } from '@kramaui/react';
+
+const App = () => (
+  <ThemeProvider>
+    <FontLoader />
+    <Button>Find an activity</Button>
+  </ThemeProvider>
+);
+```
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Peer dependencies
+
+⚠️ Depending on your package manager and its version, it is possible that it automatically install these `peerDependencies`, making step unnecessary.
+
+In order to have Krama working in your application, you'll need some peer dependencies:
+
+[@react-native-picker](https://github.com/react-native-picker/picker): Used in our mobile version of the Dropdown component
+
+[react-native-svg](https://github.com/react-native-svg/react-native-svg): Used for our Icons.
+
+[@ptomasroos/react-native-multi-slider](https://github.com/ptomasroos/react-native-multi-slider): Used in our Slider component
+
+[deprecated-react-native-prop-types](https://github.com/facebook/react-native-deprecated-modules): Used to describe the image props of our Avatar and Card components
+
+```bash
+yarn add @react-native-picker/picker react-native-svg @ptomasroos/react-native-multi-slider@^2.1.1 deprecated-react-native-prop-types@^2.3.0
+```
+
+### Adding the Krama fonts to your project
+
+Both iOS and Android come with their own set of platform fonts but all Krama
+components needs its own font family based on font design token.
+
+#### React Native > 0.60
+
+Edit or create the file `react-native.config.js` in your project's root to be as
+follows:
+
+```js
+module.exports = {
+  project: {
+    ios: {},
+    android: {},
+  },
+  assets: ['./node_modules/@kramaui/react/fonts'],
+};
+```
+
+and run the command below:
+
+```bash
+react-native link
+```
+
+#### React Native < 0.60
+
+Add the following lines in your `package.json`:
+
+```json
+"rnpm": {
+  "assets": [
+    "./node_modules/@kramaui/react/fonts"
+  ]
+}
+```
+
+and run the command below:
+
+```bash
+react-native link
+```
+
+</Platform>
+</Platforms>

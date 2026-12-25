@@ -34,6 +34,12 @@
       "groupName": "runtime dependencies"
     },
     {
+      "description": "Dependencies of the documentation site: one pull request a week.",
+      "matchFileNames": ["packages/docs/**"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "documentation site"
+    },
+    {
       "description": "GitHub Actions: one pull request a week, major versions included.",
       "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
@@ -51,7 +57,8 @@
       "enabled": false
     },
     {
-      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two.",
+      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two. The new site has its own.",
+      "matchFileNames": ["!packages/docs/**"],
       "matchPackageNames": ["react-dom", "sharp"],
       "enabled": false
     }
