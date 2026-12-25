@@ -12,7 +12,8 @@
     "build:esm": "tsup src src/**/web !src/**/*.md !src/Fonts !**/*.test.* !**/*.test.jsx.snap !**/*.test.tsx.snap --format=esm --legacy-output",
     "build:native": "tsup src src/**/native !src/**/*.md !src/Fonts !**/*.test.* !**/*.test.jsx.snap !**/*.test.tsx.snap --outDir dist/cjs --format=cjs",
     "prebuild": "rm -rf ./dist",
-    "postbuild": "cp -r ./src/Fonts ./dist/fonts"
+    "postbuild": "cp -r ./src/Fonts ./dist/fonts",
+    "prepack": "node ../../scripts/prepare-publish.js"
   },
   "keywords": [
     "krama",
@@ -23,6 +24,10 @@
   ],
   "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/yoga#readme",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/caiotracera/yoga.git"
@@ -60,8 +65,20 @@
     "@kramaui/icons": "^1.28.0",
     "@react-native-picker/picker": "^2.4.9",
     "react": ">=16",
+    "react-dom": ">=16",
     "react-native": "0.72.3",
     "styled-components": "^4.4.0"
+  },
+  "peerDependenciesMeta": {
+    "@react-native-picker/picker": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    }
   },
   "tsup": {
     "entry": [

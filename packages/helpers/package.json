@@ -11,19 +11,30 @@
   "author": "ggdaltoso <ggdaltoso@gmail.com>",
   "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/helpers#readme",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
   "main": "src/index.ts",
   "types": "src/index.ts",
+  "devDependencies": {
+    "styled-components": "^4.4.0"
+  },
+  "peerDependencies": {
+    "styled-components": "^4.4.0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/caiotracera/yoga.git"
   },
   "scripts": {
     "build": "yarn build:types && yarn build:cjs && yarn build:esm",
-    "build:cjs": "tsup src !src/types.ts --outDir dist/cjs --format=cjs",
-    "build:esm": "tsup src !src/types.ts --format=esm --legacy-output",
+    "build:cjs": "tsup src !src/types.ts !src/**/*.test.ts --outDir dist/cjs --format=cjs",
+    "build:esm": "tsup src !src/types.ts !src/**/*.test.ts --format=esm --legacy-output",
     "build:types": "tsup --outDir dist/typings --dts-only",
     "prebuild": "rm -rf ./dist",
-    "test": "NODE_ENV=test jest --config=../../jest/config/helpers.js"
+    "test": "NODE_ENV=test jest --config=../../jest/config/helpers.js",
+    "prepack": "node ../../scripts/prepare-publish.js"
   },
   "bugs": {
     "url": "https://github.com/caiotracera/yoga/issues"

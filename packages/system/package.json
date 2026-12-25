@@ -9,6 +9,10 @@
   ],
   "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/system#readme",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
   "main": "./src",
   "types": "./src",
   "repository": {
@@ -20,7 +24,8 @@
     "build:types": "tsup --outDir dist/typings --dts-only",
     "build:cjs": "tsup --outDir dist/cjs --format=cjs",
     "build:esm": "tsup --format=esm --legacy-output",
-    "prebuild": "rm -rf ./dist"
+    "prebuild": "rm -rf ./dist",
+    "prepack": "node ../../scripts/prepare-publish.js"
   },
   "bugs": {
     "url": "https://github.com/caiotracera/yoga/issues"

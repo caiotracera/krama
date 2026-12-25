@@ -29,6 +29,7 @@
     "build:doc": "lerna run build --scope=@kramaui/doc --stream",
     "build:packages": "lerna run build --ignore=@kramaui/doc --stream",
     "build:system": "lerna run build --scope=@kramaui/system --stream",
+    "pack:packages": "lerna run prepack && rm -rf .packs && mkdir .packs && lerna exec --no-private -- npm pack ./dist --pack-destination ../../.packs",
     "build": "lerna run build --stream --parallel",
     "new": "node ./scripts/cli/index.js"
   },

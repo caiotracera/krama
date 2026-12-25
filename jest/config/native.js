@@ -22,6 +22,7 @@ module.exports = {
   transformIgnorePatterns: [
     '/node_modules/(?!@react-native-picker/picker|@ptomasroos/react-native-multi-slider|react-native|@react-native).+\\.js$',
   ],
+  modulePathIgnorePatterns: ['<rootDir>/packages/[^/]+/dist/'],
   testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   rootDir: '../../',
 };
