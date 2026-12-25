@@ -64,7 +64,9 @@ const generator = ({
     return css(computedCSS);
   }
 
-  return css({ [cssProperty]: transformedValue } as CSSObject | TemplateStringsArray);
+  return css({ [cssProperty]: transformedValue } as
+    | CSSObject
+    | TemplateStringsArray);
 };
 
 const compose =

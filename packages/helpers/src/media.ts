@@ -1,4 +1,8 @@
-import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@gympass/yoga-tokens';
+import {
+  breakpoints,
+  BREAKPOINTS_KEYS,
+  BreakpointsKey,
+} from '@gympass/yoga-tokens';
 
 import { css } from 'styled-components';
 
@@ -18,7 +22,7 @@ const getRange = (width: Width, range: 'min' | 'max') => {
 
       const {
         [min]: { width: minBreakpoint },
-        [max]: { width: maxBreakpoint }
+        [max]: { width: maxBreakpoint },
       } = breakpoints;
 
       return `(min-width: ${minBreakpoint}px) and (max-width: ${maxBreakpoint}px)`;
@@ -44,7 +48,7 @@ export const matcher: Matcher =
     `;
   };
 
-availableBreakpoints.forEach((breakpoint) => {
+availableBreakpoints.forEach(breakpoint => {
   media[breakpoint] = matcher(breakpoint);
   media.not[breakpoint] = matcher(breakpoint, true);
 });

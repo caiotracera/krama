@@ -1,5 +1,5 @@
 export interface TransitionProps {
-  duration: number [];
+  duration: number[];
   timing: number[][];
 }
 

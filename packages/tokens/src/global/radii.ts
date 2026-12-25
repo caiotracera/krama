@@ -6,7 +6,7 @@ const radiiSizes = {
   circle: 9999,
 } as const;
 
-const radii = {...Object.values(radiiSizes), ...radiiSizes};
+const radii = { ...Object.values(radiiSizes), ...radiiSizes };
 
 export type Radii = Partial<typeof radii>;
 

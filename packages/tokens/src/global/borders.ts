@@ -4,7 +4,7 @@ const borderSizes = {
   medium: 2,
 } as const;
 
-const border = {...Object.values(borderSizes), ...borderSizes};
+const border = { ...Object.values(borderSizes), ...borderSizes };
 
 export type BorderSizes = Partial<typeof border>;
 

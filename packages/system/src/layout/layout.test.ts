@@ -1,4 +1,5 @@
 import { css } from 'styled-components';
+import { Theme } from '@gympass/yoga/Theme';
 import {
   display,
   positions,
@@ -9,7 +10,6 @@ import {
   left,
   zIndex,
 } from './layout';
-import { Theme } from '@gympass/yoga/Theme';
 
 const spacing = {
   zero: 0,

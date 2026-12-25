@@ -66,7 +66,7 @@ function Actions({ actions, sideOffset, zIndex }: ActionsProps) {
       </MenuAction>
 
       {/* ponytail: MenuList is untyped JS (props inferred as {}); type it with JSDoc/TS when Menu migrates. */}
-      {/* @ts-expect-error */}
+      {/* @ts-expect-error -- see note above */}
       <MenuList side="right" sideOffset={sideOffset} zIndex={`${zIndex ?? 2}`}>
         {actions.map(({ id, label, onClick }) => (
           <MenuItem key={id} onClick={onClick}>

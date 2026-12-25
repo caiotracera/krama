@@ -1,5 +1,9 @@
 /* eslint-disable import/no-named-as-default-member */
-import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@gympass/yoga-tokens';
+import {
+  breakpoints,
+  BREAKPOINTS_KEYS,
+  BreakpointsKey,
+} from '@gympass/yoga-tokens';
 
 import media, { matcher, not } from './media';
 import { Matcher } from './types';
@@ -34,7 +38,9 @@ describe('media', () => {
         padding: 10px;
       `;
 
-    expect(formatCss(notStyle)).toBe(expectedStyle(breakpoint as BreakpointsKey, true));
+    expect(formatCss(notStyle)).toBe(
+      expectedStyle(breakpoint as BreakpointsKey, true),
+    );
   });
 
   describe('max', () => {
@@ -43,7 +49,9 @@ describe('media', () => {
         padding: 10px;
         `;
 
-      expect(formatCss(style)).toBe(expectedStyle(breakpoint as BreakpointsKey, false, 'max'));
+      expect(formatCss(style)).toBe(
+        expectedStyle(breakpoint as BreakpointsKey, false, 'max'),
+      );
     });
 
     it.each(Object.keys(breakpoints))(".not.max('%s')", breakpoint => {
@@ -51,7 +59,9 @@ describe('media', () => {
         padding: 10px;
         `;
 
-      expect(formatCss(style)).toBe(expectedStyle(breakpoint as BreakpointsKey, true, 'max'));
+      expect(formatCss(style)).toBe(
+        expectedStyle(breakpoint as BreakpointsKey, true, 'max'),
+      );
     });
   });
 
@@ -74,15 +84,22 @@ describe('media', () => {
         padding: 10px;
         `;
 
-      expect(formatCss(style)).toBe(expectedStyle([min as BreakpointsKey, max as BreakpointsKey], false));
+      expect(formatCss(style)).toBe(
+        expectedStyle([min as BreakpointsKey, max as BreakpointsKey], false),
+      );
     });
 
     it.each(comparisons)(".not.between('%s', '%s')", (min, max) => {
-      const style = media.not.between(min as BreakpointsKey, max as BreakpointsKey)`
+      const style = media.not.between(
+        min as BreakpointsKey,
+        max as BreakpointsKey,
+      )`
         padding: 10px;
         `;
 
-      expect(formatCss(style)).toBe(expectedStyle([min as BreakpointsKey, max as BreakpointsKey], true));
+      expect(formatCss(style)).toBe(
+        expectedStyle([min as BreakpointsKey, max as BreakpointsKey], true),
+      );
     });
   });
 });

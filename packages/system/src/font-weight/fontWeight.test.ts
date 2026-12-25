@@ -1,6 +1,6 @@
 import { css } from 'styled-components';
-import { fontWeight as androidFontWeight } from './fontWeight.android';
 import { Theme } from '@gympass/yoga/Theme';
+import { fontWeight as androidFontWeight } from './fontWeight.android';
 
 describe('Android', () => {
   const fontWeights = {

@@ -29,4 +29,8 @@ type TextTransform = {
   tt?: string;
 };
 
-export type Typography = Color & FontSize & LineHeight & TextAlign & TextTransform;
+export type Typography = Color &
+  FontSize &
+  LineHeight &
+  TextAlign &
+  TextTransform;

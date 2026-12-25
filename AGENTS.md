@@ -28,7 +28,7 @@ Run from the repo root.
 
 ```bash
 yarn verify                                  # definition of done, see below
-yarn lint:all                                # ESLint over packages (js, jsx only)
+yarn lint:all                                # ESLint over packages (js, jsx, ts, tsx)
 yarn typecheck                               # tsc --noEmit
 yarn test packages/yoga/src/Tag              # tests for one path
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
@@ -42,7 +42,7 @@ yarn dev:web                                 # Gatsby dev server for the docs
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/master`. Any lint, type or test error makes it exit non-zero.
 
-Known gap: lint skips `.ts` and `.tsx` files, so type errors are caught by `typecheck` but style errors in TypeScript are not.
+CI runs the same lint and typecheck on every pull request.
 
 ## Conventions the linter does not enforce
 

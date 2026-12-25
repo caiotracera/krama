@@ -35,6 +35,26 @@ module.exports = {
     ],
     'import/no-named-as-default': 0,
   },
+  overrides: [
+    {
+      files: ['*.ts', '*.tsx'],
+      parser: '@typescript-eslint/parser',
+      plugins: ['@typescript-eslint'],
+      extends: ['plugin:@typescript-eslint/recommended'],
+      rules: {
+        // TypeScript checks these; the base rules misfire on types.
+        'no-undef': 'off',
+        'no-unused-vars': 'off',
+        '@typescript-eslint/no-unused-vars': 'error',
+        'no-use-before-define': 'off',
+        '@typescript-eslint/no-use-before-define': 'error',
+        'no-shadow': 'off',
+        '@typescript-eslint/no-shadow': 'error',
+        'react/prop-types': 'off',
+        'react/jsx-filename-extension': [2, { extensions: ['.jsx', '.tsx'] }],
+      },
+    },
+  ],
   globals: {
     window: true,
     fetch: false,

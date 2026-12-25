@@ -1,4 +1,5 @@
 import { css } from 'styled-components';
+import { Theme } from '@gympass/yoga/Theme';
 import {
   flex,
   flexBasis,
@@ -16,7 +17,6 @@ import {
   flexes,
   gap,
 } from './flex';
-import { Theme } from '@gympass/yoga/Theme';
 
 const spacing = {
   zero: 0,

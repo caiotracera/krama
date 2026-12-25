@@ -13,7 +13,7 @@ const spacingSizes = {
   xhuge: 80,
 } as const;
 
-const spacing = {...Object.values(spacingSizes), ...spacingSizes};
+const spacing = { ...Object.values(spacingSizes), ...spacingSizes };
 
 export type SpacingSizes = Partial<typeof spacing>;
 

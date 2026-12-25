@@ -1,6 +1,6 @@
 import { css } from 'styled-components';
-import { toPx } from '../unit';
 import get from 'lodash.get';
+import { toPx } from '../unit';
 import translate from './translate';
 
 const allowedSpacing = {
@@ -153,7 +153,7 @@ function apply(yoga, variant: string, key: Prop, value: string) {
 export function newSystem(props: Record<string, any>) {
   const keys = Object.keys(props);
 
-  let innerCss = {};
+  const innerCss = {};
 
   for (let x = 0; x < keys.length; x++) {
     const key = keys[x];
@@ -179,7 +179,7 @@ export function newSystem(props: Record<string, any>) {
     }
   }
 
-  if (Object.keys(innerCss).length === 0) return;
+  if (Object.keys(innerCss).length === 0) return undefined;
 
   return css({ ...innerCss });
 }
