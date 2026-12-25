@@ -1,6 +1,6 @@
 # AGENTS.md (docs site)
 
-Adds to the root `AGENTS.md`. The site is Gatsby 2 with MDX 1, and `packages/site` will replace it, so keep changes to its setup small.
+Adds to the root `AGENTS.md`. The site is Gatsby 2 with MDX 1, and `packages/docs` will replace it, so keep changes to its setup small.
 
 - A page is an `.mdx` file in `content/` with a `title`. Files without front matter, such as `chips-web.mdx`, are fragments imported by a page.
 - Component pages need `metaDescription`, a `<Tab>` for each platform they support, and a `<PropsTable component="..." platform="web|native" />`. The table is read from the component's `propTypes`, `defaultProps` and prop comments, so fix wrong props there.

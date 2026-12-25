@@ -42,7 +42,7 @@
   },
   "overrides": [
     {
-      "includes": ["packages/site/**"],
+      "includes": ["packages/docs/**"],
       "javascript": {
         "jsxRuntime": "transparent",
         "globals": ["LayoutProps", "PageProps", "RouteContext"]

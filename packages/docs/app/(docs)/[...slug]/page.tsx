@@ -34,7 +34,7 @@ export default async function Page(props: Props) {
         <MarkdownCopyButton markdownUrl={markdown} />
         <ViewOptionsPopover
           markdownUrl={markdown}
-          githubUrl={`${repositoryUrl}/blob/main/packages/site/content/${page.path}`}
+          githubUrl={`${repositoryUrl}/blob/main/packages/docs/content/${page.path}`}
         />
       </div>
       <DocsBody>

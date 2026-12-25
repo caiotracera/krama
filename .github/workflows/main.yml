@@ -92,9 +92,9 @@ jobs:
       # The Next.js site that will replace the one above, see issue 58.
       - name: Install the dependencies of the new docs site
         if: ${{ !cancelled() }}
-        run: yarn install:site
+        run: yarn install:docs
       - name: Build and typecheck the new docs site
         if: ${{ !cancelled() }}
-        run: yarn build:site
+        run: yarn build:docs
         env:
           NEXT_TELEMETRY_DISABLED: 1

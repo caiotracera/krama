@@ -35,7 +35,7 @@
     },
     {
       "description": "Dependencies of the documentation site: one pull request a week.",
-      "matchFileNames": ["packages/site/**"],
+      "matchFileNames": ["packages/docs/**"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "documentation site"
     },
@@ -58,7 +58,7 @@
     },
     {
       "description": "The Gatsby 2 site in packages/doc fixes the versions of these two. The new site has its own.",
-      "matchFileNames": ["!packages/site/**"],
+      "matchFileNames": ["!packages/docs/**"],
       "matchPackageNames": ["react-dom", "sharp"],
       "enabled": false
     }
