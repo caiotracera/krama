@@ -24,6 +24,7 @@ jobs:
       packages: ${{ steps.filter.outputs.packages }}
       docs: ${{ steps.filter.outputs.docs }}
       native: ${{ steps.filter.outputs.native }}
+      visual: ${{ steps.filter.outputs.visual }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -57,6 +58,24 @@ jobs:
       - name: Run native tests
         if: ${{ !cancelled() && needs.changes.outputs.native == 'true' }}
         run: yarn test:native --ci
+
+  visual:
+    needs: changes
+    if: needs.changes.outputs.visual == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - name: Compare the Web components with the saved images
+        run: yarn test:visual
+      - name: Upload the report with the differences
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: visual-report
+          path: packages/yoga/visual/.output/report
+          retention-days: 7
 
   build_packages:
     needs: changes

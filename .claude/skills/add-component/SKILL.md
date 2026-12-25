@@ -24,7 +24,8 @@ description: Add a new component to the Krama library (web, native, or both). Us
 3. For a web component, write its public types in `packages/yoga/src/<Name>/index.d.ts`, with the same props as `propTypes`. Reuse the helpers in `packages/yoga/src/shared/types.d.ts`. `packages/yoga/src/types.test.jsx` compares both.
 4. Write real tests beside the generated snapshot test. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
 5. Fill the doc MDX pages with props, defaults, and what is available on web and native. Look at `packages/doc/content/components/components/tag` for the shape.
-6. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.
+6. For a web component, add `packages/yoga/visual/examples/<Name>.jsx` and record its images, as `packages/yoga/visual/README.md` explains.
+7. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.
 
 ## Verify
 

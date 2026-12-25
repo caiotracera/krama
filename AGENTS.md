@@ -42,6 +42,7 @@ yarn typecheck:dist                          # typecheck the built types, after 
 yarn test packages/yoga/src/Tag              # tests for one path
 yarn install:native                          # install the native dependencies (optional)
 yarn test:native packages/yoga/src/Tag       # native tests, need install:native
+yarn test:visual                             # compare the Web components with saved images, needs Docker
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
 yarn pack:packages                           # build and pack what npm would get, into .packs/
 yarn audit:packages                          # security audit of what the published packages install
@@ -58,7 +59,7 @@ yarn build:docs                              # typecheck and build the new docs 
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/main`. Any lint, type or test error makes it exit non-zero.
 
-CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
+CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, the visual tests when Web or shared code changes, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
 ## Conventions the linter does not enforce
 
@@ -67,6 +68,7 @@ CI runs the same lint and typecheck, the full Web test suite, the native tests w
 - The public types of a web component are written by hand in `index.d.ts`, beside its `index.js`, because TypeScript cannot infer them from `propTypes`. Change both together: `packages/yoga/src/types.test.jsx` compares them. Usage examples are in `packages/yoga/type-tests`.
 - Components are exported from `packages/yoga/src/index.ts` (web) and `index.native.js` (native).
 - Tests use Testing Library and snapshots. Update snapshots only when the visual change is intended.
+- `packages/yoga/visual` has an example, images and the known axe problems of each web component. If you change how a component looks or add one, follow its `README.md` to update them, and commit only the images that you meant to change.
 - Do not reformat unrelated code.
 - Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`). Branch from `main`.
 - Prefer small, well-named files and explicit exports. No mass refactors inside a feature change.

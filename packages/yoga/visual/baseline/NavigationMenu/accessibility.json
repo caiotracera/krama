@@ -1,0 +1,14 @@
+{
+  "Desktop": {
+    "aria-allowed-attr (critical)": 1
+  },
+  "Mobile": {
+    "aria-allowed-attr (critical)": 1
+  },
+  "MobileOpen": {
+    "aria-allowed-attr (critical)": 1
+  },
+  "SwitcherOpen": {
+    "aria-allowed-attr (critical)": 1
+  }
+}

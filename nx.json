@@ -28,7 +28,8 @@
     "production": [
       "default",
       "!{projectRoot}/**/*.test.*",
-      "!{projectRoot}/**/*.md"
+      "!{projectRoot}/**/*.md",
+      "!{projectRoot}/visual/**/*"
     ],
     "sharedGlobals": [
       "{workspaceRoot}/.nvmrc",

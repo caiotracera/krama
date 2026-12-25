@@ -92,6 +92,8 @@ Then open <http://localhost:3000>. Pull requests that change components or docum
    yarn verify
    ```
 
+   If you changed how a Web component looks, also run `yarn test:visual`, which needs Docker. See [the visual tests](packages/yoga/visual/README.md).
+
 4. Push your branch and open a pull request against `main` on [`caiotracera/krama`](https://github.com/caiotracera/krama/pulls):
    - Fill in the pull request template, and link any related issue (for example, `Closes #2`).
    - Attach screenshots or recordings for visual changes.

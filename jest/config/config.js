@@ -23,6 +23,7 @@ module.exports = {
     '!<rootDir>/**/node_modules/**',
     '!<rootDir>/packages/labnative/**',
     '!<rootDir>/packages/doc/**',
+    '!<rootDir>/packages/yoga/visual/**',
   ],
   rootDir: '../../',
 };

@@ -1,0 +1,17 @@
+{
+  "Open": {
+    "button-name (critical)": 1,
+    "color-contrast (serious)": 4
+  },
+  "OpenRange": {
+    "button-name (critical)": 1,
+    "color-contrast (serious)": 5
+  },
+  "OpenWithoutPastDates": {
+    "button-name (critical)": 1,
+    "color-contrast (serious)": 9
+  },
+  "States": {
+    "button-name (critical)": 7
+  }
+}

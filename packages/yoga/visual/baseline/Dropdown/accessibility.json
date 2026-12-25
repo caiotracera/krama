@@ -1,0 +1,13 @@
+{
+  "Open": {
+    "aria-required-attr (critical)": 1,
+    "label (critical)": 1
+  },
+  "OpenWithoutMaxHeight": {
+    "aria-required-attr (critical)": 1,
+    "label (critical)": 1
+  },
+  "States": {
+    "label (critical)": 6
+  }
+}
