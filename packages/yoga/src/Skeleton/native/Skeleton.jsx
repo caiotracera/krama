@@ -45,26 +45,30 @@ function Skeleton({
   const [opacity] = useState(new Animated.Value(0.4));
 
   useEffect(() => {
-    if (animation) {
-      Animated.loop(
-        Animated.sequence([
-          Animated.timing(opacity, {
-            toValue: 1,
-            delay: 500,
-            duration: 1000,
-            easing: Easing.inOut(Easing.linear),
-            useNativeDriver: true,
-          }),
-          Animated.timing(opacity, {
-            toValue: 0.4,
-            duration: 500,
-            easing: Easing.inOut(Easing.linear),
-            useNativeDriver: true,
-          }),
-        ]),
-      ).start();
-    }
-  }, [opacity]);
+    if (!animation) return undefined;
+
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(opacity, {
+          toValue: 1,
+          delay: 500,
+          duration: 1000,
+          easing: Easing.inOut(Easing.linear),
+          useNativeDriver: true,
+        }),
+        Animated.timing(opacity, {
+          toValue: 0.4,
+          duration: 500,
+          easing: Easing.inOut(Easing.linear),
+          useNativeDriver: true,
+        }),
+      ]),
+    );
+
+    loop.start();
+
+    return () => loop.stop();
+  }, [animation, opacity]);
 
   return (
     <Animated.View style={{ opacity }}>

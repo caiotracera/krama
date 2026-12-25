@@ -96,6 +96,7 @@ const Backdrop = ({
       useNativeDriver: false,
     }).start(() => !visible && toggleIsOpen(false));
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: only opening or closing starts the animation
   useEffect(() => {
     if (visible) toggleIsOpen(true);
     animate(backgroundAnimation, visible ? 0.5 : 0);

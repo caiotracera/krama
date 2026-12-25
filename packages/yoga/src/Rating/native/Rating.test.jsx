@@ -1,5 +1,6 @@
 import React from 'react';
-import { render } from '@testing-library/react-native';
+import { act, fireEvent, render } from '@testing-library/react-native';
+import { PanResponder } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
 import { ThemeProvider } from '../..';
@@ -89,5 +90,32 @@ describe('<Rating />', () => {
 
       expect(toJSON()).toMatchSnapshot();
     });
+  });
+
+  it('should call the current onRate after a gesture', () => {
+    const create = jest.spyOn(PanResponder, 'create');
+    const first = jest.fn();
+    const second = jest.fn();
+    const renderRating = onRate => (
+      <ThemeProvider>
+        <Rating testID="rating" readOnly={false} onRate={onRate} />
+      </ThemeProvider>
+    );
+
+    const { getByTestId, rerender } = render(renderRating(first));
+
+    fireEvent(getByTestId('rating'), 'layout', {
+      nativeEvent: { layout: { x: 0, width: 100 } },
+    });
+    rerender(renderRating(second));
+
+    const [gestures] = create.mock.calls.at(-1);
+
+    act(() => gestures.onPanResponderRelease({ nativeEvent: { pageX: 60 } }));
+
+    expect(first).not.toHaveBeenCalled();
+    expect(second).toHaveBeenCalledWith(3);
+
+    create.mockRestore();
   });
 });

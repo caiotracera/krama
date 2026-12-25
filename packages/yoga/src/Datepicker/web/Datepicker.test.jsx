@@ -403,4 +403,22 @@ describe('<Datepicker />', () => {
       expect(screen.queryByText('mon')).not.toBeInTheDocument();
     });
   });
+
+  it('should call the current onOpen', () => {
+    const first = jest.fn();
+    const second = jest.fn();
+    const renderDatepicker = onOpen => (
+      <ThemeProvider>
+        <Datepicker type="single" onOpen={onOpen} />
+      </ThemeProvider>
+    );
+
+    const { rerender } = render(renderDatepicker(first));
+
+    rerender(renderDatepicker(second));
+    fireEvent.click(screen.getByRole('button'));
+
+    expect(first).not.toHaveBeenCalled();
+    expect(second).toHaveBeenCalledTimes(1);
+  });
 });

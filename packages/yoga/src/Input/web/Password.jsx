@@ -92,6 +92,7 @@ const Password = ({
   const [showPassword, toggleShowPassword] = useState(false);
   const inputRef = useRef(null);
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: changing the input type moves the cursor
   useEffect(() => {
     const { current: element } = inputRef;
 

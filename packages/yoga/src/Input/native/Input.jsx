@@ -234,6 +234,7 @@ const Input = React.forwardRef(
         useNativeDriver: false,
       }).start();
 
+    // biome-ignore lint/correctness/useExhaustiveDependencies: only focus and value start the animation
     useEffect(() => {
       const shouldAnimate = typed || focused;
 

@@ -132,19 +132,21 @@ const Snackbar = React.forwardRef(
     },
     ref,
   ) => {
-    const timeoutRef = useRef();
+    const closesOnTimer = Boolean(open && duration && onClose);
+    // The timer calls the current onClose, and a new one does not restart it.
+    const onCloseRef = useRef(onClose);
 
     useEffect(() => {
-      const shouldCloseOnTimer = open && duration && onClose;
+      onCloseRef.current = onClose;
+    }, [onClose]);
 
-      if (shouldCloseOnTimer) {
-        timeoutRef.current = setTimeout(() => {
-          onClose();
-        }, duration);
-      }
+    useEffect(() => {
+      if (!closesOnTimer) return undefined;
 
-      return () => clearTimeout(timeoutRef.current);
-    }, [open, duration]);
+      const timeout = setTimeout(() => onCloseRef.current(), duration);
+
+      return () => clearTimeout(timeout);
+    }, [closesOnTimer, duration]);
 
     return (
       open && (

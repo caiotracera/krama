@@ -123,7 +123,7 @@ const CheckboxSwitch = ({
     };
 
     toggle(!checked, thumbPosition);
-  }, [checked]);
+  }, [checked, thumbPosition]);
 
   return (
     <SwitchTrack

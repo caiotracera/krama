@@ -19,5 +19,5 @@ The lint used ESLint with `eslint-config-airbnb`, which has no release for ESLin
 - `.mdx` files are not formatted.
 - Import sorting is off, because turning it on changes more than 400 files. It can be turned on in a change of its own.
 - The React Native rules are off. They take any text outside `Text` for a mistake, in Web files too.
-- `useExhaustiveDependencies` is a warning, because fixing the existing cases changes when effects run.
+- Warnings fail the lint too, so none can pile up. Where a rule does not fit the code, silence it there with a reason.
 - To silence a rule, write `// biome-ignore lint/group/rule: reason`. An unused one is reported.

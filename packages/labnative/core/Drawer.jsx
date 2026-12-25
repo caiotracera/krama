@@ -24,6 +24,7 @@ function DrawerComponent() {
           })}
         >
           {() => {
+            // biome-ignore lint/performance/noDynamicNamespaceImportAccess: it shows every page
             const Page = Pages[key];
 
             return (

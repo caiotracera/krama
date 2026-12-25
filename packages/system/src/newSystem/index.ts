@@ -150,7 +150,12 @@ function apply(yoga, variant: string, key: Prop, value: string) {
   return valueToApply;
 }
 
-export function newSystem(props: Record<string, any>) {
+type SystemProps = {
+  theme?: { yoga: Record<string, unknown> };
+  [prop: string]: unknown;
+};
+
+export function newSystem(props: SystemProps) {
   const keys = Object.keys(props);
 
   const innerCss = {};
@@ -169,10 +174,10 @@ export function newSystem(props: Record<string, any>) {
       }
 
       const value = apply(
-        props.theme.yoga,
+        props.theme?.yoga,
         variant,
         translated as Prop,
-        props[key],
+        props[key] as string,
       );
 
       innerCss[translated] = value;

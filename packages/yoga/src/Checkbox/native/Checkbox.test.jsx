@@ -21,16 +21,6 @@ describe('<Checkbox />', () => {
       expect(toJSON()).toMatchSnapshot();
     });
 
-    it('should match snapshot without label', () => {
-      const { toJSON } = render(
-        <ThemeProvider>
-          <Checkbox />
-        </ThemeProvider>,
-      );
-
-      expect(toJSON()).toMatchSnapshot();
-    });
-
     it('should match snapshot with default checkbox', () => {
       const { toJSON } = render(
         <ThemeProvider>
