@@ -42,6 +42,14 @@
   },
   "overrides": [
     {
+      "includes": ["packages/*/src/**", "!packages/doc/**", "!**/*.test.*"],
+      "linter": {
+        "rules": {
+          "correctness": { "noUndeclaredDependencies": "error" }
+        }
+      }
+    },
+    {
       "includes": ["**/*.test.*", "**/__tests__/**", "**/expectCssMatches.js"],
       "javascript": {
         "globals": [

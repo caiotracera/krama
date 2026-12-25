@@ -1,6 +1,5 @@
 import React from 'react';
 import type theme from '@kramaui/tokens';
-import type { Theme } from '@kramaui/react/Theme';
 
 import type { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 
@@ -34,6 +33,10 @@ export type SystemProps = {
 
 export type DesignTokens = typeof theme;
 
+// The part of the `@kramaui/react` theme that the style props read. Declared here
+// because `@kramaui/react` depends on this package.
+type ThemeTokens = DesignTokens & { baseFont: { family: string } };
+
 export type Generator =
   | CSSObject
   | TemplateStringsArray
@@ -41,7 +44,7 @@ export type Generator =
   | FlattenSimpleInterpolation;
 
 export interface GeneratorProps {
-  props: SystemProps & { theme?: { yoga: Theme } };
+  props: SystemProps & { theme?: { yoga: ThemeTokens } };
   prop: SystemKeys | SystemKeys[];
   cssProperty: string | string[];
   getter?:
