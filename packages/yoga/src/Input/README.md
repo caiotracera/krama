@@ -1,4 +1,4 @@
-# How to add a new country to Yoga's Phone input component
+# How to add a new country to Krama's Phone input component
 
 ## Critical rules (READ FIRST)
 

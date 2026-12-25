@@ -21,7 +21,7 @@ import {
 
 ## Reference
 
-Gympass `<NavigationMenu />` displays a navigation menu with 3 optional main areas `<NavigationMenu.Header />`, `<NavigationMenu.Items />` and `<NavigationMenu.Footer />`.
+Krama `<NavigationMenu />` displays a navigation menu with 3 optional main areas `<NavigationMenu.Header />`, `<NavigationMenu.Items />` and `<NavigationMenu.Footer />`.
 
 `<NavigationMenu.Header />` and `<NavigationMenu.Footer />` are containers that can be used to display components like logos, `<NavigationMenu.Menu />` or `<NavigationMenu.Switcher />`.
 
@@ -88,7 +88,7 @@ const itemGroups = [
 // Whether the link handles the active attribute automatically (e.g., link from react-router-dom)
 // then the item's active prop is not needed
 const renderWrapper = ({ children }) => (
-  <a href="https://www.gympass.com">{children}</a>
+  <a href="https://example.com">{children}</a>
 );
 
 const IconComponent = ({ icon }) => <Icon as={icon} fill="deep" />;
@@ -201,7 +201,7 @@ render(() => {
   // Whether the link handles the active attribute automatically (e.g., link from react-router-dom)
   // then the item's active prop is not needed
   const renderWrapper = ({ children }) => (
-    <a href="https://www.gympass.com" onClick={() => setIsOpenOnMobile(false)}>
+    <a href="https://example.com" onClick={() => setIsOpenOnMobile(false)}>
       {children}
     </a>
   );

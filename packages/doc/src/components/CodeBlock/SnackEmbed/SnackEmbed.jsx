@@ -30,9 +30,9 @@ const addProperties = (properties, to, prefix = '') => {
 };
 
 const SnackEmbed = ({
-  id = 'yoga-component-snack',
-  description = 'A yoga component native code sample',
-  name = 'yoga-component',
+  id = 'krama-component-snack',
+  description = 'A Krama component native code sample',
+  name = 'krama-component',
   platform = 'ios',
   preview = true,
   theme = 'light',

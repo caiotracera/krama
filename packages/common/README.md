@@ -1,6 +1,6 @@
 # `@kramaui/common`
 
-This package contains some helpers used in all Yoga packages:
+This package contains some helpers used in all Krama packages:
 
 - @kramaui/react
 - @kramaui/doc

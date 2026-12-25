@@ -4,7 +4,7 @@ import { Link } from 'gatsby';
 import { node, bool, func } from 'prop-types';
 import { Spring } from 'react-burgers';
 
-import yoga from 'images/yoga-logo.svg';
+import KramaLogo from 'images/krama-logo.svg';
 
 const LOGO_WRAPPER_WIDTH = 250;
 
@@ -57,22 +57,6 @@ const Hamburguer = styled(Spring)`
   }
 `;
 
-const YogaLogo = styled(yoga)`
-  ${({
-    theme: {
-      yoga: {
-        colors: { primary },
-      },
-    },
-  }) => `
-    path {
-      fill: ${primary};
-      transition: all 0.3s ease-in-out;
-    }
-
-  `}
-`;
-
 const Actions = styled.div`
   align-self: center;
   align-items: center;
@@ -96,7 +80,7 @@ const Header = ({
   <Wrapper>
     <LogoWrapper>
       <Link to="/">
-        <YogaLogo />
+        <KramaLogo />
       </Link>
     </LogoWrapper>
 

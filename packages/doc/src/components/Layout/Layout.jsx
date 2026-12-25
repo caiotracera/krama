@@ -108,9 +108,9 @@ const Layout = ({
           sizes="32x32"
         />
         {metaTitle ? (
-          <title>Yoga - {metaTitle}</title>
+          <title>Krama - {metaTitle}</title>
         ) : (
-          <title>Yoga - {title}</title>
+          <title>Krama - {title}</title>
         )}
         {metaTitle ? <meta name="title" content={metaTitle} /> : null}
         {metaDescription ? (
@@ -165,9 +165,9 @@ const Layout = ({
             <span role="img" aria-label="heart">
               ❤️
             </span>{' '}
-            by Gympass •{' '}
+            by Krama •{' '}
             <a
-              href="https://github.com/gympass/yoga"
+              href="https://github.com/caiotracera/yoga"
               target="_blank"
               rel="noopener noreferrer"
             >

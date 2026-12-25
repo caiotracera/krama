@@ -1,3 +1,3 @@
 # `@kramaui/tokens`
 
-You can see it as documented at [Yoga website](https://gympass.github.io/yoga/guidelines/tokens/spacing).
+You can see it as documented at the [Krama docs](https://github.com/caiotracera/yoga/tree/master/packages/doc/content/guidelines/tokens).

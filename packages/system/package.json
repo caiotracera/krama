@@ -5,15 +5,15 @@
   "keywords": [
     "design-system",
     "react",
-    "gympass"
+    "krama"
   ],
-  "homepage": "https://gympass.github.io/yoga/",
+  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/system#readme",
   "license": "MIT",
   "main": "./src",
   "types": "./src",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gympass/yoga.git"
+    "url": "git+https://github.com/caiotracera/yoga.git"
   },
   "scripts": {
     "build": "yarn build:types && yarn build:cjs && yarn build:esm",
@@ -23,7 +23,7 @@
     "prebuild": "rm -rf ./dist"
   },
   "bugs": {
-    "url": "https://github.com/gympass/yoga/issues"
+    "url": "https://github.com/caiotracera/yoga/issues"
   },
   "dependencies": {
     "lodash.get": "^4.4.2"

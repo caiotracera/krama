@@ -1,33 +1,26 @@
 import React from 'react';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
-import { ThemeProvider, theme } from '@kramaui/react';
+import { ThemeProvider } from '@kramaui/react';
 import { version } from '@kramaui/react/package.json';
 
 import { GlobalStyle, Home } from 'components';
 
-import Lotus from 'images/lotus.svg';
-import Gympass from 'images/gympass-logo.svg';
+import Mark from 'images/krama-mark.svg';
+import Logo from 'images/krama-logo.svg';
 
 import './styles.css';
 
-const YogaLogo = styled(Lotus)`
-  width: 78px;
-
-  path {
-    fill: ${theme.colors.primary};
-  }
+const KramaMark = styled(Mark)`
+  height: 48px;
+  width: auto;
 
   @media (max-width: 900px) {
-    width: 50px;
+    height: 32px;
   }
 `;
 
-const GympassLogo = styled(Gympass)`
-  path {
-    fill: ${theme.colors.primary};
-  }
-
+const KramaLogo = styled(Logo)`
   @media (max-width: 900px) {
     width: 80px;
   }
@@ -85,9 +78,9 @@ const boxes = [
   },
 ];
 
-const metaTitle = 'Yoga • Design System';
+const metaTitle = 'Krama • Design System';
 const metaDescription =
-  'Yoga is a scientific system of practices made to help each one of us achieve our highest potential and experience.';
+  'Krama is Sanskrit for step-by-step progression. A React design system that grows one step at a time.';
 
 const HomePage = () => (
   <>
@@ -110,9 +103,9 @@ const HomePage = () => (
       <GlobalStyle />
       <Wrapper>
         <Home.Header>
-          <YogaLogo fill="#000" />
+          <KramaMark />
           <Version
-            href="https://github.com/gympass/yoga"
+            href="https://github.com/caiotracera/yoga"
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -121,10 +114,10 @@ const HomePage = () => (
         </Home.Header>
         <Home.Description>
           <Home.Title>
-            Yoga is a scientific system of practices made to help each one of us
-            achieve our highest potential and experience.
+            Krama is Sanskrit for step-by-step progression. A React design
+            system that grows one step at a time.
           </Home.Title>
-          <GympassLogo />
+          <KramaLogo />
         </Home.Description>
         <BoxWrapper>
           {boxes.map(({ title, description, href }, index) => (

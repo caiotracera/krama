@@ -1,1 +1,1 @@
-# Gympass Design System Documentation
+# Krama Design System Documentation

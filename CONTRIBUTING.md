@@ -1,4 +1,4 @@
-# Contributing to Yoga
+# Contributing to Krama
 
 This guide covers local environment setup, verification commands, and the pull request workflow for [`caiotracera/yoga`](https://github.com/caiotracera/yoga).
 

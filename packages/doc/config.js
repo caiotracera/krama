@@ -1,14 +1,14 @@
 const config = {
   gatsby: {
     pathPrefix: '/',
-    siteUrl: 'https://github.com/Gympass/yoga',
+    siteUrl: 'https://github.com/caiotracera/yoga',
   },
   siteMetadata: {
-    title: 'Gympass Design System',
+    title: 'Krama Design System',
     description: 'Documentation',
     github: {
       componentsPath:
-        'https://github.com/Gympass/yoga/blob/master/packages/yoga/src/',
+        'https://github.com/caiotracera/yoga/blob/master/packages/yoga/src/',
     },
   },
 };

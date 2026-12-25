@@ -1,7 +1,7 @@
 const webMdx = name =>
   `### Reference
 
-Gympass \`<${name} />\` description
+Krama \`<${name} />\` description
 
 ### Usage
 

@@ -1,20 +1,18 @@
 <p align="center">
-  <img src="../doc/src/images/lotus.png" />
+  <img src="../doc/src/images/krama-banner.png" alt="Krama" />
 </p>
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-4-orange.svg?style=flat-square)](#contributors)
-![Github Actions](https://github.com/gympass/yoga/workflows/Yoga%20-%20Gympass%20Design%20System/badge.svg)
 
-Design system at Gympass, our main intent is to support our projects.
-We have open-sourced our project for those who are interested in checkout how we do things and organize our code and documentation here.
+A React and React Native design system, based on the open source Yoga design system by Gympass.
 
 ### What does it mean?
 
-> Yoga is a scientific system of practices made to help each one of us achieve our highest potential and experience.
+> Krama is Sanskrit for step-by-step progression. In yoga, it is the order that takes a practice from one stage to the next.
 
 ## Getting started
 
-Gympass design-system's follows design guidelines specification, we developed a React and React Native UI library that contains a set of high quality components that defines our interfaces.
+Krama follows design guidelines specification, we developed a React and React Native UI library that contains a set of high quality components that defines our interfaces.
 
 ### Installing
 
