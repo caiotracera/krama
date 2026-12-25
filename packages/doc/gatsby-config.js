@@ -74,7 +74,7 @@ const plugins = [
     options: {
       name: 'yoga',
       path: `../yoga`,
-      ignore: [`**/*.d.ts`],
+      ignore: [`**/*.d.ts`, `**/dist/**`],
     },
   },
   {
