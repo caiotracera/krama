@@ -49,6 +49,12 @@ Dependencies are installed with `--ignore-scripts` to avoid running third-party 
 npm rebuild sharp
 ```
 
+The React Native dependencies are not included, because Web work does not need them. To run the native tests or the `packages/labnative` app, install them too:
+
+```bash
+yarn install:native
+```
+
 ### 4. Start the local docs app
 
 ```bash
@@ -61,7 +67,7 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
 
 1. Create a descriptive branch from `master` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
 2. Write commit messages following [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat:`, `fix:`, `chore:`, `docs:`).
-3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
+3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. It skips the native tests unless you ran `yarn install:native`. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
 
    ```bash
    yarn verify

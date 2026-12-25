@@ -1,6 +1,6 @@
 # 0003: Keep Yarn v1, Lerna and Nx together
 
-Status: accepted
+Status: accepted. The notes on `nohoist` are superseded by [0004](0004-native-dependencies-outside-the-workspaces.md).
 
 ## Context
 

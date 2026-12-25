@@ -20,7 +20,7 @@ description: Add a new component to the Krama library (web, native, or both). Us
 
 1. The generated component is an empty styled stub. Implement it and its `propTypes`. The stub reads `components.<name>` from the theme, which does not exist yet and fails lint until you use or remove it.
 2. Fill `<Name>.theme.js` and register it in `packages/yoga/src/Theme/theme/componentThemes.js`. Take token values from `@kramaui/tokens`, never hardcode colors or spacing.
-3. Write real tests beside the generated snapshot test. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
+3. Write real tests beside the generated snapshot test. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`). Native tests need `yarn install:native` once.
 4. Fill the doc MDX pages with props, defaults, and what is available on web and native. Look at `packages/doc/content/components/components/tag` for the shape.
 5. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.
 
