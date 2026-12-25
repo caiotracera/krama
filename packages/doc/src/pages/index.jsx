@@ -1,30 +1,26 @@
 import React from 'react';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
-import { ThemeProvider, theme } from '@krama/ui';
+import { ThemeProvider } from '@krama/ui';
 import { version } from '@krama/ui/package.json';
 
 import { GlobalStyle, Home } from 'components';
 
 import Mark from 'images/krama-mark.svg';
-import Wordmark from 'images/krama-wordmark.svg';
+import Logo from 'images/krama-logo.svg';
 
 import './styles.css';
 
 const KramaMark = styled(Mark)`
-  width: 78px;
-  height: auto;
+  height: 48px;
+  width: auto;
 
   @media (max-width: 900px) {
-    width: 50px;
+    height: 32px;
   }
 `;
 
-const KramaWordmark = styled(Wordmark)`
-  path {
-    fill: ${theme.colors.primary};
-  }
-
+const KramaLogo = styled(Logo)`
   @media (max-width: 900px) {
     width: 80px;
   }
@@ -121,7 +117,7 @@ const HomePage = () => (
             Krama is Sanskrit for step-by-step progression. A React design
             system that grows one step at a time.
           </Home.Title>
-          <KramaWordmark />
+          <KramaLogo />
         </Home.Description>
         <BoxWrapper>
           {boxes.map(({ title, description, href }, index) => (
