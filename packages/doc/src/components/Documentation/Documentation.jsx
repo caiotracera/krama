@@ -60,7 +60,7 @@ const customComponents = prefix => ({
   Tab: props => <Tab {...props} />,
   PropsTable,
   Table,
-  img: props => <Img {...props} prefix={prefix} />,
+  img: props => <Img {...props} />,
   Redirect: props => <Redirect {...props} />,
   Tokens: props => <Tokens {...props} />,
   TokensColors: props => <Tokens.Colors {...props} />,

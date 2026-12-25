@@ -1,5 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
+import { withPrefix } from 'gatsby';
 import { string, node, bool } from 'prop-types';
 
 import DescriptionQuery from './DescriptionQuery';
@@ -79,13 +80,12 @@ export const Ul = styled.ul`
   line-height: 2;
 `;
 
-export const Img = ({ src, prefix, alt, ...props }) => (
-  <img src={prefix ? `/yoga${src}` : src} alt={alt} {...props} />
+export const Img = ({ src, alt, ...props }) => (
+  <img src={withPrefix(src)} alt={alt} {...props} />
 );
 
 Img.propTypes = {
   src: string.isRequired,
-  prefix: bool.isRequired,
   alt: string.isRequired,
 };
 
@@ -99,7 +99,8 @@ const getMetaData = (isComponent, prefix) => {
 
   const [, component, compound = ''] = window.location.pathname
     .split('/')
-    .filter(path => (prefix ? path && path !== 'yoga' : path));
+    .filter(Boolean)
+    .slice(prefix ? 1 : 0);
 
   const filteredEdges = edges.filter(({ node: { displayName } }) => {
     const componentName = `${component}${

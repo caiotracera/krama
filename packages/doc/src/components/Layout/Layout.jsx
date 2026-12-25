@@ -4,7 +4,7 @@ import styled from 'styled-components';
 import Helmet from 'react-helmet';
 import { ThemeProvider } from '@kramaui/react';
 import { hexToRgb } from '@kramaui/common';
-import { Link } from 'gatsby';
+import { Link, withPrefix } from 'gatsby';
 
 import {
   GlobalStyle,
@@ -93,10 +93,7 @@ const Layout = ({
   const { metaTitle, metaDescription } = frontmatter;
   const [showMenu, toggleMenu] = useState(false);
 
-  const prefix =
-    typeof window !== 'undefined'
-      ? window.location.pathname.split('/').filter(item => item)[0] === 'yoga'
-      : false;
+  const prefix = withPrefix('/') !== '/';
 
   return (
     <ThemeProvider>
@@ -104,7 +101,7 @@ const Layout = ({
         <link
           rel="icon"
           type="image/png"
-          href="/krama/favicon.png"
+          href={withPrefix('/favicon.png')}
           sizes="32x32"
         />
         {metaTitle ? (
