@@ -1,4 +1,3 @@
-/* eslint-disable no-restricted-syntax */
 const fs = require('fs-extra');
 const { Command } = require('commander');
 const { globSync } = require('glob');

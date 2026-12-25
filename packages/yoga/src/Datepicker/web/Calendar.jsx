@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the weeks are never reordered
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import { ChevronLeft, ChevronRight } from '@kramaui/icons';
@@ -322,7 +323,6 @@ function Calendar({
         );
       });
 
-      /* eslint-disable-next-line react/no-array-index-key */
       return <Row key={i}>{days}</Row>;
     });
   };

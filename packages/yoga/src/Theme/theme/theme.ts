@@ -1,5 +1,5 @@
 import { merge } from '@kramaui/common';
-import yogaTokens from '@kramaui/tokens';
+import type yogaTokens from '@kramaui/tokens';
 import componentThemes from './componentThemes';
 
 type themeTypes = ReturnType<typeof theme>;

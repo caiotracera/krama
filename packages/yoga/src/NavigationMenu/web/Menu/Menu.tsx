@@ -41,14 +41,16 @@ const StyledMenu = styled.div<MenuStyleProps>`
       border-radius: ${border.radius.contextMenu}px;
       min-height: ${height.contextMenu}px;
 
-      ${hasAction &&
-      css`
+      ${
+        hasAction &&
+        css`
         cursor: pointer;
         &:hover,
         &:focus {
           ${hover.contextMenu}
         }
-      `}
+      `
+      }
     `}
 `;
 

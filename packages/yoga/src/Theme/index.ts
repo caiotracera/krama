@@ -10,7 +10,7 @@ export {
   theme,
   createTheme,
   v3theme,
-  Theme,
+  type Theme,
 };
 
 export default ThemeProvider;

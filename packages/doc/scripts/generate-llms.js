@@ -5,8 +5,8 @@
  *
  * Format: https://llmstxt.org
  */
-const fs = require('fs');
-const path = require('path');
+const fs = require('node:fs');
+const path = require('node:path');
 const matter = require('gray-matter');
 const parseMetadata = require('gatsby-transformer-react-docgen/parse').default;
 const config = require('../config');
@@ -95,7 +95,7 @@ const propsTable = props => {
         `| ${[
           code(name),
           code(typeName(type)),
-          code(defaultValue && defaultValue.value),
+          code(defaultValue?.value),
           required ? 'yes' : 'no',
           cell(
             description && typeof description === 'object'
@@ -198,7 +198,7 @@ const toMarkdown = file => {
       },
     );
 
-  const renderElement = (element, name, attributes) => {
+  const renderElement = (_element, name, attributes) => {
     if (name === 'PropsTable') {
       return componentProps(
         attribute(attributes, 'component'),
@@ -220,7 +220,7 @@ const toMarkdown = file => {
       )}\` tokens in \`packages/tokens/src\`.`;
     }
 
-    return imports[name] && imports[name].endsWith('.mdx')
+    return imports[name]?.endsWith('.mdx')
       ? toMarkdown(imports[name])
       : '_The docs site shows an interactive view here._';
   };
@@ -232,14 +232,14 @@ const toMarkdown = file => {
     .replace(/&nbsp;/g, ' ')
     .replace(
       /<GatsbyLink\s+to="([^"]+)">([\s\S]*?)<\/GatsbyLink>/g,
-      (link, to, text) =>
+      (_link, to, text) =>
         `[${text}](${path.posix.relative(
           path.posix.dirname(`/${slugOf(file)}`),
           to,
         )})`,
     )
     .replace(/^[ \t]*<([A-Z]\w*)\b([\s\S]*?)\/>[ \t]*$/gm, renderElement)
-    .replace(/@@FENCE(\d+)@@/g, (placeholder, index) => fences[index])
+    .replace(/@@FENCE(\d+)@@/g, (_placeholder, index) => fences[index])
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 };
@@ -308,12 +308,13 @@ const write = (file, content) => {
   fs.writeFileSync(target, content);
 };
 
-pages.forEach(({ url, markdown }) => write(url, markdown));
+pages.forEach(({ url, markdown }) => {
+  write(url, markdown);
+});
 write('llms.txt', index);
 write(
   'llms-full.txt',
   [heading, ...pages.map(({ markdown }) => markdown)].join('\n'),
 );
 
-// eslint-disable-next-line no-console
 console.log(`llms.txt: ${pages.length} pages`);

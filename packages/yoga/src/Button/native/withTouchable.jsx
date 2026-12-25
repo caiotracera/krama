@@ -3,6 +3,7 @@ import { View, TouchableWithoutFeedback } from 'react-native';
 import { element, func } from 'prop-types';
 
 const withTouchable = Component => {
+  // biome-ignore lint/correctness/noComponentHookFactories: higher-order component
   const WithTouchable = ({
     onPressIn = () => {},
     onPressOut = () => {},

@@ -19,11 +19,13 @@ const StyledHeading = styled.header`
       display: flex;
       justify-content: space-between;
       align-items: center;
-      ${noPadding
-        ? 'padding: 0'
-        : `@media (min-width: 769px) {
+      ${
+        noPadding
+          ? 'padding: 0'
+          : `@media (min-width: 769px) {
         padding: ${heading.padding.vertical}px ${heading.padding.horizontal}px;
-      }`};
+      }`
+      };
     `;
   }}
 `;

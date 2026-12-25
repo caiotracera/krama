@@ -34,7 +34,8 @@ Run from the repo root.
 
 ```bash
 yarn verify                                  # definition of done, see below
-yarn lint:all                                # ESLint over packages (js, jsx, ts, tsx)
+yarn lint:all                                # Biome over the repo: lint and format
+yarn lint:fix                                # apply the safe Biome fixes and format
 yarn typecheck                               # tsc --noEmit
 yarn typecheck:dist                          # typecheck the built types, after build:packages
 yarn test packages/yoga/src/Tag              # tests for one path
@@ -62,7 +63,7 @@ CI runs the same lint and typecheck, the full Web test suite, the native tests w
 - The public types of a web component are written by hand in `index.d.ts`, beside its `index.js`, because TypeScript cannot infer them from `propTypes`. Change both together: `packages/yoga/src/types.test.jsx` compares them. Usage examples are in `packages/yoga/type-tests`.
 - Components are exported from `packages/yoga/src/index.ts` (web) and `index.native.js` (native).
 - Tests use Testing Library and snapshots. Update snapshots only when the visual change is intended.
-- Prettier: single quotes, trailing commas, no parens on single-arg arrows. Do not reformat unrelated code.
+- Do not reformat unrelated code.
 - Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`). Branch from `main`.
 - Prefer small, well-named files and explicit exports. No mass refactors inside a feature change.
 

@@ -80,8 +80,9 @@ const StyledItem = styled.li<{ isActive: boolean; children: React.ReactNode }>`
 
       &:hover,
       &:focus {
-        ${!isActive &&
-        css`
+        ${
+          !isActive &&
+          css`
           background-color: ${backgroundColor.hover};
 
           ${StyledText} {
@@ -91,7 +92,8 @@ const StyledItem = styled.li<{ isActive: boolean; children: React.ReactNode }>`
           svg {
             fill: ${icon.fill.hover};
           }
-        `};
+        `
+        };
       }
 
       a {

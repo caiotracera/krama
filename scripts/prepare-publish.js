@@ -1,7 +1,7 @@
 // Prepares a package's `dist` folder to be published. Runs as `prepack`.
 // In the workspace the entry points are `src`, so docs, Jest and labnative work
 // without a build. The published package.json, written here, points at the build.
-const path = require('path');
+const path = require('node:path');
 const fs = require('fs-extra');
 
 const DIST = path.resolve('dist');

@@ -6,6 +6,7 @@ const charLength = (length, proptypes) => (props, propName, componentName) => {
 
   checkPropTypes({ [propName]: proptypes }, props, 'prop', componentName);
 
+  // biome-ignore lint/suspicious/noGlobalIsNan: it has to convert numeric strings
   if (!isNaN(valueProp) && valueProp.toString().length > MAX_CHARS) {
     return new Error(
       `Invalid prop ${propName} supplied to ${componentName}. ${propName} must have up to ${MAX_CHARS} characters`,

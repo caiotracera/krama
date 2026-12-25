@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the icons are never reordered
 import React, { useState, useEffect } from 'react';
 import { PanResponder } from 'react-native';
 import styled, { withTheme } from 'styled-components';

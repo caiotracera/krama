@@ -1,4 +1,4 @@
-/* eslint-disable react/no-array-index-key -- static tokens, never reordered */
+// biome-ignore-all lint/suspicious/noArrayIndexKey: static tokens, never reordered
 import React, { useContext } from 'react';
 import { string, bool } from 'prop-types';
 import Highlight, { defaultProps } from 'prism-react-renderer';

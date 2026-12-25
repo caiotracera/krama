@@ -1,8 +1,8 @@
 import React from 'react';
-import theme from '@kramaui/tokens';
-import { Theme } from '@kramaui/react/Theme';
+import type theme from '@kramaui/tokens';
+import type { Theme } from '@kramaui/react/Theme';
 
-import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
+import type { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 
 import type {
   Borders,

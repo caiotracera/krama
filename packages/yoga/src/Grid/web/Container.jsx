@@ -54,14 +54,16 @@ const Container = styled.div`
       },
     },
   }) => css`
-    ${fluid
-      ? 'max-width: 100%;'
-      : css`
+    ${
+      fluid
+        ? 'max-width: 100%;'
+        : css`
           max-width: ${grid.container.width}px;
           ${mobile}
           ${desktop}
           ${xxxlarge}
-        `}
+        `
+    }
   `}
 `;
 

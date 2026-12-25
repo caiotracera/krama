@@ -46,8 +46,9 @@ const StyledNavigationMenu = styled.div<NavigationMenuStyledProps>`
   ${({ isOpenOnMobile, isResponsive, $zIndex }) => css`
     ${DeskTopContainer};
 
-    ${isResponsive &&
-    css`
+    ${
+      isResponsive &&
+      css`
       position: fixed;
       width: 100%;
       height: calc(100% - 56px);
@@ -58,7 +59,8 @@ const StyledNavigationMenu = styled.div<NavigationMenuStyledProps>`
       transition: right 300ms ease-in-out;
 
       ${media.lg`${DeskTopContainer}`}
-    `}
+    `
+    }
   `}
 `;
 

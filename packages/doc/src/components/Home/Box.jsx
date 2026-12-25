@@ -42,7 +42,7 @@ const Item = styled(Link)(
 `,
 );
 
-const Number = styled.span`
+const StepNumber = styled.span`
   font-size: 16px;
   font-weight: bold;
 
@@ -96,7 +96,7 @@ const Box = ({
   href = undefined,
 }) => (
   <Item to={href}>
-    <Number>{boxNumber}</Number>
+    <StepNumber>{boxNumber}</StepNumber>
     <Content>
       <Title>{title}</Title>
       <Description>{description}</Description>

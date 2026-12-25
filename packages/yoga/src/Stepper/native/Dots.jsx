@@ -32,9 +32,11 @@ const Dot = styled.View(
       margin-top: -6px;
 
       border-radius: ${stepper.dot.radius}px;
-      background-color: ${active
-        ? stepper.dot.backgroundColor[state]
-        : stepper.dot.backgroundColor.inactive};
+      background-color: ${
+        active
+          ? stepper.dot.backgroundColor[state]
+          : stepper.dot.backgroundColor.inactive
+      };
     `;
   },
 );
@@ -55,9 +57,9 @@ const Label = styled(Text.Overline)(
       width: 95px;
       margin-top: 10px;
       margin-left: -40px;
-      color: ${active
-        ? stepper.label.color[state]
-        : stepper.label.color.inactive};
+      color: ${
+        active ? stepper.label.color[state] : stepper.label.color.inactive
+      };
       text-align: center;
     `;
   },

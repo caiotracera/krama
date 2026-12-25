@@ -1,4 +1,4 @@
-const path = require('path');
+const path = require('node:path');
 const startCase = require('lodash.startcase');
 
 exports.createPages = ({ graphql, actions }) => {
@@ -26,7 +26,7 @@ exports.createPages = ({ graphql, actions }) => {
         `,
       ).then(result => {
         if (result.errors) {
-          console.log(result.errors); // eslint-disable-line no-console
+          console.log(result.errors);
           reject(result.errors);
         }
 
@@ -53,13 +53,12 @@ exports.onCreateNode = ({ node, getNode, actions }) => {
 
   if (node.internal.type === 'Mdx') {
     const parent = getNode(node.parent);
-    const value =
-      parent.relativePath && parent.relativePath.replace(parent.ext, '');
+    const value = parent.relativePath?.replace(parent.ext, '');
 
     createNodeField({
       name: 'slug',
       node,
-      value: `/${value && value.replace('index', '')}`,
+      value: `/${value?.replace('index', '')}`,
     });
 
     createNodeField({

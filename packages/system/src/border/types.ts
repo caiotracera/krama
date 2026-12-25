@@ -1,4 +1,4 @@
-import { borders, colors, radii } from '@kramaui/tokens';
+import type { borders, colors, radii } from '@kramaui/tokens';
 
 type BorderValues = typeof borders | number | string;
 type BorderColorsValues = typeof colors | string;

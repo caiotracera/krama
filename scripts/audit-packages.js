@@ -1,9 +1,9 @@
 // Fails when a published package has a runtime dependency with a high or
 // critical advisory. It resolves the version ranges from the npm registry, as a
 // project that installs the packages does, instead of reading yarn.lock.
-const { execFileSync, spawnSync } = require('child_process');
-const os = require('os');
-const path = require('path');
+const { execFileSync, spawnSync } = require('node:child_process');
+const os = require('node:os');
+const path = require('node:path');
 const fs = require('fs-extra');
 
 const PACKAGES = path.resolve(__dirname, '../packages');
@@ -22,12 +22,12 @@ try {
     private: true,
     workspaces: ['packages/*'],
   });
-  published.forEach(({ name, version, dependencies }) =>
+  published.forEach(({ name, version, dependencies }) => {
     fs.outputJsonSync(
       path.join(root, 'packages', path.basename(name), 'package.json'),
       { name, version, dependencies },
-    ),
-  );
+    );
+  });
 
   const options = { cwd: root, stdio: 'inherit' };
 

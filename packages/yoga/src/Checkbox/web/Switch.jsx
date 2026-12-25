@@ -39,21 +39,25 @@ const SwitchTrack = styled.label`
       width: ${checkboxswitch.track.width}px;
       height: ${checkboxswitch.track.height}px;
 
-      background-color: ${checked
-        ? checkboxswitch.track.checked.backgroundColor
-        : checkboxswitch.track.backgroundColor};
+      background-color: ${
+        checked
+          ? checkboxswitch.track.checked.backgroundColor
+          : checkboxswitch.track.backgroundColor
+      };
 
       border-radius: ${checkboxswitch.track.radii}px;
 
       transition-property: background-color;
       transition-duration: 300ms;
 
-      ${disabled
-        ? css`
+      ${
+        disabled
+          ? css`
             background-color: ${checkboxswitch.track.disabled.backgroundColor};
             cursor: not-allowed;
           `
-        : ''}
+          : ''
+      }
     `};
 `;
 
@@ -86,40 +90,50 @@ const SwitchThumb = styled.span`
       transition-duration: 300ms;
       transition-timing-function: ease;
 
-      ${checked
-        ? css`
+      ${
+        checked
+          ? css`
             left: calc(100% - ${checkboxswitch.thumb.left}px);
             transform: translateX(-100%);
             box-shadow: ${elevations.small};
           `
-        : ''}
-      ${disabled
-        ? css`
+          : ''
+      }
+      ${
+        disabled
+          ? css`
             background-color: ${checkboxswitch.thumb.disabled.backgroundColor};
             cursor: not-allowed;
           `
-        : css`
+          : css`
             ${SwitchInput}:focus + & {
               box-shadow: 0 0 0 ${spacing.xxsmall}px
-                ${checked
-                  ? checkboxswitch.focus.checked.backgroundColor
-                  : checkboxswitch.focus.disabled.backgroundColor};
+                ${
+                  checked
+                    ? checkboxswitch.focus.checked.backgroundColor
+                    : checkboxswitch.focus.disabled.backgroundColor
+                };
             }
 
             ${SwitchInput}:hover + & {
               box-shadow: 0 0 0 ${spacing.xxsmall}px
-                ${checked
-                  ? checkboxswitch.hover.checked.backgroundColor
-                  : checkboxswitch.hover.disabled.backgroundColor};
+                ${
+                  checked
+                    ? checkboxswitch.hover.checked.backgroundColor
+                    : checkboxswitch.hover.disabled.backgroundColor
+                };
             }
 
             ${SwitchInput}:active + & {
               box-shadow: 0 0 0 ${spacing.xxsmall}px
-                ${checked
-                  ? checkboxswitch.pressed.checked.backgroundColor
-                  : checkboxswitch.pressed.disabled.backgroundColor};
+                ${
+                  checked
+                    ? checkboxswitch.pressed.checked.backgroundColor
+                    : checkboxswitch.pressed.disabled.backgroundColor
+                };
             }
-          `}
+          `
+      }
     `};
 `;
 

@@ -36,10 +36,12 @@ const StyledSkeleton = styled.div`
     ${borderRadius ? `border-radius: ${borderRadius}px;` : ''}
     ${height ? `height: ${height}px;` : ''}
 
-    ${animation &&
-    css`
+    ${
+      animation &&
+      css`
       animation: placeholderShimmer 1.5s ease-in-out 0.5s infinite;
-    `}
+    `
+    }
 
     @keyframes placeholderShimmer {
       0%,
@@ -75,7 +77,7 @@ Skeleton.propTypes = {
   variant: (props, propName, componentName) => {
     const { type } = props;
 
-    if (type !== 'text' && !!props[propName]) {
+    if (type !== 'text' && props[propName]) {
       return new Error(
         `The ${propName} prop must only be used when the type is equal to "text".`,
       );
