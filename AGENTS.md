@@ -24,7 +24,9 @@ corepack enable
 yarn --ignore-scripts
 ```
 
-This is all that Web work needs to lint, test and build, native files included. To run the native tests or labnative, also run `yarn install:native`. Without it, `yarn test` and `yarn verify` skip the native tests and say so, so run it before you change native or shared code.
+Run `yarn lefthook install` once per clone to turn on the pre-commit hook in `lefthook.yml`. It runs Biome on the staged files and adds its fixes to the commit.
+
+The install above is all that Web work needs to lint, test and build, native files included. To run the native tests or labnative, also run `yarn install:native`. Without it, `yarn test` and `yarn verify` skip the native tests and say so, so run it before you change native or shared code.
 
 ## Commands
 

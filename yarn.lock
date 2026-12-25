@@ -15445,6 +15445,78 @@ latest-version@5.1.0, latest-version@^5.1.0:
   dependencies:
     package-json "^6.3.0"
 
+lefthook-android-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-android-arm64/-/lefthook-android-arm64-2.3.3.tgz#a832805912fd1a284fc7e072e160a7e1154bf948"
+  integrity sha512-fISK31Qj9Tc1x4CeLMRkCqx3CThKE3VpNyPpv28FxOMl7atVmbJsrCNjAKBRt5TBrSVERzB7Vd3TC2iZcskT1A==
+
+lefthook-darwin-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-darwin-arm64/-/lefthook-darwin-arm64-2.3.3.tgz#9cd81abcb97e57f4ae68bf8b5b4ddb798cc2fd54"
+  integrity sha512-waCiJ/FXUcpdd/pME1NuvbYiCI1BgUXCzkZ1yaGLfCz3mLFFtyn5nAuvnLc+pxJhhzJyhKkoykicpMGEPY83Wg==
+
+lefthook-darwin-x64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-darwin-x64/-/lefthook-darwin-x64-2.3.3.tgz#76122713a61198d829582e3909442e4364ea822e"
+  integrity sha512-F+/Hgcq8jZsIf8JjUddDLcPxHkczunBozaJ/7mcIiworyCbeMA3mrL4s5lgzwTyHSsfcBG/WHOgqI/DdUcxMwg==
+
+lefthook-freebsd-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-freebsd-arm64/-/lefthook-freebsd-arm64-2.3.3.tgz#ad82641c6553a337c5e6a31ee5967f7e3c88153d"
+  integrity sha512-8X/h29iuyFupCcZJgXZqYoSEjxXqVgMhrYf9siopd9NcIxoUrzhq9ntP4zbDJ69N8uKu3lH2obCgxRpqCAIQmg==
+
+lefthook-freebsd-x64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-freebsd-x64/-/lefthook-freebsd-x64-2.3.3.tgz#a428686e6068fb9b7ec7296b61d7bec8c9c5bdae"
+  integrity sha512-NkNFH3hAv4O+fCn8drJ8djIumuxrnJUYNWnawQ5Sf7WyuEjmC8AyBcGDglql4ZLWf1nwR5wV/9e9X+jRVi/xBQ==
+
+lefthook-linux-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-linux-arm64/-/lefthook-linux-arm64-2.3.3.tgz#8e55d5661dc6dee4958eb6611a5a78a9a7519726"
+  integrity sha512-cbHMGFWjCw7zfP1nJVFqIgmZZC2CXY0CpCFV4yINWnZS72m3/TwwMhZm1ieQjNlFgVnyRx19GWd+Z9K9jJ1xdg==
+
+lefthook-linux-x64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-linux-x64/-/lefthook-linux-x64-2.3.3.tgz#5cc429a28ba64430d161adaf0bb7d55e5da3e9e3"
+  integrity sha512-NsV/laJc5DnxMv3wLcwFn//tWv4kz419zsjQ3F4QGjbUszoORjJ/Z1gG4H1t3UJuj1Ya9ZmIyS7KzPr1t+f2+g==
+
+lefthook-openbsd-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-openbsd-arm64/-/lefthook-openbsd-arm64-2.3.3.tgz#d8200cd469a0c1e2ce64cdd191384147044beab5"
+  integrity sha512-axtxHVgJG22DUpq/gZpJoUoyTstE/4LBorYgDWhP3Ze/Mm9G/k0zOD2ra1OxXWe3Y7v2Px9xATm/vHrT/ZZxpQ==
+
+lefthook-openbsd-x64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-openbsd-x64/-/lefthook-openbsd-x64-2.3.3.tgz#5754d8810cd9cb68065c68422d2a0c1b3134bc16"
+  integrity sha512-59pYWkoYJySpfBr0wprL4sd8iJVNRtEyfHCgE90CUJuQvHO/m3C9YNCd0rymNt3n/bOh+dDhy9/0bZFjNeLggg==
+
+lefthook-windows-arm64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-windows-arm64/-/lefthook-windows-arm64-2.3.3.tgz#7a5a52edf4c813309b6b99e62cebf4894a148117"
+  integrity sha512-YDxejwcJkb4jZsE+mW5fYnASS2giGeFsfjlAtedgwofGjSK0ma6xDHf12JxREn2Bfq6+rzTWSxmFyR7BAoo3XQ==
+
+lefthook-windows-x64@2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook-windows-x64/-/lefthook-windows-x64-2.3.3.tgz#27592c42ebdecba68133010593c947fb61e16361"
+  integrity sha512-liIiNioWnIBElfkr3joUBLBB44ctz3udXedGWmgKXeEYBC0MYKuF/Y9UREg7gQvHgZuT0KLk6Xbn/L1yk2uyNQ==
+
+lefthook@^2.3.3:
+  version "2.3.3"
+  resolved "https://registry.yarnpkg.com/lefthook/-/lefthook-2.3.3.tgz#e6da46384590ae11b66af39d7f2ddcd43a34aa64"
+  integrity sha512-nUhgDucuyHyaPsDyVDnRsb5RUBIkP1MobSYUU1dDxwyPFj9vEMXOfX7tgja/1Tf7fk+S19HGQP7G8Qt/aQ0+IQ==
+  optionalDependencies:
+    lefthook-android-arm64 "2.3.3"
+    lefthook-darwin-arm64 "2.3.3"
+    lefthook-darwin-x64 "2.3.3"
+    lefthook-freebsd-arm64 "2.3.3"
+    lefthook-freebsd-x64 "2.3.3"
+    lefthook-linux-arm64 "2.3.3"
+    lefthook-linux-x64 "2.3.3"
+    lefthook-openbsd-arm64 "2.3.3"
+    lefthook-openbsd-x64 "2.3.3"
+    lefthook-windows-arm64 "2.3.3"
+    lefthook-windows-x64 "2.3.3"
+
 lerna@^9.0.0:
   version "9.0.3"
   resolved "https://registry.yarnpkg.com/lerna/-/lerna-9.0.3.tgz#6913f4306071953026f9660760c6d947a38f4c17"

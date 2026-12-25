@@ -1,0 +1,7 @@
+# Git hooks. Run `yarn lefthook install` once per clone to turn them on.
+# Reference: https://lefthook.dev/configuration/
+pre-commit:
+  jobs:
+    - name: biome
+      run: yarn -s biome check --write --no-errors-on-unmatched --files-ignore-unknown=true {staged_files}
+      stage_fixed: true
