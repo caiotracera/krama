@@ -17,7 +17,7 @@ built=$(grep -vE '\.test\.[jt]sx?$|/__snapshots__/' <<< "$files" || true)
 
 matches() { grep -qE "$1" <<< "$2" && echo true || echo false; }
 
-config='^(package\.json|yarn\.lock|lerna\.json|nx\.json|tsconfig\.json|babel\.config\.js|\.nvmrc)$|^plugins/|^scripts/generate-d-ts\.js$|^\.github/(workflows|actions|scripts)/'
+config='^(package\.json|yarn\.lock|lerna\.json|nx\.json|tsconfig\.json|babel\.config\.js|\.nvmrc)$|^plugins/|^scripts/(audit-packages|generate-d-ts)\.js$|^\.github/(workflows|actions|scripts)/'
 libraries='^packages/(common|helpers|icons|illustrations|system|tokens|yoga)/'
 
 # The native tests cover all library code except the web implementations.

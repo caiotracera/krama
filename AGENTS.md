@@ -40,6 +40,7 @@ yarn install:native                          # install the native dependencies (
 yarn test:native packages/yoga/src/Tag       # native tests, need install:native
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
 yarn pack:packages                           # build and pack what npm would get, into .packs/
+yarn audit:packages                          # security audit of what the published packages install
 yarn new MyComponent                         # scaffold a component, see "Adding a component"
 yarn dev:web                                 # Gatsby dev server for the docs
 ```
@@ -75,6 +76,7 @@ In the workspace, `main` and `types` point to `src`, so the docs, Jest and labna
 
 - Never edit build output (`dist/`, `.nx/`, `coverage/`) by hand. Rebuild instead.
 - Never hand-edit `yarn.lock`. Change `package.json` and run `yarn --ignore-scripts`. For `packages/labnative`, run it with `--cwd packages/labnative`.
+- Renovate updates the dependencies weekly, as set in `renovate.json`. It leaves out `packages/doc` and `packages/labnative`, and major versions wait for approval in its Dependency Dashboard issue.
 - Do not add dependencies for a few lines of code.
 - Native-only dependencies go in `packages/labnative/package.json`. If published code of a package imports one, also list it there as an optional peer dependency.
 - Do not touch `.env*` files.

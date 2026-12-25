@@ -70,6 +70,9 @@ jobs:
         run: yarn build:packages
       - name: Typecheck the published types
         run: yarn typecheck:dist
+      - name: Audit the runtime dependencies of the published packages
+        if: ${{ !cancelled() }}
+        run: yarn audit:packages
 
   build_docs:
     needs: changes

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "security:minimumReleaseAgeNpm",
+    ":semanticCommits"
+  ],
+  "description": [
+    "The repository is a GitHub fork, which Renovate skips unless forkProcessing is enabled.",
+    "ignorePaths: phase 3 replaces the Gatsby site, and the native modernization is deferred."
+  ],
+  "forkProcessing": "enabled",
+  "ignorePaths": ["packages/doc/**", "packages/labnative/**"],
+  "timezone": "Europe/Lisbon",
+  "schedule": ["* 0-6 * * 1"],
+  "prConcurrentLimit": 5,
+  "labels": ["dependencies"],
+  "vulnerabilityAlerts": {
+    "labels": ["dependencies", "security"]
+  },
+  "packageRules": [
+    {
+      "description": "Development dependencies: one pull request a week.",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "development dependencies"
+    },
+    {
+      "description": "Dependencies that users of the published packages install: one pull request a week.",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["dependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "runtime dependencies"
+    },
+    {
+      "description": "GitHub Actions: one pull request a week, major versions included.",
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "description": "A major version is a decision: ask for its pull request in the Dependency Dashboard issue.",
+      "matchManagers": ["npm", "nvm"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "description": "Peer ranges are part of the public API of the packages. Change them by hand.",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["peerDependencies"],
+      "enabled": false
+    },
+    {
+      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two.",
+      "matchPackageNames": ["react-dom", "sharp"],
+      "enabled": false
+    }
+  ]
+}
