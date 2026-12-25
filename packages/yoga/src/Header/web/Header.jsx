@@ -50,7 +50,7 @@ const Header = ({ link = null, logo = null, children = null, ...props }) => {
 };
 
 Header.propTypes = {
-  /** Use link to redirect clicking on the Gympass' logo */
+  /** Use link to redirect clicking on the logo */
   link: string,
   /** Use children to add whatever you want inside the header */
   children: node,
