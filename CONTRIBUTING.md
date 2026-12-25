@@ -68,6 +68,6 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
    ```
 
 4. Push your branch and open a pull request against `master` on [`caiotracera/yoga`](https://github.com/caiotracera/yoga/pulls):
-   - Describe what changed, why, and how it was verified, and link any related issue (for example, `Closes #2`).
+   - Fill in the pull request template, and link any related issue (for example, `Closes #2`).
    - Attach screenshots or recordings for visual changes.
    - Wait for GitHub Actions checks to pass before merging.

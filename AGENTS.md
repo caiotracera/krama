@@ -10,8 +10,10 @@ All packages live in `packages/` and are published under the `@kramaui/*` names.
 - `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Components read them through the theme in `packages/yoga/src/Theme`.
 - `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
-- `doc` (`@kramaui/doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`.
+- `doc` (`@kramaui/doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`. See `packages/doc/AGENTS.md`.
 - `labnative`: React Native playground app, one page per component in `packages/labnative/pages`.
+
+The reasons behind the fork, the styling engine and the tooling are in `docs/decisions/`. Read them before you replace any of those.
 
 ## Setup
 
@@ -42,7 +44,7 @@ yarn dev:web                                 # Gatsby dev server for the docs
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/master`. Any lint, type or test error makes it exit non-zero.
 
-CI runs the same lint and typecheck on every pull request.
+CI runs the same lint and typecheck, the full test suite, and the builds your files affect. `linter_and_tests` is the check that must pass to merge.
 
 ## Conventions the linter does not enforce
 
