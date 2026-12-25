@@ -1,6 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
+import { withPrefix } from 'gatsby';
 import { ThemeProvider } from '@kramaui/react';
 import { version } from '@kramaui/react/package.json';
 
@@ -88,7 +89,7 @@ const HomePage = () => (
       <link
         rel="icon"
         type="image/png"
-        href="/krama/favicon.png"
+        href={withPrefix('/favicon.png')}
         sizes="32x32"
       />
       <title>{metaTitle}</title>

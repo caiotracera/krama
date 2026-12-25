@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
 import { hexToRgb } from '@kramaui/common';
-import { navigate } from 'gatsby';
+import { navigate, withPrefix } from 'gatsby';
 import { arrayOf, func, bool, shape, number, string } from 'prop-types';
 
 import Arrow from 'images/arrow-dropdown.svg';
@@ -160,7 +160,7 @@ const ListItem = ({
   ].join('/')}`;
 
   const { pathname } = window.location;
-  const linkPath = prefix ? `/yoga${filteredUrl}` : filteredUrl;
+  const linkPath = withPrefix(filteredUrl);
   const isActive = window && pathname.replace(/\/$/, '') === linkPath;
 
   const onNavigate = () => {

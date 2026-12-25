@@ -1,6 +1,5 @@
 const config = {
   gatsby: {
-    pathPrefix: '/',
     siteUrl: 'https://github.com/caiotracera/krama',
   },
   siteMetadata: {
