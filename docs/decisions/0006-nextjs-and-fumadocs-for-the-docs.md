@@ -11,6 +11,7 @@ The Next.js App Router runs on React 19, and Fumadocs requires it. The library i
 ## Decision
 
 - Use Next.js, exported as static files, with Fumadocs for the layout, navigation, search, MDX and `llms.txt`. The site was built with Getting started and the Button pages before this was settled.
+- Deploy it with the Git integration of Vercel: `main` to production, and a preview for each pull request that changes components or documentation.
 - Build it in `packages/site`, beside the current site, until every page has moved.
 - Keep `packages/site` out of the workspaces, with its own `yarn.lock`. As a workspace, Yarn v1 would hoist packages that need React 19 next to the React 18 of the root, and the root `resolutions` would apply to them.
 - Run the live examples only in the browser, from the source of the library. The library needs `document` when it renders.

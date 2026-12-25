@@ -12,11 +12,10 @@ import {
   SearchDialogOverlay,
 } from 'fumadocs-ui/components/dialog/search';
 import type { SharedProps } from 'fumadocs-ui/contexts/search';
-import { basePath } from '@/lib/shared';
 
 /** Searches the index that the build exports, without a server. */
 export function StaticSearchDialog(props: SharedProps) {
-  const search = useStaticSearch({ from: `${basePath}/api/search` });
+  const search = useStaticSearch();
 
   return (
     <SearchDialog {...search} {...props}>

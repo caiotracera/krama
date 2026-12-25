@@ -1,11 +1,9 @@
 import path from 'node:path';
 import { createMDX } from 'fumadocs-mdx/next';
 import type { NextConfig } from 'next';
-import { basePath } from './lib/shared';
 
 const config: NextConfig = {
   output: 'export',
-  basePath,
   // Writes <page>/index.html, which every static host serves.
   trailingSlash: true,
   reactStrictMode: true,

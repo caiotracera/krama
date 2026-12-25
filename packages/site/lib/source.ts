@@ -1,7 +1,6 @@
 import { llms, loader } from 'fumadocs-core/source';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { defineDocs } from 'fumadocs-mdx/macro';
-import { basePath } from './shared';
 
 const docs = defineDocs({
   dir: 'content',
@@ -11,7 +10,7 @@ const docs = defineDocs({
 
 export const source = loader(docs.toFumadocsSource(), { baseUrl: '/' });
 
-/** The markdown copy of a page, without the base path. */
+/** The markdown copy of a page. */
 export const markdownUrl = (pageUrl: string) => `/llms.mdx${pageUrl}.md`;
 
 export const docsLlms = llms(source, {
@@ -25,7 +24,7 @@ export const docsLlms = llms(source, {
       .join('\n\n'),
   // The markdown copies are served under /llms.mdx.
   renderUrl: ({ url }) =>
-    basePath + (/^\/.*\.(md|txt)$/.test(url) ? `/llms.mdx${url}` : url),
+    /^\/.*\.(md|txt)$/.test(url) ? `/llms.mdx${url}` : url,
 });
 
 /** Responds with `llms.txt`, `llms-full.txt` or the markdown copy of a page. */

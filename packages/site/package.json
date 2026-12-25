@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "private": true,
   "license": "MIT",
+  "engines": {
+    "node": "22.x || 24.x"
+  },
   "scripts": {
     "build": "next build",
     "dev": "next dev",

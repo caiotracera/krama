@@ -1,5 +1,3 @@
-export const basePath = '/krama';
-
 export const siteName = 'Krama Design System';
 
 export const siteDescription =

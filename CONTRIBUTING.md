@@ -80,7 +80,7 @@ yarn install:site
 yarn dev:site
 ```
 
-Then open <http://localhost:3000/krama>.
+Then open <http://localhost:3000>. Pull requests that change components or documentation also get a preview deployment on Vercel.
 
 ## Verification and pull requests
 
