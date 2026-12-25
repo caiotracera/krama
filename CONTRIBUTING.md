@@ -55,7 +55,17 @@ The React Native dependencies are not included, because Web work does not need t
 yarn install:native
 ```
 
-### 4. Start the local docs app
+### 4. Git hooks
+
+Turn on the git hooks once per clone. `--ignore-scripts` keeps Lefthook from doing it during the install:
+
+```bash
+yarn lefthook install
+```
+
+On each commit, [`lefthook.yml`](lefthook.yml) runs Biome on the staged files, adds its fixes to the commit, and stops the commit if an error is left.
+
+### 5. Start the local docs app
 
 ```bash
 yarn dev:web
