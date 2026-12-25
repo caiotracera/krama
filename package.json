@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "audit:packages": "node ./scripts/audit-packages.js",
     "clean": "lerna clean -y && rm -rf .nx packages/*/dist packages/labnative/node_modules && yarn --cwd packages/doc gatsby clean",
     "install:native": "yarn --cwd packages/labnative --ignore-scripts --frozen-lockfile",
     "typecheck": "tsc --noEmit",
