@@ -8,7 +8,7 @@ import {
 } from '../theme';
 
 import { fontWeight } from '../font-weight';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 const color = (props: GeneratorProps['props']) =>
   generator({

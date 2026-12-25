@@ -1,9 +1,9 @@
-import { breakpoints, BreakpointsType } from '@kramaui/tokens';
+import { breakpoints, type BreakpointsType } from '@kramaui/tokens';
 
 import { css } from 'styled-components';
 
 import { not } from './media';
-import { Entries, Hide } from './types';
+import type { Entries, Hide } from './types';
 
 const availableBreakpoints = Object.entries(
   breakpoints,
@@ -41,10 +41,9 @@ const hide = (isNot = false) =>
     const [, nextBreakpoint] = availableBreakpoints[index + 1];
 
     acc[key] = css`
-      @media ${not(
-          isNot,
-        )} (min-width: ${breakpoint.width}px) and (max-width: ${nextBreakpoint.width -
-        1}px) {
+      @media ${not(isNot)} (min-width: ${breakpoint.width}px) and (max-width: ${
+        nextBreakpoint.width - 1
+      }px) {
         display: none !important;
       }
     `;

@@ -65,8 +65,9 @@ const Selector = styled.div`
       },
     },
   }) => css`
-    ${!disabled
-      ? `
+    ${
+      !disabled
+        ? `
           fieldset {
             ${
               isOpen || selected
@@ -91,7 +92,8 @@ const Selector = styled.div`
             }
           }
         `
-      : ''}
+        : ''
+    }
   `}
 `;
 
@@ -99,8 +101,9 @@ const Field = styled(Input)`
   pointer-events: none;
 
   ${({ value, isOpen, disabled }) => css`
-    ${isOpen && !disabled
-      ? css`
+    ${
+      isOpen && !disabled
+        ? css`
           & ~ legend {
             max-width: max-content;
           }
@@ -109,15 +112,18 @@ const Field = styled(Input)`
             ${labelTransition};
           }
         `
-      : ''}
+        : ''
+    }
 
-    ${value && !disabled
-      ? css`
+    ${
+      value && !disabled
+        ? css`
           & ~ label {
             ${labelTransition};
           }
         `
-      : ''}
+        : ''
+    }
   `}
 `;
 
@@ -284,7 +290,8 @@ const Dropdown = React.forwardRef(
     },
     ref,
   ) => {
-    const inputRef = ref || React.useRef(null);
+    const localRef = React.useRef(null);
+    const inputRef = ref || localRef;
     const selectedOption = options.find(item => item.selected === true);
     const [localSelectedItem, setLocalSelectedItem] = useState(selectedOption);
 
@@ -356,8 +363,8 @@ const Dropdown = React.forwardRef(
               >
                 {options.map((item, index) => (
                   <Option
+                    key={item.value}
                     {...getItemProps({
-                      key: item.value,
                       item,
                       isSelected: selectedItem === item,
                       highlighted: highlightedIndex === index,

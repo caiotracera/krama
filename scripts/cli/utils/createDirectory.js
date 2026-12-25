@@ -1,4 +1,4 @@
-const fs = require('fs');
+const fs = require('node:fs');
 
 const createDirectory = paths =>
   paths.forEach(path => {

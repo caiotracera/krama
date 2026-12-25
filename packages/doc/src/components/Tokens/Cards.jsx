@@ -35,28 +35,27 @@ const Card = styled.div`
 
 const Cards = ({ data, example }) => (
   <Wrapper>
-    {data &&
-      data.map(token => (
-        <Card
-          key={token.id}
-          property={example.property}
-          valueUnit={example.valueUnit}
-          value={token.value}
-        >
-          <Tag>
-            <strong>token: </strong>
-            {token.key}
-          </Tag>
-          <Tag>
-            <strong>alias: </strong>
-            {token.alias}
-          </Tag>
-          <Tag>
-            <strong>value: </strong>
-            {token.value}
-          </Tag>
-        </Card>
-      ))}
+    {data?.map(token => (
+      <Card
+        key={token.id}
+        property={example.property}
+        valueUnit={example.valueUnit}
+        value={token.value}
+      >
+        <Tag>
+          <strong>token: </strong>
+          {token.key}
+        </Tag>
+        <Tag>
+          <strong>alias: </strong>
+          {token.alias}
+        </Tag>
+        <Tag>
+          <strong>value: </strong>
+          {token.value}
+        </Tag>
+      </Card>
+    ))}
   </Wrapper>
 );
 

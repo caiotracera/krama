@@ -1,4 +1,3 @@
-/* eslint-disable no-underscore-dangle */
 const normalizeCSS = rule =>
   rule
     .join('\n')

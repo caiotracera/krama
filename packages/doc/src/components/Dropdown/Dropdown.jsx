@@ -135,8 +135,8 @@ function Dropdown({
             <OptionsList {...getMenuProps()}>
               {options.map((item, index) => (
                 <Option
+                  key={item.value}
                   {...getItemProps({
-                    key: item.value,
                     index,
                     item,
                     isActive: highlightedIndex === index,

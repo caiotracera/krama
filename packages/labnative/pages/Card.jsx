@@ -1,4 +1,3 @@
-/* eslint-disable no-undef, no-alert */
 import React from 'react';
 import { Card, PlanCard, EventCard, GymCard, Icon } from '@kramaui/react';
 import { Dumbbell, Star, User, Checkin } from '@kramaui/icons';

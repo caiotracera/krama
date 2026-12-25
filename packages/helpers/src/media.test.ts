@@ -1,8 +1,11 @@
-/* eslint-disable import/no-named-as-default-member */
-import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@kramaui/tokens';
+import {
+  breakpoints,
+  BREAKPOINTS_KEYS,
+  type BreakpointsKey,
+} from '@kramaui/tokens';
 
 import media, { matcher, not } from './media';
-import { Matcher } from './types';
+import type { Matcher } from './types';
 
 const formatCss = style =>
   Array.isArray(style)

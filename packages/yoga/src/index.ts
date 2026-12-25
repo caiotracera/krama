@@ -93,5 +93,5 @@ export {
   Popover,
   Spinner,
   NavigationMenu,
-  Theme,
+  type Theme,
 };

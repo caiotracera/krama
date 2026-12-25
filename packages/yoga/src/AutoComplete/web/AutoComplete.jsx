@@ -1,4 +1,4 @@
-/* eslint react/no-array-index-key: 0 */
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the parts have no id, and duplicates are allowed
 import React, { useState, useCallback, useRef, useEffect } from 'react';
 import Downshift from 'downshift';
 import { arrayOf, string, func, bool, shape } from 'prop-types';
@@ -82,9 +82,9 @@ const List = styled.ul`
     border-style: solid;
     border-color: ${autocomplete.border.color.typed};
 
-    border-color: ${error
-      ? colors.feedback.attention[1]
-      : autocomplete.border.color.typed};
+    border-color: ${
+      error ? colors.feedback.attention[1] : autocomplete.border.color.typed
+    };
 
     border-top-width: 0;
     border-bottom-left-radius: ${autocomplete.border.radius}px;
@@ -201,7 +201,7 @@ const AutoComplete = React.forwardRef(
         onStateChange={changes => {
           const { selectedItem, inputValue } = changes;
 
-          if (Object.prototype.hasOwnProperty.call(changes, 'selectedItem')) {
+          if (Object.hasOwn(changes, 'selectedItem')) {
             setUserValue(selectedItem);
           }
 
@@ -209,9 +209,7 @@ const AutoComplete = React.forwardRef(
             onSelect(selectedItem);
             onChange(selectedItem);
             handleCloseSuggestions();
-          } else if (
-            Object.prototype.hasOwnProperty.call(changes, 'inputValue')
-          ) {
+          } else if (Object.hasOwn(changes, 'inputValue')) {
             onChange(inputValue);
           }
         }}
@@ -243,7 +241,7 @@ const AutoComplete = React.forwardRef(
                 )
             : options;
 
-          if (!!inputValue && isOpen) {
+          if (inputValue && isOpen) {
             setIsSuggestionsOpen(true);
           }
 
@@ -289,8 +287,8 @@ const AutoComplete = React.forwardRef(
                 <List {...getMenuProps()} full={full} error={!!error}>
                   {suggestionList.map((option, optionIndex) => (
                     <Item
+                      key={`${option}${optionIndex}`}
                       {...getItemProps({
-                        key: `${option}${optionIndex}`,
                         index: optionIndex,
                         item: option,
                         selected: highlightedIndex === optionIndex,
@@ -299,7 +297,7 @@ const AutoComplete = React.forwardRef(
                       {option
                         .split(reg)
                         .map((part, index) =>
-                          !!inputValue && part.match(reg) ? (
+                          inputValue && part.match(reg) ? (
                             <Match key={index}>{part}</Match>
                           ) : (
                             <React.Fragment key={`unmatch-${index}`}>

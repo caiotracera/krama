@@ -67,15 +67,17 @@ const Border = styled.span`
         opacity: 0.8;
       }
 
-      ${hasRightMask &&
-      css`
+      ${
+        hasRightMask &&
+        css`
         ::after {
           ${baseMaskStyle}
           top: -${MASK_SIZE - DISCOUNT_HEIGHT + PLAN_LINE_HEIGHT}px;
           right: ${spacing.large}px;
           opacity: 0.5;
         }
-      `}
+      `
+      }
     `;
   }}
 `;

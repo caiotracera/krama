@@ -126,8 +126,9 @@ export const StyledItem = styled.li<{
 
     &:hover,
     &:focus {
-      ${!isActive &&
-      css`
+      ${
+        !isActive &&
+        css`
         background-color: ${backgroundColor.hover};
 
         ${StyledText} {
@@ -137,7 +138,8 @@ export const StyledItem = styled.li<{
         svg {
           fill: ${icon.fill.hover};
         }
-      `};
+      `
+      };
     }
 
     a {

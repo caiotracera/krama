@@ -42,7 +42,7 @@ Common root commands:
 | `yarn verify`          | Run lint, typecheck, and the tests related to your changes. Run it before a PR     |
 | `yarn dev:web`         | Start the local documentation site (`packages/doc`)                                |
 | `yarn new MyComponent` | Scaffold a new component                                                           |
-| `yarn lint:all`        | Run ESLint across all packages, TypeScript included                                |
+| `yarn lint:all`        | Lint and check the format of the repo with Biome                                   |
 | `yarn typecheck`       | Run `tsc --noEmit`                                                                 |
 | `yarn test <path>`     | Run the tests in one path, or all of them without a path                           |
 | `yarn test:web`        | Run Web component tests                                                            |

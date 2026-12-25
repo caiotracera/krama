@@ -1,0 +1,61 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "includes": [
+      "**",
+      "!packages/labnative/android",
+      "!packages/labnative/ios",
+      "!packages/labnative/metro.config.js",
+      "!packages/doc/content",
+      "!**/CHANGELOG.md",
+      "!**/*.svg"
+    ]
+  },
+  "formatter": { "indentStyle": "space" },
+  "javascript": {
+    "jsxRuntime": "reactClassic",
+    "formatter": { "quoteStyle": "single", "arrowParentheses": "asNeeded" }
+  },
+  "assist": { "enabled": false },
+  "linter": {
+    "domains": {
+      "react": "recommended",
+      "reactNative": "none",
+      "test": "recommended"
+    },
+    "rules": {
+      "preset": "recommended",
+      "correctness": {
+        "noUndeclaredVariables": "error",
+        "noUnusedFunctionParameters": "error",
+        "noUnusedImports": "error",
+        "noUnusedVariables": "error",
+        "useExhaustiveDependencies": "warn"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["**/*.test.*", "**/__tests__/**", "**/expectCssMatches.js"],
+      "javascript": {
+        "globals": [
+          "afterAll",
+          "afterEach",
+          "beforeAll",
+          "beforeEach",
+          "describe",
+          "expect",
+          "it",
+          "jest"
+        ]
+      },
+      "linter": {
+        "rules": {
+          "a11y": { "noSvgWithoutTitle": "off" },
+          "correctness": { "noComponentHookFactories": "off" }
+        }
+      }
+    }
+  ]
+}

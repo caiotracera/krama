@@ -1,4 +1,4 @@
-import { fontWeights } from '@kramaui/tokens';
+import type { fontWeights } from '@kramaui/tokens';
 
 type FontWeightsValues = typeof fontWeights | string | number;
 

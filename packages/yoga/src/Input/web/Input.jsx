@@ -66,15 +66,17 @@ const IconWrapper = styled.div`
       fill: ${input.font.color.default};
     }
 
-    ${disabled
-      ? `
+    ${
+      disabled
+        ? `
       cursor: not-allowed;
       pointer-events: none;
       svg {
         fill: ${colors.steady};
       }
     `
-      : ''}
+        : ''
+    }
   `}
 `;
 
@@ -121,7 +123,8 @@ const Input = React.forwardRef(
     },
     ref,
   ) => {
-    const inputRef = ref || useRef(null);
+    const localRef = useRef(null);
+    const inputRef = ref || localRef;
 
     const cleanField = e => {
       if (e.type === 'click' || e.key === 'Enter' || e.key === ' ') {

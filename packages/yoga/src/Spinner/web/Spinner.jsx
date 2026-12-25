@@ -60,6 +60,7 @@ const Spinner = React.forwardRef(
         aria-label="loading-icon"
       >
         <span className="spinner">
+          {/* biome-ignore lint/a11y/noSvgWithoutTitle: StyledSpinner has the label */}
           <svg className="circular" viewBox="22 22 44 44">
             <circle
               className="path"

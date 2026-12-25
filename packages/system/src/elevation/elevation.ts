@@ -1,5 +1,5 @@
 import { getElevation, generator } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 const elevation = (props: GeneratorProps['props']) =>
   generator({

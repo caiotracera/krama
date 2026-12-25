@@ -1,4 +1,3 @@
-/* eslint-disable no-undef */
 import React, { useState, useRef } from 'react';
 import { Button, Box } from '@kramaui/react';
 import { string } from 'prop-types';

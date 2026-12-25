@@ -6,8 +6,7 @@ const skeleton = theme(tokens);
 
 const CACHE_PLACEHOLDER = null;
 
-const withoutKey = (fn, key) =>
-  !{}.hasOwnProperty.call(fn, key) || key === 'prototype';
+const withoutKey = (fn, key) => !Object.hasOwn(fn, key) || key === 'prototype';
 
 const createFakeObj = (paths, object) => {
   const fn = props => paths.reduce((acc, path) => acc[path], props);

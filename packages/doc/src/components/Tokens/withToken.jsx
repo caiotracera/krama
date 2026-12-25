@@ -15,6 +15,7 @@ const getKeys = (tokensModule, values) => {
 };
 
 const withToken = Component => {
+  // biome-ignore lint/correctness/noComponentHookFactories: higher-order component
   const WithToken = ({ token, ...rest }) => {
     const tokensModule = yogaTokensModule[token];
     const tokensValues = [...new Set(Object.values(tokensModule))];

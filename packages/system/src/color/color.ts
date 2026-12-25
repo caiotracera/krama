@@ -1,5 +1,5 @@
 import { getColor, generator } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 const backgroundColor = (props: GeneratorProps['props']) =>
   generator({

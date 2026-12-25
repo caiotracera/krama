@@ -21,7 +21,9 @@ const Heading = ({ children, noPadding = false, ...props }) => {
   };
 
   if (Array.isArray(children)) {
-    children.forEach(child => defineComponent(child));
+    children.forEach(child => {
+      defineComponent(child);
+    });
   } else {
     defineComponent(children);
   }

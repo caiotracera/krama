@@ -1,4 +1,3 @@
-/* eslint-disable no-useless-escape */
 const config = require('./config');
 
 const plugins = [

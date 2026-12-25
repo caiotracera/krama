@@ -128,7 +128,7 @@ Banner.propTypes = {
   secondaryButton: (props, propName, componentName) => {
     const { primaryButton } = props;
 
-    if (!primaryButton && !!props[propName]) {
+    if (!primaryButton && props[propName]) {
       return new Error(
         `The ${propName} must only be used ensemble with the primaryButton.`,
       );

@@ -1,4 +1,4 @@
-const fs = require('fs');
+const fs = require('node:fs');
 
 const editIndexFiles = (name, paths, platform) => {
   const indexPath = `${paths.base}/index.ts`;

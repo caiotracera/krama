@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the icons are never reordered
 import React, { useState, useEffect } from 'react';
 import { PanResponder } from 'react-native';
 import styled, { withTheme } from 'styled-components';
@@ -43,7 +44,7 @@ const Rating = ({
   const [swipping, toggleSwipping] = useState(false);
 
   function getCurrentRating(swipeValue) {
-    let currentRating = 1;
+    let currentRating;
 
     if (swipeValue > wrapperLayout.width) {
       currentRating = max;

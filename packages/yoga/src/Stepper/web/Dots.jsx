@@ -49,18 +49,20 @@ const DotWrapper = styled.div`
         left: 50%;
         top: 10px;
 
-        color: ${active
-          ? stepper.label.color[state]
-          : stepper.label.color.inactive};
+        color: ${
+          active ? stepper.label.color[state] : stepper.label.color.inactive
+        };
       }
 
       ${Dot} {
         position: absolute;
         top: -10px;
 
-        background-color: ${active
-          ? stepper.dot.backgroundColor[state]
-          : stepper.dot.backgroundColor.inactive};
+        background-color: ${
+          active
+            ? stepper.dot.backgroundColor[state]
+            : stepper.dot.backgroundColor.inactive
+        };
       }
     `;
   }}

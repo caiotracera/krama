@@ -66,9 +66,9 @@ const Header = styled.button`
   }) => {
     return `
   padding:${getVerticalPadding(accordion, small)}px ${getHorizontalPadding(
-      accordion,
-      hasHorizontalPadding,
-    )}px;
+    accordion,
+    hasHorizontalPadding,
+  )}px;
 `;
   }}
 

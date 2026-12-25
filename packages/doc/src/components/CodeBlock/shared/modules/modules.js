@@ -1,15 +1,14 @@
-import * as YogaComponents from '@kramaui/react';
+import * as YogaWebComponents from '@kramaui/react';
 import * as YogaSystem from '@kramaui/system';
 import * as YogaIcons from '@kramaui/icons';
 import * as YogaIllustrations from '@kramaui/illustrations';
 import * as YogaHelpers from '@kramaui/helpers';
 
-const YogaNativeComponents = {
+const YogaComponents = {
+  ...YogaWebComponents,
   GymCard: undefined,
   Result: undefined,
 };
-
-Object.assign(YogaComponents, YogaNativeComponents);
 
 const NativeComponents = {
   ActivityIndicator: undefined,

@@ -1,6 +1,6 @@
 import { toPx } from '../unit';
 import { compose, generator, getSpacing } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 const display = (props: GeneratorProps['props']) =>
   generator({

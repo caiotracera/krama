@@ -197,7 +197,8 @@ const Input = React.forwardRef(
     },
     ref,
   ) => {
-    const inputRef = ref || useRef(null);
+    const localRef = useRef(null);
+    const inputRef = ref || localRef;
 
     const [focused, setFocused] = useState(false);
     const [typed, setTyped] = useState(Boolean(value));

@@ -1,5 +1,3 @@
-/* eslint-disable no-console */
-
 const deprecated = (propType, explanation) => {
   return function validate(props, propName, componentName, ...rest) {
     if (props[propName] != null) {

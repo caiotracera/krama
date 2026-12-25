@@ -98,14 +98,7 @@ export type ColorVariant =
   | 'white';
 
 export type Breakpoint =
-  | 'xxs'
-  | 'xs'
-  | 'sm'
-  | 'md'
-  | 'lg'
-  | 'xl'
-  | 'xxl'
-  | 'xxxl';
+  'xxs' | 'xs' | 'sm' | 'md' | 'lg' | 'xl' | 'xxl' | 'xxxl';
 
 /** A value per breakpoint, for props such as `md` and `md-start`. */
 export type BreakpointProps<Value> = {

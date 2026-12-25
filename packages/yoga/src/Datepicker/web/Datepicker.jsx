@@ -1,4 +1,3 @@
-/* eslint-disable react/jsx-props-no-spreading */
 import React, { useEffect, useRef, useState, useCallback } from 'react';
 import { Booking, BookingFilled } from '@kramaui/icons';
 import styled, { css } from 'styled-components';

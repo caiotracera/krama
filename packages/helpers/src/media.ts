@@ -1,9 +1,13 @@
-import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@kramaui/tokens';
+import {
+  breakpoints,
+  BREAKPOINTS_KEYS,
+  type BreakpointsKey,
+} from '@kramaui/tokens';
 
 import { css } from 'styled-components';
 
 import hide from './hide';
-import { Matcher, Media, Width } from './types';
+import type { Matcher, Media, Width } from './types';
 
 const availableBreakpoints = BREAKPOINTS_KEYS as BreakpointsKey[];
 

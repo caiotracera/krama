@@ -18,6 +18,7 @@ const Menu = ({ children, onMouseHover = true }) => {
   }
 
   return (
+    // biome-ignore lint/a11y/noStaticElementInteractions: it only tracks the pointer
     <div onMouseEnter={handleOpenMenu} onMouseLeave={handleOpenMenu}>
       <MenuRoot sideOffset={5} modal={false} defaultOpen open={isOpen}>
         {children}

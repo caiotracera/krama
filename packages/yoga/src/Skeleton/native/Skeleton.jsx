@@ -15,21 +15,21 @@ const StyledSkeleton = styled.View`
   ${heights}
 
    ${({
-    color,
-    type,
-    variant,
-    theme: {
-      yoga: {
-        components: {
-          skeleton: {
-            border: { [type]: borderRadius },
-            height: { [type]: { [variant]: height } = {} },
-            background: { [color]: backgroundColor },
-          },
-        },
-      },
-    },
-  }) => `
+     color,
+     type,
+     variant,
+     theme: {
+       yoga: {
+         components: {
+           skeleton: {
+             border: { [type]: borderRadius },
+             height: { [type]: { [variant]: height } = {} },
+             background: { [color]: backgroundColor },
+           },
+         },
+       },
+     },
+   }) => `
     background-color: ${backgroundColor};
     ${borderRadius ? `border-radius: ${borderRadius}px;` : ''}
     ${height ? `height: ${height}px;` : ''}
@@ -91,7 +91,7 @@ Skeleton.propTypes = {
   variant: (props, propName, componentName) => {
     const { type } = props;
 
-    if (type !== 'text' && !!props[propName]) {
+    if (type !== 'text' && props[propName]) {
       return new Error(
         `The ${propName} prop must only be used when the type is equal to "text".`,
       );

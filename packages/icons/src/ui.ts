@@ -136,6 +136,7 @@ import Loop from './svg/loop.svg';
 import MailRead from './svg/mail_read.svg';
 import MailUnread from './svg/mail_unread.svg';
 import ManualInvite from './svg/manual_invite.svg';
+// biome-ignore lint/suspicious/noShadowRestrictedNames: the icon is exported with this name
 import Map from './svg/map.svg';
 import MapBase from './svg/map_base.svg';
 import MapPin from './svg/map_pin.svg';

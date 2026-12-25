@@ -44,7 +44,7 @@ const Options = ({
   return (
     <>
       <PickerStyled
-        selectedValue={selected && selected.value}
+        selectedValue={selected?.value}
         onValueChange={itemValue =>
           setSelected(options.find(option => option.value === itemValue))
         }

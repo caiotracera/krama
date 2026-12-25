@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: static fixture, never reordered
 import React from 'react';
 import { render } from '@testing-library/react';
 import { Help, Doc, MenuMore } from '@kramaui/icons';
@@ -75,7 +76,6 @@ describe('<NavigationMenu />', () => {
 
             <NavigationMenu.Items>
               {itemGroups.map((group, index) => (
-                // eslint-disable-next-line react/no-array-index-key -- static fixture, never reordered
                 <NavigationMenu.ItemsGroup key={index}>
                   {group.map(item => (
                     <NavigationMenu.Item
@@ -87,14 +87,13 @@ describe('<NavigationMenu />', () => {
                       wrapper={renderWrapper}
                       tag={item.tag}
                     >
-                      {item.subitems &&
-                        item.subitems.map(({ label }) => (
-                          <NavigationMenu.Subitem
-                            key={label}
-                            label={label}
-                            wrapper={renderWrapper}
-                          />
-                        ))}
+                      {item.subitems?.map(({ label }) => (
+                        <NavigationMenu.Subitem
+                          key={label}
+                          label={label}
+                          wrapper={renderWrapper}
+                        />
+                      ))}
                     </NavigationMenu.Item>
                   ))}
                 </NavigationMenu.ItemsGroup>
