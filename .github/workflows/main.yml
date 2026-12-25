@@ -86,3 +86,6 @@ jobs:
         run: npm rebuild sharp
       - name: Build the docs site
         run: yarn build:doc
+        env:
+          # In CI each Gatsby process waits up to a minute to send telemetry.
+          GATSBY_TELEMETRY_DISABLED: 1

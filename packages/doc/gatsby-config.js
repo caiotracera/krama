@@ -10,7 +10,15 @@ const plugins = [
       allExtensions: true,
     },
   },
-  'gatsby-transformer-react-docgen',
+  {
+    resolve: 'gatsby-transformer-react-docgen',
+    // The docs Babel config has no TypeScript support, so without these options
+    // the parser fails on every TypeScript file of the library.
+    options: {
+      babelrc: false,
+      configFile: false,
+    },
+  },
   {
     resolve: 'gatsby-plugin-react-svg',
     options: {
