@@ -47,6 +47,7 @@ const getBuilderTokens = (builder, tokens) => {
  * @returns {Object.<string, string | number>} theme object with tokens sent to styled-components' <ThemeProvider />
  */
 const getTheme = ({ locale, theme }) => {
+  // biome-ignore lint/performance/noDynamicNamespaceImportAccess: the locale is only known at runtime
   const tokens = yogaTokens[locale] || yogaTokens.default;
   const customTokens = getBuilderTokens(theme, tokens);
 

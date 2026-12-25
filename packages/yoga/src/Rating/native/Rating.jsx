@@ -1,5 +1,5 @@
 // biome-ignore-all lint/suspicious/noArrayIndexKey: the icons are never reordered
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { PanResponder } from 'react-native';
 import styled, { withTheme } from 'styled-components';
 import { number, func, bool, shape } from 'prop-types';
@@ -20,12 +20,14 @@ const RatingWrapper = styled.View`
   `}
 `;
 
+const noop = () => {};
+
 /** Use the Rating component to view other people's opinions and experiences. */
 const Rating = ({
   value = undefined,
   max = 5,
   readOnly = true,
-  onRate = {},
+  onRate = noop,
   theme: {
     yoga: {
       colors,
@@ -43,21 +45,28 @@ const Rating = ({
   const [swipeRating, setSwipeRating] = useState(0);
   const [swipping, toggleSwipping] = useState(false);
 
-  function getCurrentRating(swipeValue) {
-    let currentRating;
-
-    if (swipeValue > wrapperLayout.width) {
-      currentRating = max;
-    } else if (swipeValue <= 0) {
-      currentRating = 0;
-    } else {
-      currentRating = Math.round(swipeValue / (wrapperLayout.width / max));
-    }
-
-    return currentRating || 1;
-  }
+  // The gestures call the current onRate, and a new one does not replace them.
+  const onRateRef = useRef(onRate);
 
   useEffect(() => {
+    onRateRef.current = onRate;
+  }, [onRate]);
+
+  useEffect(() => {
+    function getCurrentRating(swipeValue) {
+      let currentRating;
+
+      if (swipeValue > wrapperLayout.width) {
+        currentRating = max;
+      } else if (swipeValue <= 0) {
+        currentRating = 0;
+      } else {
+        currentRating = Math.round(swipeValue / (wrapperLayout.width / max));
+      }
+
+      return currentRating || 1;
+    }
+
     const responder = PanResponder.create({
       onStartShouldSetPanResponder: () => true,
       onStartShouldSetPanResponderCapture: () => true,
@@ -77,12 +86,12 @@ const Rating = ({
       onPanResponderRelease: ({ nativeEvent: { pageX } }) => {
         setSwipeRating(0);
         toggleSwipping(false);
-        onRate(getCurrentRating(pageX - wrapperLayout.x));
+        onRateRef.current(getCurrentRating(pageX - wrapperLayout.x));
       },
     });
 
     setPanResponder(responder);
-  }, [wrapperLayout]);
+  }, [wrapperLayout, max]);
 
   return (
     <RatingWrapper

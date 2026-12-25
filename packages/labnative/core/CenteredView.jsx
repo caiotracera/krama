@@ -9,6 +9,7 @@ const CenteredView = props => {
 
   return (
     <ThemeProvider theme={useV3Theme ? v3theme : null}>
+      {/* biome-ignore lint/complexity/noUselessFragments: ThemeProvider takes a single child */}
       <>
         <View
           style={{

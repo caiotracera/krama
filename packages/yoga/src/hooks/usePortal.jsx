@@ -22,7 +22,7 @@ const addRootElement = rootElement => {
   );
 };
 
-export const usePortal = id => {
+export function usePortal(id) {
   const rootElementRef = useRef(null);
 
   useEffect(() => {
@@ -55,4 +55,4 @@ export const usePortal = id => {
   };
 
   return getRootElemement();
-};
+}

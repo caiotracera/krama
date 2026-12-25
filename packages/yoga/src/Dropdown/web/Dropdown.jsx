@@ -295,6 +295,7 @@ const Dropdown = React.forwardRef(
     const selectedOption = options.find(item => item.selected === true);
     const [localSelectedItem, setLocalSelectedItem] = useState(selectedOption);
 
+    // biome-ignore lint/correctness/useExhaustiveDependencies: a new list of options resets the selection
     useEffect(() => {
       setLocalSelectedItem(selectedOption);
     }, [options]);

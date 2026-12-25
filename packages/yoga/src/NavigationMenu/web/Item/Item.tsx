@@ -10,7 +10,7 @@ type ItemProps = {
   label: string;
   responsive?: boolean;
   tag?: string;
-  wrapper: React.FunctionComponent<any>;
+  wrapper: React.ComponentType<{ children: React.ReactNode }>;
 };
 
 const Item = ({

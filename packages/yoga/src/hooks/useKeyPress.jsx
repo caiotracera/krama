@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export const useKeyPress = targetKey => {
+export function useKeyPress(targetKey) {
   const [keyPressed, setKeyPressed] = useState(false);
 
   useEffect(() => {
@@ -24,4 +24,4 @@ export const useKeyPress = targetKey => {
   }, [targetKey]);
 
   return keyPressed;
-};
+}

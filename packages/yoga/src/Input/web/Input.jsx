@@ -161,6 +161,7 @@ const Input = React.forwardRef(
     const leftElementRef = useRef(null);
     const [leftElementTextIndent, setLeftElementTextIndent] = useState(0);
 
+    // biome-ignore lint/correctness/useExhaustiveDependencies: a new element can have another width
     useLayoutEffect(() => {
       if (leftElementRef.current) {
         setLeftElementTextIndent(`${leftElementRef.current.offsetWidth}px`);

@@ -48,5 +48,6 @@ export type Between = (min: BreakpointsKey, max: BreakpointsKey) => Match;
 
 type Match = (
   first: TemplateStringsArray | CSSObject,
+  // biome-ignore lint/suspicious/noExplicitAny: functions of any props, as in `css`
   ...interpolations: any[]
 ) => FlattenSimpleInterpolation;

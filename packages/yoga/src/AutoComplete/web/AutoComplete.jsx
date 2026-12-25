@@ -192,7 +192,7 @@ const AutoComplete = React.forwardRef(
 
       window.addEventListener('keyup', handleKeyUp);
       return () => window.removeEventListener('keyup', handleKeyUp);
-    }, []);
+    }, [handleCloseSuggestions]);
 
     return (
       <Downshift

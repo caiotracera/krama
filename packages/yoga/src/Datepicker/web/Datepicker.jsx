@@ -192,29 +192,20 @@ function Datepicker({
 
   const triggerOnOpen = useCallback(() => {
     if (onOpen) onOpen(open === 'true');
-  }, [open]);
+  }, [open, onOpen]);
 
   const onBlur = () => {
     setOpen(false.toString());
     triggerOnOpen();
   };
 
-  const checkInputFilled = () => {
-    if (type === 'range') {
-      if (!customOnSelectRange)
-        setInputFilled(!!(startDateLocal && endDateLocal));
-      else {
-        setInputFilled(startDateLocal && endDateLocal);
-      }
-    } else {
-      setInputFilled(startDate);
-    }
-  };
-
   useEffect(() => {
-    checkInputFilled();
-  }, [startDate, startDateLocal, endDateLocal]);
+    setInputFilled(
+      Boolean(type === 'range' ? startDateLocal && endDateLocal : startDate),
+    );
+  }, [type, startDate, startDateLocal, endDateLocal]);
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: it reports new dates, and a new callback on each render would loop
   useEffect(() => {
     setStartDateLocal(startDate);
     setEndDateLocal(endDate);

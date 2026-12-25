@@ -31,7 +31,12 @@
         "noUnusedFunctionParameters": "error",
         "noUnusedImports": "error",
         "noUnusedVariables": "error",
-        "useExhaustiveDependencies": "warn"
+        "useExhaustiveDependencies": {
+          "level": "error",
+          "options": {
+            "hooks": [{ "name": "useCombinedRefs", "stableResult": true }]
+          }
+        }
       }
     }
   },
@@ -53,7 +58,8 @@
       "linter": {
         "rules": {
           "a11y": { "noSvgWithoutTitle": "off" },
-          "correctness": { "noComponentHookFactories": "off" }
+          "correctness": { "noComponentHookFactories": "off" },
+          "performance": { "noDynamicNamespaceImportAccess": "off" }
         }
       }
     }

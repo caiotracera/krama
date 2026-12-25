@@ -15,21 +15,11 @@ const getComponentThemes = (theme: themeTypes) => {
   };
 
   const { colors, baseFont, baseFontSize } = theme;
-  const components = Object.entries(componentThemes).reduce(
-    (componentsStyles, [names, themed]) => {
-      const name = names.toLowerCase();
-
-      return {
-        ...componentsStyles,
-        [name]: themed({
-          ...theme,
-          colors,
-          baseFont,
-          baseFontSize,
-        }),
-      };
-    },
-    {},
+  const components = Object.fromEntries(
+    Object.entries(componentThemes).map(([name, themed]) => [
+      name.toLowerCase(),
+      themed({ ...theme, colors, baseFont, baseFontSize }),
+    ]),
   ) as OutputObject;
 
   return { components };

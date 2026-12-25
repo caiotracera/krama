@@ -145,4 +145,27 @@ describe('<Snackbar />', () => {
 
     expect(onCloseMock).toHaveBeenCalledTimes(1);
   });
+
+  it('should call the current onClose without restarting the timer', () => {
+    jest.useFakeTimers();
+
+    const first = jest.fn();
+    const second = jest.fn();
+    const renderSnackbar = onClose => (
+      <ThemeProvider>
+        <Snackbar open duration={1000} message="Hello" onClose={onClose} />
+      </ThemeProvider>
+    );
+
+    const { rerender } = render(renderSnackbar(first));
+
+    jest.advanceTimersByTime(600);
+    rerender(renderSnackbar(second));
+    jest.advanceTimersByTime(400);
+
+    expect(first).not.toHaveBeenCalled();
+    expect(second).toHaveBeenCalledTimes(1);
+
+    jest.useRealTimers();
+  });
 });

@@ -129,41 +129,39 @@ const Dialog = React.forwardRef(
       return () => document.removeEventListener('keydown', keyPress);
     }, [keyPress]);
 
-    return isOpen ? (
-      createPortal(
-        <Overlay
-          onClick={closeDialog}
-          onClose={onClose}
-          ref={dialogRef}
-          zIndex={zIndex}
-        >
-          <FocusLock
-            as={StyledDialog}
-            lockProps={lockProps}
-            returnFocus
-            disabled={!isOpen}
-            className={className}
-            onActivation={focusOnFirstProgrammaticFocusableElement}
+    return isOpen
+      ? createPortal(
+          <Overlay
+            onClick={closeDialog}
+            onClose={onClose}
+            ref={dialogRef}
+            zIndex={zIndex}
           >
-            {isCloseButtonVisible && (
-              <Box d="flex" justifyContent="flex-end" w="100%">
-                <CloseButton
-                  aria-label={closeLabel}
-                  icon={Close}
-                  inverted
-                  secondary
-                  onClick={onClose}
-                />
-              </Box>
-            )}
-            {children}
-          </FocusLock>
-        </Overlay>,
-        dialogElement,
-      )
-    ) : (
-      <></>
-    );
+            <FocusLock
+              as={StyledDialog}
+              lockProps={lockProps}
+              returnFocus
+              disabled={!isOpen}
+              className={className}
+              onActivation={focusOnFirstProgrammaticFocusableElement}
+            >
+              {isCloseButtonVisible && (
+                <Box d="flex" justifyContent="flex-end" w="100%">
+                  <CloseButton
+                    aria-label={closeLabel}
+                    icon={Close}
+                    inverted
+                    secondary
+                    onClick={onClose}
+                  />
+                </Box>
+              )}
+              {children}
+            </FocusLock>
+          </Overlay>,
+          dialogElement,
+        )
+      : null;
   },
 );
 

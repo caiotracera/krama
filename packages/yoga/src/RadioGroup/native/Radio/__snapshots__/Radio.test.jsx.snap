@@ -41,47 +41,6 @@ exports[`<RadioGroup /> <RadioGroup.Radio /> Snapshots should match snapshot wit
 />
 `;
 
-exports[`<RadioGroup /> <RadioGroup.Radio /> Snapshots should match snapshot with default radio 2`] = `
-<View
-  accessibilityState={
-    {
-      "busy": undefined,
-      "checked": undefined,
-      "disabled": false,
-      "expanded": undefined,
-      "selected": undefined,
-    }
-  }
-  accessible={true}
-  checked={false}
-  disabled={false}
-  focusable={true}
-  onClick={[Function]}
-  onResponderGrant={[Function]}
-  onResponderMove={[Function]}
-  onResponderRelease={[Function]}
-  onResponderTerminate={[Function]}
-  onResponderTerminationRequest={[Function]}
-  onStartShouldSetResponder={[Function]}
-  pressed={false}
-  style={
-    [
-      {
-        "alignItems": "center",
-        "backgroundColor": "#FFFFFF",
-        "borderColor": "#D8385E",
-        "borderRadius": 9999,
-        "borderStyle": "solid",
-        "borderWidth": 2,
-        "height": 20,
-        "justifyContent": "center",
-        "width": 20,
-      },
-    ]
-  }
-/>
-`;
-
 exports[`<RadioGroup /> <RadioGroup.Radio /> Snapshots should match snapshot with default radio pressed 1`] = `
 <View
   accessibilityState={

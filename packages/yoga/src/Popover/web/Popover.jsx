@@ -37,7 +37,7 @@ const Popover = React.forwardRef(
       return () => {
         document.removeEventListener('click', handleClickOutside, true);
       };
-    }, [setIsPopoverOpen]);
+    }, []);
 
     const handleShowPopover = () => {
       setIsPopoverOpen(true);

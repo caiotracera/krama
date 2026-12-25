@@ -1,5 +1,5 @@
-const handleItems = edges =>
-  edges
+const handleItems = edges => ({
+  items: edges
     .map(
       ({
         node: {
@@ -8,10 +8,8 @@ const handleItems = edges =>
       }) => slug,
     )
     .filter(slug => slug !== '/')
-    .sort()
-    .reduce((acc, cur) => ({ ...acc, items: [...acc.items, cur] }), {
-      items: [],
-    });
+    .sort(),
+});
 
 const handleNavigation = (edges, items) =>
   items.map(slug => {

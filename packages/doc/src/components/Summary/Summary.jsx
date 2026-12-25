@@ -97,24 +97,20 @@ AnchorList.propTypes = {
 const Summary = () => {
   const [anchors, setAnchors] = useState([]);
 
-  useEffect(
-    () => {
-      if (hasWindow) {
-        const headings = Array.from(
-          document.querySelectorAll('h2, h3, h4, h5, h6'),
-        )
-          .filter(item => item.id)
-          .map(({ tagName: [, level], textContent: value, id }) => ({
-            depth: Number(level),
-            value,
-            id,
-          }));
+  const href = hasWindow ? window.location.href : null;
 
-        setAnchors(headings);
-      }
-    },
-    hasWindow ? [window.location.href] : null,
-  );
+  // biome-ignore lint/correctness/useExhaustiveDependencies: each page has its own headings
+  useEffect(() => {
+    const headings = Array.from(document.querySelectorAll('h2, h3, h4, h5, h6'))
+      .filter(item => item.id)
+      .map(({ tagName: [, level], textContent: value, id }) => ({
+        depth: Number(level),
+        value,
+        id,
+      }));
+
+    setAnchors(headings);
+  }, [href]);
 
   return anchors.length ? (
     <TableOfContent>

@@ -5,7 +5,7 @@ import * as Styles from './styles';
 type SubitemProps = {
   active?: boolean;
   label: string;
-  wrapper: React.FunctionComponent<any>;
+  wrapper: React.ComponentType<{ children: React.ReactNode }>;
 };
 
 const Subitem = ({ active = false, label, wrapper: Wrapper }: SubitemProps) => {

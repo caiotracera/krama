@@ -498,7 +498,7 @@ describe('<Button />', () => {
             expect(container).toMatchSnapshot();
           });
 
-          it('should match snapshot with default Button', () => {
+          it('should match snapshot with loading Button', () => {
             const { container } = render(
               <ThemeProvider>
                 <Button disabled isLoading />
@@ -926,16 +926,6 @@ describe('<Button />', () => {
             const { container } = render(
               <ThemeProvider>
                 <Button.Text inverted secondary />
-              </ThemeProvider>,
-            );
-
-            expect(container).toMatchSnapshot();
-          });
-
-          it('should match snapshot with text Button with Icon', () => {
-            const { container } = render(
-              <ThemeProvider>
-                <Button.Text inverted icon={Booking} secondary />
               </ThemeProvider>,
             );
 

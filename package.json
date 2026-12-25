@@ -16,7 +16,7 @@
     "dev:web": "lerna run dev --scope=@kramaui/doc --stream",
     "dev:native:android": "yarn --cwd packages/labnative android",
     "dev:native:ios": "yarn --cwd packages/labnative ios",
-    "lint": "biome check",
+    "lint": "biome check --error-on-warnings",
     "lint:fix": "biome check --write",
     "lint:yoga": "yarn lint packages/yoga",
     "lint:doc": "yarn lint packages/doc",

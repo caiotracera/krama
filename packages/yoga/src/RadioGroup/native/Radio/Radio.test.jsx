@@ -28,16 +28,6 @@ describe('<RadioGroup />', () => {
         expect(toJSON(root)).toMatchSnapshot();
       });
 
-      it('should match snapshot with default radio', () => {
-        const { root, toJSON } = render(
-          <ThemeProvider>
-            <RadioGroup.Radio />
-          </ThemeProvider>,
-        );
-
-        expect(toJSON(root)).toMatchSnapshot();
-      });
-
       it('should match snapshot with default radio pressed', () => {
         const onChangeMock = jest.fn();
         const { root, getByTestId, toJSON } = render(

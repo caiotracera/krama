@@ -135,7 +135,7 @@ type BottomItemProps = {
   active?: boolean;
   icon?: IconType;
   label: string;
-  wrapper: React.FunctionComponent<any>;
+  wrapper: React.ComponentType<{ children: React.ReactNode }>;
 };
 
 const BottomItem = ({

@@ -86,6 +86,7 @@ const Snackbar = forwardRef((props, ref) => {
     },
   }));
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: the effect itself changes the message on screen
   useEffect(() => {
     if (wrapperRef.current && currentProps.message) {
       wrapperRef.current.close(() => {
