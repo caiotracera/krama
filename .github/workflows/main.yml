@@ -1,26 +1,74 @@
 name: Yoga
 
-on: pull_request
+on:
+  pull_request:
+  push:
+    branches: [master]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # A new push replaces the running checks of a pull request, never of master.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# The branch rules require every job below. A job skipped by its `if` counts as
+# passed, so `changes` must be required too: if it fails, the others are skipped.
 jobs:
-  linter_and_tests:
+  changes:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      code: ${{ steps.filter.outputs.code }}
+      packages: ${{ steps.filter.outputs.packages }}
+      docs: ${{ steps.filter.outputs.docs }}
     steps:
-    - uses: actions/checkout@v7
-    - uses: actions/setup-node@v7
-      with:
-        node-version-file: .nvmrc
-        cache: 'yarn'
-        cache-dependency-path: yarn.lock
-    - name: Install dependencies
-      run: yarn --ignore-scripts
-    - name: Rebuild sharp (needed by the Gatsby doc build)
-      run: npm rebuild sharp
-    - name: Run linter
-      run: yarn lint:all
-    - name: Run typecheck
-      run: yarn typecheck
-    - name: Run tests
-      run: yarn test:coverage
-    - name: Run build
-      run: yarn build
+      - uses: actions/checkout@v7
+        with:
+          # The merge commit and its parents, enough to diff against the base.
+          fetch-depth: 2
+      - name: Find what the changed files affect
+        id: filter
+        run: .github/scripts/changes.sh >> "$GITHUB_OUTPUT"
+
+  checks:
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - name: Run linter
+        run: yarn lint:all
+      - name: Run typecheck
+        if: ${{ !cancelled() }}
+        run: yarn typecheck
+      - name: Run tests
+        if: ${{ !cancelled() }}
+        run: yarn test:coverage
+
+  build_packages:
+    needs: changes
+    if: needs.changes.outputs.packages == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - name: Build packages
+        run: yarn build:packages
+
+  build_docs:
+    needs: changes
+    if: needs.changes.outputs.docs == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+      - name: Rebuild sharp (needed by Gatsby)
+        run: npm rebuild sharp
+      - name: Build the docs site
+        run: yarn build:doc
