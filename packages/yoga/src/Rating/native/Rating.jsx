@@ -43,7 +43,7 @@ const Rating = ({
   const [swipping, toggleSwipping] = useState(false);
 
   function getCurrentRating(swipeValue) {
-    let currentRating = 1;
+    let currentRating;
 
     if (swipeValue > wrapperLayout.width) {
       currentRating = max;

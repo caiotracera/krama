@@ -57,7 +57,8 @@ const TextArea = React.forwardRef(
     const [textAreaValue, setTextAreaValue] = useState(value);
     const [typed, setTyped] = useState(Boolean(value));
 
-    const textAreaRef = ref || useRef(null);
+    const localRef = useRef(null);
+    const textAreaRef = ref || localRef;
 
     useEffect(() => {
       setTextAreaValue(value);

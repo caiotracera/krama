@@ -1,4 +1,4 @@
-/* eslint-disable no-undef */
+/* eslint-disable react/no-array-index-key -- static tokens, never reordered */
 import React, { useContext } from 'react';
 import { string, bool } from 'prop-types';
 import Highlight, { defaultProps } from 'prism-react-renderer';
@@ -41,7 +41,8 @@ const Pre = styled.pre`
 `;
 
 const PrismHighlight = ({ code = undefined, liveEditor = false }) => {
-  const highlightCode = code || useContext(CodeBlockContext).code;
+  const context = useContext(CodeBlockContext);
+  const highlightCode = code || context.code;
 
   return (
     <Highlight {...defaultPropsWithTheme} code={highlightCode} language="jsx">
@@ -59,9 +60,9 @@ const PrismHighlight = ({ code = undefined, liveEditor = false }) => {
             }}
           >
             {tokens.map((line, i) => (
-              <div {...getLineProps({ line, key: i })}>
+              <div key={i} {...getLineProps({ line })}>
                 {line.map((token, key) => (
-                  <span {...getTokenProps({ token, key })} />
+                  <span key={key} {...getTokenProps({ token })} />
                 ))}
               </div>
             ))}

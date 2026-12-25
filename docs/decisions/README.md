@@ -8,5 +8,6 @@ Short notes on choices that look odd without their context. Read the relevant on
 | [0002](0002-styled-components-until-tailwind.md)           | Keep styled-components v4 until the Tailwind CSS migration |
 | [0003](0003-yarn-v1-lerna-nx.md)                           | Keep Yarn v1, Lerna and Nx together                        |
 | [0004](0004-native-dependencies-outside-the-workspaces.md) | Keep the native dependencies outside the workspaces        |
+| [0005](0005-explicit-eslint-rules.md)                      | List the ESLint rules instead of using a preset            |
 
 To add one, copy the headings of an existing record (Status, Context, Decision, Consequences), use the next number, and add a row here. When a decision changes, write a new record and mark the old one as superseded instead of rewriting it.

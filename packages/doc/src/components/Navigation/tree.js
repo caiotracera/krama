@@ -5,7 +5,6 @@ const createObjectNesting = (routes, { title, url, linkable, order, open }) => {
   let temp = newObj;
 
   routes.forEach(item => {
-    /* eslint-disable-next-line */
     temp = temp[item] = {
       title,
       url,

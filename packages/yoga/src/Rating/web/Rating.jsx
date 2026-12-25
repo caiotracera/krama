@@ -1,4 +1,3 @@
-/* eslint-disable jsx-a11y/mouse-events-have-key-events */
 import React, { useState, useRef } from 'react';
 import styled, { withTheme } from 'styled-components';
 import { number, func, shape, bool } from 'prop-types';

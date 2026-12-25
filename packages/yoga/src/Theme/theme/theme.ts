@@ -1,4 +1,3 @@
-/* eslint-disable prefer-destructuring */
 import { merge } from '@kramaui/common';
 import yogaTokens from '@kramaui/tokens';
 import componentThemes from './componentThemes';

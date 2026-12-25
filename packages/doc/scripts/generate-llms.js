@@ -210,7 +210,6 @@ const toMarkdown = file => {
     if (name === 'Table') {
       const [, variable] = attributes.match(/properties=\{(\w+)\}/);
 
-      // eslint-disable-next-line global-require, import/no-dynamic-require
       return propsTable(require(`${imports[variable]}.ts`)[variable]);
     }
 

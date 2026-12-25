@@ -289,8 +289,8 @@ const AutoComplete = React.forwardRef(
                 <List {...getMenuProps()} full={full} error={!!error}>
                   {suggestionList.map((option, optionIndex) => (
                     <Item
+                      key={`${option}${optionIndex}`}
                       {...getItemProps({
-                        key: `${option}${optionIndex}`,
                         index: optionIndex,
                         item: option,
                         selected: highlightedIndex === optionIndex,

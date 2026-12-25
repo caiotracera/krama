@@ -164,7 +164,7 @@ export function newSystem(props: Record<string, any>) {
     if (variant) {
       if (variant === 'plainCss') {
         innerCss[translated] = props[key];
-        // eslint-disable-next-line no-continue
+
         continue;
       }
 
