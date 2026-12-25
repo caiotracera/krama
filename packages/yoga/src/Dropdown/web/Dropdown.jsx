@@ -65,8 +65,9 @@ const Selector = styled.div`
       },
     },
   }) => css`
-    ${!disabled
-      ? `
+    ${
+      !disabled
+        ? `
           fieldset {
             ${
               isOpen || selected
@@ -91,7 +92,8 @@ const Selector = styled.div`
             }
           }
         `
-      : ''}
+        : ''
+    }
   `}
 `;
 
@@ -99,25 +101,29 @@ const Field = styled(Input)`
   pointer-events: none;
 
   ${({ value, isOpen, disabled }) => css`
-    ${isOpen && !disabled
-      ? css`
-          & ~ legend {
-            max-width: max-content;
-          }
+    ${
+      isOpen && !disabled
+        ? css`
+            & ~ legend {
+              max-width: max-content;
+            }
 
-          & ~ label {
-            ${labelTransition};
-          }
-        `
-      : ''}
+            & ~ label {
+              ${labelTransition};
+            }
+          `
+        : ''
+    }
 
-    ${value && !disabled
-      ? css`
-          & ~ label {
-            ${labelTransition};
-          }
-        `
-      : ''}
+    ${
+      value && !disabled
+        ? css`
+            & ~ label {
+              ${labelTransition};
+            }
+          `
+        : ''
+    }
   `}
 `;
 

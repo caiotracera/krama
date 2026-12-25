@@ -32,36 +32,36 @@ const Dot = styled.View(
       margin-top: -6px;
 
       border-radius: ${stepper.dot.radius}px;
-      background-color: ${active
-        ? stepper.dot.backgroundColor[state]
-        : stepper.dot.backgroundColor.inactive};
+      background-color: ${
+        active
+          ? stepper.dot.backgroundColor[state]
+          : stepper.dot.backgroundColor.inactive
+      };
     `;
   },
 );
 
-const Label = styled(Text.Overline)(
-  ({
-    active,
-    secondary,
-    theme: {
-      yoga: {
-        components: { stepper },
-      },
+const Label = styled(Text.Overline)(({
+  active,
+  secondary,
+  theme: {
+    yoga: {
+      components: { stepper },
     },
-  }) => {
-    const state = secondary ? 'secondary' : 'active';
-
-    return css`
-      width: 95px;
-      margin-top: 10px;
-      margin-left: -40px;
-      color: ${active
-        ? stepper.label.color[state]
-        : stepper.label.color.inactive};
-      text-align: center;
-    `;
   },
-);
+}) => {
+  const state = secondary ? 'secondary' : 'active';
+
+  return css`
+    width: 95px;
+    margin-top: 10px;
+    margin-left: -40px;
+    color: ${
+      active ? stepper.label.color[state] : stepper.label.color.inactive
+    };
+    text-align: center;
+  `;
+});
 
 function Dots({ activeStep = 0, labels = [], secondary = false }) {
   return (

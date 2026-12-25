@@ -45,9 +45,9 @@ const ButtonIcon = styled(Button)`
         min-width: ${heading.button.backgroundWidth}px;
         max-width: ${heading.button.backgroundWidth}px;
         height: ${heading.button.backgroundHeight}px;
-        background-color: ${secondary
-          ? 'transparent'
-          : heading.button.background};
+        background-color: ${
+          secondary ? 'transparent' : heading.button.background
+        };
       }
 
       & svg {

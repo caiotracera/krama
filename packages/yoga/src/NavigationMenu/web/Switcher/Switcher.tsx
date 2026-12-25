@@ -16,22 +16,21 @@ const StyledSwitcher = styled(Box)<{ fill: string; children: React.ReactNode }>`
         },
       },
     },
-  }) =>
-    css`
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 100%;
-      gap: ${gap.xxsmall}px;
-      padding: ${padding.xsmall}px;
-      background-color: ${colors[fill]};
-      border-radius: ${border.radius.default}px;
+  }) => css`
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: ${gap.xxsmall}px;
+    padding: ${padding.xsmall}px;
+    background-color: ${colors[fill]};
+    border-radius: ${border.radius.default}px;
 
-      > div:first-child {
-        height: ${height.xlarge}px;
-        width: ${width.xlarge}px;
-      }
-    `}
+    > div:first-child {
+      height: ${height.xlarge}px;
+      width: ${width.xlarge}px;
+    }
+  `}
 `;
 
 const StyledTextContainer = styled.div`
@@ -48,14 +47,13 @@ const StyledTitle = styled(Text.Body2)`
         },
       },
     },
-  }) =>
-    css`
-      font-weight: ${font.weight.bold};
-      flex: 1;
-      white-space: nowrap;
-      text-overflow: ellipsis;
-      overflow: hidden;
-    `}
+  }) => css`
+    font-weight: ${font.weight.bold};
+    flex: 1;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  `}
 `;
 
 const StyledSubtitle = styled(Text.Tiny)`
@@ -67,10 +65,9 @@ const StyledSubtitle = styled(Text.Tiny)`
         },
       },
     },
-  }) =>
-    css`
-      color: ${font.color.default};
-    `}
+  }) => css`
+    color: ${font.color.default};
+  `}
 `;
 
 type SwitcherProps = React.ComponentProps<typeof Actions> & {

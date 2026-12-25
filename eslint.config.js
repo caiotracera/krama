@@ -32,7 +32,7 @@ module.exports = [
     // These plugins still call context methods that ESLint 10 removed.
     plugins: {
       'jsx-a11y': fixupPluginRules(jsxA11y),
-      prettier: fixupPluginRules(prettier),
+      prettier,
       react: fixupPluginRules(react),
       'import-x': importX,
       'react-hooks': reactHooks,

@@ -25,7 +25,7 @@ const getSorting = kind =>
   ({
     [SORTING.orderAscending]: (a, b) => (a.order > b.order ? 1 : -1),
     [SORTING.alphabeticAscending]: (a, b) => (a.title > b.title ? 1 : -1),
-  }[kind ?? SORTING.orderAscending]);
+  })[kind ?? SORTING.orderAscending];
 
 const Wrapper = styled.aside`
   ${({

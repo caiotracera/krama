@@ -17,13 +17,12 @@ export const TextContainer = styled.div`
         components: { feedback },
       },
     },
-  }) =>
-    css`
-      max-width: 100%;
-      @media (min-width: 769px) {
-        max-width: ${feedback.text.maxWidth}px;
-      }
-    `}}
+  }) => css`
+    max-width: 100%;
+    @media (min-width: 769px) {
+      max-width: ${feedback.text.maxWidth}px;
+    }
+  `}}
 `;
 
 export const Title = styled(Text.H4).attrs(() => ({
@@ -34,13 +33,12 @@ export const Title = styled(Text.H4).attrs(() => ({
     theme: {
       yoga: { fontSizes },
     },
-  }) =>
-    css`
-      @media (min-width: 769px) {
-        font-size: ${fontSizes.huge}px;
-        line-height: ${fontSizes.huge}px;
-      }
-    `}}
+  }) => css`
+    @media (min-width: 769px) {
+      font-size: ${fontSizes.huge}px;
+      line-height: ${fontSizes.huge}px;
+    }
+  `}}
 `;
 
 export const Actions = styled(Box)`
@@ -48,18 +46,17 @@ export const Actions = styled(Box)`
     theme: {
       yoga: { spacing },
     },
-  }) =>
-    css`
-      display: flex;
-      flex-direction: column;
-      gap: ${spacing.small}px;
+  }) => css`
+    display: flex;
+    flex-direction: column;
+    gap: ${spacing.small}px;
 
-      @media (min-width: 769px) {
-        flex-direction: row;
-        margin-top: ${spacing.xxlarge}px;
-        gap: 0;
-      }
-    `}}
+    @media (min-width: 769px) {
+      flex-direction: row;
+      margin-top: ${spacing.xxlarge}px;
+      gap: 0;
+    }
+  `}}
 `;
 
 const buttonsStyles = css`
@@ -67,23 +64,22 @@ const buttonsStyles = css`
     theme: {
       yoga: { spacing },
     },
-  }) =>
-    css`
-      width: 100%;
+  }) => css`
+    width: 100%;
+
+    :last-child(:not(:first-child)) {
+      margin-top: ${spacing.small}px;
+    }
+
+    @media (min-width: 769px) {
+      width: auto;
 
       :last-child(:not(:first-child)) {
-        margin-top: ${spacing.small}px;
+        margin-top: 0;
+        margin-left: ${spacing.large}px;
       }
-
-      @media (min-width: 769px) {
-        width: auto;
-
-        :last-child(:not(:first-child)) {
-          margin-top: 0;
-          margin-left: ${spacing.large}px;
-        }
-      }
-    `}}
+    }
+  `}}
 `;
 
 export const PrimaryButton = styled(Button)`
@@ -102,10 +98,9 @@ export const Caption = styled(Text.Body1).attrs(() => ({
     theme: {
       yoga: { colors },
     },
-  }) =>
-    css`
-      color: ${colors.text.secondary};
-    `}}
+  }) => css`
+    color: ${colors.text.secondary};
+  `}}
 `;
 
 Title.displayName = 'Feedback.Title';

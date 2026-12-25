@@ -36,10 +36,12 @@ const StyledSkeleton = styled.div`
     ${borderRadius ? `border-radius: ${borderRadius}px;` : ''}
     ${height ? `height: ${height}px;` : ''}
 
-    ${animation &&
-    css`
-      animation: placeholderShimmer 1.5s ease-in-out 0.5s infinite;
-    `}
+    ${
+      animation &&
+      css`
+        animation: placeholderShimmer 1.5s ease-in-out 0.5s infinite;
+      `
+    }
 
     @keyframes placeholderShimmer {
       0%,

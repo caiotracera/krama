@@ -232,7 +232,9 @@ export const Container = styled.div`
             mask-image: url('data:image/svg+xml;utf8,${chevronSvg}');
             width: 16px;
             height: 16px;
-            transition: 0.6s, color 0.1s;
+            transition:
+              0.6s,
+              color 0.1s;
             position: relative;
             left: ${spacing.large + spacing.xxxsmall}px;
 
@@ -267,8 +269,8 @@ export const Container = styled.div`
         overflow-y: scroll;
         list-style: none;
         max-height: 18rem;
-        margin: -${spacing.xxsmall}px 0 0 calc(-1 * var(--fieldset-left-offset) -
-              1px);
+        margin: -${spacing.xxsmall}px 0 0
+          calc(-1 * var(--fieldset-left-offset) - 1px);
         width: calc(100% + var(--fieldset-left-offset) + 2px);
         z-index: var(--dropdown-zIndex);
         border: 1px solid ${input.border.color.typed};

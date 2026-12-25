@@ -27,29 +27,30 @@ const StyledMenu = styled.div<MenuStyleProps>`
         },
       },
     },
-  }) =>
-    css`
-      transition: background-color 300ms ease-in-out;
+  }) => css`
+    transition: background-color 300ms ease-in-out;
 
-      display: grid;
-      align-items: center;
-      width: 100%;
-      grid-template-columns: max-content 1fr max-content;
-      gap: ${gap.xxsmall}px;
-      padding: ${padding.xsmall}px;
-      background-color: ${backgroundColor.contextMenu};
-      border-radius: ${border.radius.contextMenu}px;
-      min-height: ${height.contextMenu}px;
+    display: grid;
+    align-items: center;
+    width: 100%;
+    grid-template-columns: max-content 1fr max-content;
+    gap: ${gap.xxsmall}px;
+    padding: ${padding.xsmall}px;
+    background-color: ${backgroundColor.contextMenu};
+    border-radius: ${border.radius.contextMenu}px;
+    min-height: ${height.contextMenu}px;
 
-      ${hasAction &&
+    ${
+      hasAction &&
       css`
         cursor: pointer;
         &:hover,
         &:focus {
           ${hover.contextMenu}
         }
-      `}
-    `}
+      `
+    }
+  `}
 `;
 
 const StyledTextContainer = styled.div`
@@ -61,13 +62,12 @@ const StyledTextContainer = styled.div`
         },
       },
     },
-  }) =>
-    css`
-      display: flex;
-      flex-direction: column;
-      gap: ${gap.xxxsmall}px;
-      overflow: hidden;
-    `}
+  }) => css`
+    display: flex;
+    flex-direction: column;
+    gap: ${gap.xxxsmall}px;
+    overflow: hidden;
+  `}
 `;
 
 const StyledTitle = styled(Text.Display4)`
@@ -79,16 +79,15 @@ const StyledTitle = styled(Text.Display4)`
         },
       },
     },
-  }) =>
-    css`
-      font-size: ${font.size.contextMenu.title}px;
-      line-height: ${font.size.contextMenu.title}px;
-      font-weight: ${font.weight.bold};
-      flex: 1;
-      white-space: nowrap;
-      text-overflow: ellipsis;
-      overflow: hidden;
-    `}
+  }) => css`
+    font-size: ${font.size.contextMenu.title}px;
+    line-height: ${font.size.contextMenu.title}px;
+    font-weight: ${font.weight.bold};
+    flex: 1;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  `}
 `;
 
 const StyledSubtitle = styled(Text.Body2)`
@@ -100,10 +99,9 @@ const StyledSubtitle = styled(Text.Body2)`
         },
       },
     },
-  }) =>
-    css`
-      color: ${font.color.default};
-    `}
+  }) => css`
+    color: ${font.color.default};
+  `}
 `;
 
 const StyledActionIconContainer = styled.div`

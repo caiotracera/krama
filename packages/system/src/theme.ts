@@ -65,8 +65,7 @@ const generator = ({
   }
 
   return css({ [cssProperty]: transformedValue } as
-    | CSSObject
-    | TemplateStringsArray);
+    CSSObject | TemplateStringsArray);
 };
 
 const compose =

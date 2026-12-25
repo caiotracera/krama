@@ -23,9 +23,11 @@ const Line = styled.div`
       width: ${width}%;
       height: 4px;
 
-      background-color: ${secondary
-        ? stepper.line.backgroundColor.secondary
-        : stepper.line.backgroundColor.active};
+      background-color: ${
+        secondary
+          ? stepper.line.backgroundColor.secondary
+          : stepper.line.backgroundColor.active
+      };
     }
   `}
 `;

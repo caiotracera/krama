@@ -14,27 +14,26 @@ const StyledAction = styled.div<React.PropsWithChildren>`
         },
       },
     },
-  }) =>
-    css`
-      transition: background-color 300ms ease-in-out;
+  }) => css`
+    transition: background-color 300ms ease-in-out;
 
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: ${width.xxlarge}px;
-      height: ${height.xxlarge}px;
-      border-radius: ${border.radius.action}px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: ${width.xxlarge}px;
+    height: ${height.xxlarge}px;
+    border-radius: ${border.radius.action}px;
 
-      svg {
-        fill: ${icon.fill.actions};
-      }
+    svg {
+      fill: ${icon.fill.actions};
+    }
 
-      :hover,
-      &:focus {
-        cursor: pointer;
-        background-color: ${backgroundColor.hover};
-      }
-    `}
+    :hover,
+    &:focus {
+      cursor: pointer;
+      background-color: ${backgroundColor.hover};
+    }
+  `}
 `;
 
 type SwitcherActionsProps = {

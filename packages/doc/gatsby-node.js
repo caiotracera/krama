@@ -6,25 +6,23 @@ exports.createPages = ({ graphql, actions }) => {
 
   return new Promise((resolve, reject) => {
     resolve(
-      graphql(
-        `
-          {
-            allMdx(filter: { fields: { slug: { regex: "/^//" } } }) {
-              edges {
-                node {
-                  fields {
-                    id
-                  }
-                  tableOfContents
-                  fields {
-                    slug
-                  }
+      graphql(`
+        {
+          allMdx(filter: { fields: { slug: { regex: "/^//" } } }) {
+            edges {
+              node {
+                fields {
+                  id
+                }
+                tableOfContents
+                fields {
+                  slug
                 }
               }
             }
           }
-        `,
-      ).then(result => {
+        }
+      `).then(result => {
         if (result.errors) {
           console.log(result.errors); // eslint-disable-line no-console
           reject(result.errors);

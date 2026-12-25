@@ -82,9 +82,9 @@ const List = styled.ul`
     border-style: solid;
     border-color: ${autocomplete.border.color.typed};
 
-    border-color: ${error
-      ? colors.feedback.attention[1]
-      : autocomplete.border.color.typed};
+    border-color: ${
+      error ? colors.feedback.attention[1] : autocomplete.border.color.typed
+    };
 
     border-top-width: 0;
     border-bottom-left-radius: ${autocomplete.border.radius}px;

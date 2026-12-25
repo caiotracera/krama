@@ -14,14 +14,13 @@ const StyledText = styled(Text.SmallestException)`
         },
       },
     },
-  }) =>
-    css`
-      color: ${font.color.default};
-      max-width: 100%;
-      white-space: nowrap;
-      text-overflow: ellipsis;
-      overflow: hidden;
-    `}
+  }) => css`
+    color: ${font.color.default};
+    max-width: 100%;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  `}
 `;
 
 const Active = css`
@@ -33,25 +32,24 @@ const Active = css`
         },
       },
     },
-  }) =>
-    css`
-      background-color: ${backgroundColor.active};
+  }) => css`
+    background-color: ${backgroundColor.active};
 
-      :not(:last-child) {
-        pointer-events: none;
+    :not(:last-child) {
+      pointer-events: none;
+    }
+
+    div {
+      ${StyledText} {
+        color: ${font.color.active};
+        font-weight: ${font.weight.bold};
       }
 
-      div {
-        ${StyledText} {
-          color: ${font.color.active};
-          font-weight: ${font.weight.bold};
-        }
-
-        svg {
-          fill: ${icon.fill.active};
-        }
+      svg {
+        fill: ${icon.fill.active};
       }
-    `}
+    }
+  `}
 `;
 
 const StyledItem = styled.li<{ isActive: boolean; children: React.ReactNode }>`
@@ -64,23 +62,23 @@ const StyledItem = styled.li<{ isActive: boolean; children: React.ReactNode }>`
         },
       },
     },
-  }) =>
-    css`
-      transition: background-color 300ms ease-in-out;
+  }) => css`
+    transition: background-color 300ms ease-in-out;
 
-      border-radius: ${border.radius.default}px;
-      list-style-type: none;
-      cursor: pointer;
+    border-radius: ${border.radius.default}px;
+    list-style-type: none;
+    cursor: pointer;
 
-      svg {
-        height: ${icon.height}px;
-        width: ${icon.width}px;
-        fill: ${icon.fill.default};
-      }
+    svg {
+      height: ${icon.height}px;
+      width: ${icon.width}px;
+      fill: ${icon.fill.default};
+    }
 
-      &:hover,
-      &:focus {
-        ${!isActive &&
+    &:hover,
+    &:focus {
+      ${
+        !isActive &&
         css`
           background-color: ${backgroundColor.hover};
 
@@ -91,21 +89,22 @@ const StyledItem = styled.li<{ isActive: boolean; children: React.ReactNode }>`
           svg {
             fill: ${icon.fill.hover};
           }
-        `};
+        `
+      };
+    }
+
+    a {
+      text-decoration: none;
+
+      &.active {
+        cursor: auto;
+
+        ${Active}
       }
+    }
 
-      a {
-        text-decoration: none;
-
-        &.active {
-          cursor: auto;
-
-          ${Active}
-        }
-      }
-
-      ${isActive && Active};
-    `}
+    ${isActive && Active};
+  `}
 `;
 
 const StyledTextContainer = styled(Box)`
@@ -117,16 +116,15 @@ const StyledTextContainer = styled(Box)`
         },
       },
     },
-  }) =>
-    css`
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: ${gap.xxxsmall}px;
-      padding: ${padding.xxxsmall}px;
-      border-radius: ${border.radius.default}px;
-    `}
+  }) => css`
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: ${gap.xxxsmall}px;
+    padding: ${padding.xxxsmall}px;
+    border-radius: ${border.radius.default}px;
+  `}
 `;
 
 type BottomItemProps = {

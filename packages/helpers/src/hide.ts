@@ -41,10 +41,9 @@ const hide = (isNot = false) =>
     const [, nextBreakpoint] = availableBreakpoints[index + 1];
 
     acc[key] = css`
-      @media ${not(
-          isNot,
-        )} (min-width: ${breakpoint.width}px) and (max-width: ${nextBreakpoint.width -
-        1}px) {
+      @media ${not(isNot)} (min-width: ${breakpoint.width}px) and (max-width: ${
+          nextBreakpoint.width - 1
+        }px) {
         display: none !important;
       }
     `;

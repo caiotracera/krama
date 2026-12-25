@@ -22,9 +22,8 @@ module.exports = {
     '<rootDir>/packages/labnative/node_modules',
   ],
   moduleNameMapper: {
-    'styled-components': require.resolve(
-      'styled-components/native/dist/styled-components.native.cjs',
-    ),
+    'styled-components':
+      require.resolve('styled-components/native/dist/styled-components.native.cjs'),
     '\\.svg$': '<rootDir>/jest/mock/svg.native.js',
   },
   transformIgnorePatterns: [

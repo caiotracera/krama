@@ -46,19 +46,21 @@ const StyledNavigationMenu = styled.div<NavigationMenuStyledProps>`
   ${({ isOpenOnMobile, isResponsive, $zIndex }) => css`
     ${DeskTopContainer};
 
-    ${isResponsive &&
-    css`
-      position: fixed;
-      width: 100%;
-      height: calc(100% - 56px);
-      z-index: ${$zIndex ?? 1};
-      top: 0;
-      right: ${isOpenOnMobile ? '0' : '-100%'};
+    ${
+      isResponsive &&
+      css`
+        position: fixed;
+        width: 100%;
+        height: calc(100% - 56px);
+        z-index: ${$zIndex ?? 1};
+        top: 0;
+        right: ${isOpenOnMobile ? '0' : '-100%'};
 
-      transition: right 300ms ease-in-out;
+        transition: right 300ms ease-in-out;
 
-      ${media.lg`${DeskTopContainer}`}
-    `}
+        ${media.lg`${DeskTopContainer}`}
+      `
+    }
   `}
 `;
 
@@ -71,12 +73,11 @@ const StyledHeader = styled.header`
         },
       },
     },
-  }) =>
-    css`
-      display: flex;
-      flex-direction: column;
-      gap: ${gap.xxxsmall}px;
-    `}
+  }) => css`
+    display: flex;
+    flex-direction: column;
+    gap: ${gap.xxxsmall}px;
+  `}
 `;
 
 const StyledItems = styled.nav`
