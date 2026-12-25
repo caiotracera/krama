@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import styled, { css } from 'styled-components';
 import { string, node, bool } from 'prop-types';
-import { ChevronDown } from '@gympass/yoga-icons';
+import { ChevronDown } from '@kramaui/icons';
 import { Text, Divider } from '../..';
 import Content from './Content';
 

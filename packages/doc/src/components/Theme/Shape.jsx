@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
-import { Box } from '@gympass/yoga';
-import { media } from '@gympass/yoga-helpers';
+import { Box } from '@kramaui/react';
+import { media } from '@kramaui/helpers';
 
 const Wrapper = styled.div`
   display: flex;

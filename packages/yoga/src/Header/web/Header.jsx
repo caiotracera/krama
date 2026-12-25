@@ -2,7 +2,7 @@ import React from 'react';
 import styled, { css } from 'styled-components';
 import { string, node, elementType } from 'prop-types';
 
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@kramaui/helpers';
 
 import Box from '../../Box';
 

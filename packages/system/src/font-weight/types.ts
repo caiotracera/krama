@@ -1,4 +1,4 @@
-import { fontWeights } from '@gympass/yoga-tokens';
+import { fontWeights } from '@kramaui/tokens';
 
 type FontWeightsValues = typeof fontWeights | string | number;
 

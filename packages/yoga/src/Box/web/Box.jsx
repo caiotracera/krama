@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { system } from '@gympass/yoga-system';
+import { system } from '@kramaui/system';
 
 const Box = styled.div(system);
 

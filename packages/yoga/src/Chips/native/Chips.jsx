@@ -2,7 +2,7 @@ import React from 'react';
 import { number, arrayOf, bool, func, node } from 'prop-types';
 import styled, { css, withTheme } from 'styled-components';
 import { TouchableWithoutFeedback } from 'react-native';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 
 import Counter from './Counter';
 import { theme } from '../../Theme';
@@ -155,7 +155,7 @@ Chips.propTypes = {
   counter: number,
   /** disable chip */
   disabled: bool,
-  /** a list of max two icons from @gympass/yoga-icons package */
+  /** a list of max two icons from @kramaui/icons package */
   icons: arrayOf(func),
   /** onPress event */
   onToggle: func,

@@ -1,8 +1,8 @@
-import * as YogaComponents from '@gympass/yoga';
-import * as YogaSystem from '@gympass/yoga-system';
-import * as YogaIcons from '@gympass/yoga-icons';
-import * as YogaIllustrations from '@gympass/yoga-illustrations';
-import * as YogaHelpers from '@gympass/yoga-helpers';
+import * as YogaComponents from '@kramaui/react';
+import * as YogaSystem from '@kramaui/system';
+import * as YogaIcons from '@kramaui/icons';
+import * as YogaIllustrations from '@kramaui/illustrations';
+import * as YogaHelpers from '@kramaui/helpers';
 
 const YogaNativeComponents = {
   GymCard: undefined,

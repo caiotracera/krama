@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react';
 
-import { CheckedFull } from '@gympass/yoga-icons';
+import { CheckedFull } from '@kramaui/icons';
 import { ThemeProvider, Banner } from '../..';
 
 describe('<Banner />', () => {

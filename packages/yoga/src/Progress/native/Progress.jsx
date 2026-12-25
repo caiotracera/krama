@@ -8,7 +8,7 @@ import {
   positions,
   display,
   spacing as systemSpacing,
-} from '@gympass/yoga-system';
+} from '@kramaui/system';
 
 import { charLength } from '../../shared';
 

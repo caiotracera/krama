@@ -1,5 +1,5 @@
 import styled, { css } from 'styled-components';
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@kramaui/helpers';
 
 const mobile = media.xxs`
   ${({

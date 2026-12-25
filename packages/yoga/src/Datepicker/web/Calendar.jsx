@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
-import { ChevronLeft, ChevronRight } from '@gympass/yoga-icons';
+import { ChevronLeft, ChevronRight } from '@kramaui/icons';
 import { oneOf, func, instanceOf, bool, string } from 'prop-types';
 import _ from 'lodash';
 import { Icon, Text, Box } from '../..';

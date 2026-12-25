@@ -1,10 +1,6 @@
 import React from 'react';
 import { render, cleanup, screen } from '@testing-library/react';
-import {
-  fontSizes,
-  fontWeights,
-  spacing,
-} from '@gympass/yoga-tokens/src/global';
+import { fontSizes, fontWeights, spacing } from '@kramaui/tokens/src/global';
 import { Text, Button, ThemeProvider, v3theme } from '../..';
 
 import Accordion from '.';

@@ -4,7 +4,7 @@ import FocusLock from 'react-focus-lock';
 import styled, { css } from 'styled-components';
 import { func, bool, node, number, string } from 'prop-types';
 
-import { Close } from '@gympass/yoga-icons';
+import { Close } from '@kramaui/icons';
 import { usePortal, useCombinedRefs } from '../../hooks';
 import { Button, Card, Box } from '../..';
 import { focusOnFirstProgrammaticFocusableElement } from './utils';

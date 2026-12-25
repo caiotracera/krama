@@ -1,4 +1,4 @@
-import { spacing } from '@gympass/yoga-tokens';
+import { spacing } from '@kramaui/tokens';
 
 type GapValues = typeof spacing | string | number;
 

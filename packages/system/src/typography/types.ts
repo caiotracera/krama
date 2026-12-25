@@ -1,4 +1,4 @@
-import { colors, fontSizes, lineHeights } from '@gympass/yoga-tokens';
+import { colors, fontSizes, lineHeights } from '@kramaui/tokens';
 
 type ColorsValues = typeof colors | string;
 type FontSizesValues = typeof fontSizes | string | number;

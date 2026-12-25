@@ -15,10 +15,10 @@
 ## Instalation
 
 ```
-yarn add @gympass/yoga-icons
+yarn add @kramaui/icons
 ```
 
-`@gympass/yoga-icons` is a pacakge containing all icons used in `@gympass/yoga` package.
+`@kramaui/icons` is a pacakge containing all icons used in `@kramaui/react` package.
 
 ### React native
 
@@ -29,7 +29,7 @@ To use in `react-native` make sure you have installed [react-native-svg](https:/
 Icon works out of the box for both platforms.
 
 ```
-import { Star } from '@gympass/yoga-icons';
+import { Star } from '@kramaui/icons';
 
 export default () => <Star fill="#f01 />;
 ```

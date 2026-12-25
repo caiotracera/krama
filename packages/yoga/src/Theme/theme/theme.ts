@@ -1,6 +1,6 @@
 /* eslint-disable prefer-destructuring */
-import { merge } from '@gympass/yoga-common';
-import yogaTokens from '@gympass/yoga-tokens';
+import { merge } from '@kramaui/common';
+import yogaTokens from '@kramaui/tokens';
 import componentThemes from './componentThemes';
 
 type themeTypes = ReturnType<typeof theme>;

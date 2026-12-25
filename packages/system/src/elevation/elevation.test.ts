@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { Theme } from '@gympass/yoga/Theme';
+import { Theme } from '@kramaui/react/Theme';
 import { elevation } from '.';
 import { elevation as androidElevation } from './elevation.android';
 

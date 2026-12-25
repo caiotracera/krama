@@ -1,7 +1,7 @@
 import React from 'react';
 import { render } from '@testing-library/react-native';
-import { Img2d01 } from '@gympass/yoga-illustrations';
-import { Dumbbell, User, Star } from '@gympass/yoga-icons';
+import { Img2d01 } from '@kramaui/illustrations';
+import { Dumbbell, User, Star } from '@kramaui/icons';
 import { Box, Checkbox, Text, ThemeProvider } from '../..';
 
 import ActionRequirement from './ActionRequirement';

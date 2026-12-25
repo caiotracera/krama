@@ -5,7 +5,7 @@ import { arrayOf, number, func, shape, string } from 'prop-types';
 import { readableColor } from 'polished';
 
 import Arrow from 'images/arrow-dropdown.svg';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 
 const Wrapper = styled.div`
   position: relative;

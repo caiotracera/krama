@@ -2,7 +2,7 @@ import React, { useContext, useState } from 'react';
 import styled from 'styled-components';
 import { string, oneOfType, number, bool } from 'prop-types';
 import { TouchableWithoutFeedback } from 'react-native';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 
 import RadioGroupContext from '../../RadioGroupContext';
 

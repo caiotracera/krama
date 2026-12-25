@@ -3,7 +3,7 @@
 // @ts-expect-error TS6133
 import React from 'react';
 import { render } from '@testing-library/react-native';
-import { WellhubIcon } from '@gympass/yoga-icons';
+import { WellhubIcon } from '@kramaui/icons';
 
 import { ThemeProvider } from '../../../../index';
 import TextWithBadge from '.';

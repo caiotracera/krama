@@ -1,4 +1,4 @@
-import { elevations } from '@gympass/yoga-tokens';
+import { elevations } from '@kramaui/tokens';
 
 type ElevationsValues = typeof elevations | string;
 

@@ -3,7 +3,7 @@ import React, { useState, useCallback, useRef, useEffect } from 'react';
 import Downshift from 'downshift';
 import { arrayOf, string, func, bool, shape } from 'prop-types';
 import styled, { css } from 'styled-components';
-import { ChevronDown, ChevronUp } from '@gympass/yoga-icons';
+import { ChevronDown, ChevronUp } from '@kramaui/icons';
 
 import Input from '../../Input/web/Input';
 

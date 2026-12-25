@@ -1,6 +1,6 @@
 import React from 'react';
 import { View } from 'react-native';
-import { Box, Text } from '@gympass/yoga';
+import { Box, Text } from '@kramaui/react';
 
 const BoxPage = () => (
   <View>

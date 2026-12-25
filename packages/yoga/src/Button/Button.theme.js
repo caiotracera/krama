@@ -1,4 +1,4 @@
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 
 const Button = ({
   spacing,

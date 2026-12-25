@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
 import { func, oneOf, node, bool } from 'prop-types';
-import { margins } from '@gympass/yoga-system';
+import { margins } from '@kramaui/system';
 
 import { StyledTag, StyledText } from './Tag';
 import Icon from '../../Icon';

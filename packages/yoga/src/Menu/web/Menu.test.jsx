@@ -6,7 +6,7 @@ import {
   FlagChile,
   HomeFilled,
   MenuList,
-} from '@gympass/yoga-icons';
+} from '@kramaui/icons';
 
 import { ThemeProvider, Menu, Button } from '../..';
 

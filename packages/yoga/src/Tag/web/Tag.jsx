@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { oneOf, node, bool } from 'prop-types';
-import { margins, maxWidth } from '@gympass/yoga-system';
+import { margins, maxWidth } from '@kramaui/system';
 import Text from '../../Text';
 
 export const StyledTag = styled.div`

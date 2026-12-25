@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View } from 'react-native';
-import { RadioGroup } from '@gympass/yoga';
+import { RadioGroup } from '@kramaui/react';
 
 import { DocTitle } from '../components';
 

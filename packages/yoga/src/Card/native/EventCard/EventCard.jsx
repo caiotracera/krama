@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme, css } from 'styled-components';
 import { shape, string, bool, oneOfType, func } from 'prop-types';
-import { Time } from '@gympass/yoga-icons';
+import { Time } from '@kramaui/icons';
 import { TouchableWithoutFeedback } from 'react-native';
 import theme from '../../../Theme/helpers/themeReader';
 import Card from '../Card';

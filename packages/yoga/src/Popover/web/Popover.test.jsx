@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react';
-import { Info } from '@gympass/yoga-icons';
+import { Info } from '@kramaui/icons';
 
 import { ThemeProvider, Popover } from '../..';
 

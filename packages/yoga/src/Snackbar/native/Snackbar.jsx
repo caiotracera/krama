@@ -189,7 +189,7 @@ const Snackbar = forwardRef((props, ref) => {
 Snackbar.propTypes = {
   /** The style variant change the color of the component, it may be "success", "informative" or "attention". */
   variant: oneOf(['success', 'informative', 'attention']),
-  /** Can be any icon of yoga-icons. */
+  /** Can be any icon of @kramaui/icons. */
   icon: elementType,
   /** The message shown when snackbar is opened. The maximum number of lines is two. */
   message: string,

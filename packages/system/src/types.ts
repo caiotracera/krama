@@ -1,6 +1,6 @@
 import React from 'react';
-import theme from '@gympass/yoga-tokens';
-import { Theme } from '@gympass/yoga/Theme';
+import theme from '@kramaui/tokens';
+import { Theme } from '@kramaui/react/Theme';
 
 import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 

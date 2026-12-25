@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react';
-import { Help, Doc, MenuMore } from '@gympass/yoga-icons';
+import { Help, Doc, MenuMore } from '@kramaui/icons';
 import ThemeProvider from '../../Theme';
 import AvatarCircle from '../../Avatar/web/AvatarCircle';
 import Icon from '../../Icon';

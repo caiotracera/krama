@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Text } from '@gympass/yoga';
+import { Text } from '@kramaui/react';
 
 const ScrollView = styled.ScrollView`
   margin-bottom: 50px;

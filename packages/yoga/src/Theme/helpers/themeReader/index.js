@@ -1,4 +1,4 @@
-import tokens from '@gympass/yoga-tokens';
+import tokens from '@kramaui/tokens';
 
 import theme from '../../theme';
 

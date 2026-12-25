@@ -3,10 +3,10 @@
 ## Instalation
 
 ```sh
-yarn add @gympass/yoga-illustrations
+yarn add @kramaui/illustrations
 ```
 
-`@gympass/yoga-illustrations` is a package containing all illustrations used in `@gympass/yoga` package.
+`@kramaui/illustrations` is a package containing all illustrations used in `@kramaui/react` package.
 
 ### React native
 
@@ -17,7 +17,7 @@ To use in `react-native` make sure you have installed [react-native-svg](https:/
 Icon works out of the box for both platforms.
 
 ```jsx
-import { Img2d11 } from '@gympass/yoga-illustrations';
+import { Img2d11 } from '@kramaui/illustrations';
 
 export default () => <Img2d11 />;
 ```

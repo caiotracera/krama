@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { string, arrayOf, shape, bool } from 'prop-types';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 import MetaDataQuery from './MetaDataQuery';
 
 import { InlineCode } from '..';

@@ -4,13 +4,13 @@ Yoga is a React and React Native design system, a Yarn v1 + Lerna + Nx monorepo.
 
 ## Repo map
 
-All packages live in `packages/` and are published under the `@gympass/*` names.
+All packages live in `packages/` and are published under the `@kramaui/*` names.
 
-- `yoga` (`@gympass/yoga`): the component library. Depends on `common`, `helpers`, `illustrations`, `system`, `tokens`.
-- `tokens` (`@gympass/yoga-tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Components read them through the theme in `packages/yoga/src/Theme`.
-- `system` (`@gympass/yoga-system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
+- `yoga` (`@kramaui/react`): the component library. Depends on `common`, `helpers`, `illustrations`, `system`, `tokens`.
+- `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Components read them through the theme in `packages/yoga/src/Theme`.
+- `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
-- `doc` (`@gympass/yoga-doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`.
+- `doc` (`@kramaui/doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`.
 - `labnative`: React Native playground app, one page per component in `packages/labnative/pages`.
 
 ## Setup

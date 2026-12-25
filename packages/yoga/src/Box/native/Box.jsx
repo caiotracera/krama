@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { newSystem } from '@gympass/yoga-system';
+import { newSystem } from '@kramaui/system';
 
 const Box = styled.View(newSystem);
 

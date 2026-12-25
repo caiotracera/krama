@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { Theme } from '@gympass/yoga/Theme';
+import { Theme } from '@kramaui/react/Theme';
 import {
   margin,
   marginTop,

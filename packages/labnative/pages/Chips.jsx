@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View } from 'react-native';
-import { Chips } from '@gympass/yoga';
-import { MapPin, ChevronDown, Filter } from '@gympass/yoga-icons';
+import { Chips } from '@kramaui/react';
+import { MapPin, ChevronDown, Filter } from '@kramaui/icons';
 
 const ChipsPage = () => {
   const [classes, toggleClasses] = useState(false);

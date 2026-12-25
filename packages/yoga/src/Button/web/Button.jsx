@@ -75,7 +75,7 @@ Button.propTypes = {
   onClick: func,
   small: bool,
   secondary: bool,
-  /** an Icon from yoga-icons package */
+  /** an Icon from @kramaui/icons package */
   icon: oneOfType([node, func]),
   href: string,
   'aria-label': string,

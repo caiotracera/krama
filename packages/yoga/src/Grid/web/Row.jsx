@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { media } from '@gympass/yoga-helpers';
+import { media } from '@kramaui/helpers';
 
 const desktop = media.lg`
   ${({

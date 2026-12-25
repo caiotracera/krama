@@ -21,11 +21,11 @@ Gympass design-system's follows design guidelines specification, we developed a 
 In order to install our design-system just run:
 
 ```sh
-yarn add @gympass/yoga
+yarn add @kramaui/react
 
 // or
 
-npm install @gympass/yoga
+npm install @kramaui/react
 ```
 
 ### Usage
@@ -33,7 +33,7 @@ npm install @gympass/yoga
 An important point in using it is that your whole application must be wrapped in our `ThemeProvider` component:
 
 ```
-import { ThemeProvider, Button } from '@gympass/yoga';
+import { ThemeProvider, Button } from '@kramaui/react';
 
 const App = () => (
   <ThemeProvider>

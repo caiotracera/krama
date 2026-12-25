@@ -1,8 +1,4 @@
-import {
-  breakpoints,
-  BREAKPOINTS_KEYS,
-  BreakpointsKey,
-} from '@gympass/yoga-tokens';
+import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@kramaui/tokens';
 
 import { css } from 'styled-components';
 

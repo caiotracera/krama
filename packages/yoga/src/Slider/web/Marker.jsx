@@ -1,6 +1,6 @@
 import React from 'react';
 import { arrayOf, number, shape, bool, string } from 'prop-types';
-import { hexToRgb } from '@gympass/yoga-common';
+import { hexToRgb } from '@kramaui/common';
 import styled from 'styled-components';
 import RCHandle from 'rc-slider/lib/Handle';
 import Tooltip from './Tooltip';

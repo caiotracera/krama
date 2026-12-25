@@ -5,7 +5,7 @@ import styled from 'styled-components';
 ${injectImport(
   imports,
   ['ThemeProvider, FontLoader', 'View, StyleSheet'],
-  ['@gympass/yoga', 'react-native'],
+  ['@kramaui/react', 'react-native'],
 )}
 
 const App = () => (

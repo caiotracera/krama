@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react-native';
-import { Building } from '@gympass/yoga-icons';
+import { Building } from '@kramaui/icons';
 
 import { ThemeProvider, Tag, v3theme } from '../..';
 

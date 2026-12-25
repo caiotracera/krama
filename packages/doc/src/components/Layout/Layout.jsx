@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { arrayOf, shape, bool } from 'prop-types';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
-import { ThemeProvider } from '@gympass/yoga';
-import { hexToRgb } from '@gympass/yoga-common';
+import { ThemeProvider } from '@kramaui/react';
+import { hexToRgb } from '@kramaui/common';
 import { Link } from 'gatsby';
 
 import {
