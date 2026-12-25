@@ -57,5 +57,12 @@
     "build:llms": "node scripts/generate-llms.js",
     "dev": "NODE_OPTIONS=--openssl-legacy-provider gatsby develop -o",
     "serve": "gatsby serve"
+  },
+  "nx": {
+    "targets": {
+      "build": {
+        "dependsOn": []
+      }
+    }
   }
 }

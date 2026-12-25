@@ -22,7 +22,7 @@ runs:
         key: nx-${{ runner.os }}-${{ github.job }}-${{ github.sha }}
         restore-keys: |
           nx-${{ runner.os }}-${{ github.job }}-
-          nx-${{ runner.os }}-build_docs-
+          nx-${{ runner.os }}-build_packages-
     - name: Adopt the restored Nx database
       # Nx names the database after the machine id, which differs per runner.
       # If the name is wrong, Nx only misses the cache.
