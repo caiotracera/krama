@@ -92,5 +92,5 @@ module.exports = {
     },
   },
   plugins,
-  pathPrefix: '/yoga',
+  pathPrefix: '/krama',
 };

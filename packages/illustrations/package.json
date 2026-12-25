@@ -7,7 +7,7 @@
     "illustrations",
     "react"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/illustrations#readme",
+  "homepage": "https://github.com/caiotracera/krama/tree/main/packages/illustrations#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
@@ -17,7 +17,7 @@
   "types": "src/index.ts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/caiotracera/yoga.git"
+    "url": "git+https://github.com/caiotracera/krama.git"
   },
   "scripts": {
     "prebuild": "rm -rf ./dist && yarn tsc -p ./tsconfig.json",
@@ -40,6 +40,6 @@
     }
   },
   "bugs": {
-    "url": "https://github.com/caiotracera/yoga/issues"
+    "url": "https://github.com/caiotracera/krama/issues"
   }
 }

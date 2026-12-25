@@ -7,7 +7,7 @@
     "icon",
     "react"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/icons#readme",
+  "homepage": "https://github.com/caiotracera/krama/tree/main/packages/icons#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
@@ -18,7 +18,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/caiotracera/yoga.git"
+    "url": "git+https://github.com/caiotracera/krama.git"
   },
   "scripts": {
     "prebuild": "rm -rf ./dist && yarn tsc -p ./tsconfig.json",
@@ -41,6 +41,6 @@
     }
   },
   "bugs": {
-    "url": "https://github.com/caiotracera/yoga/issues"
+    "url": "https://github.com/caiotracera/krama/issues"
   }
 }

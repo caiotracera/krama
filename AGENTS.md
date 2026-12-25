@@ -48,7 +48,7 @@ yarn dev:web                                 # Gatsby dev server for the docs
 
 ## Definition of done
 
-`yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/master`. Any lint, type or test error makes it exit non-zero.
+`yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/main`. Any lint, type or test error makes it exit non-zero.
 
 CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
@@ -60,7 +60,7 @@ CI runs the same lint and typecheck, the full Web test suite, the native tests w
 - Components are exported from `packages/yoga/src/index.ts` (web) and `index.native.js` (native).
 - Tests use Testing Library and snapshots. Update snapshots only when the visual change is intended.
 - Prettier: single quotes, trailing commas, no parens on single-arg arrows. Do not reformat unrelated code.
-- Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`). Branch from `master`.
+- Commits follow Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`). Branch from `main`.
 - Prefer small, well-named files and explicit exports. No mass refactors inside a feature change.
 
 ## Adding a component

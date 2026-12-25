@@ -7,7 +7,7 @@
     "design",
     "tokens"
   ],
-  "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/tokens#readme",
+  "homepage": "https://github.com/caiotracera/krama/tree/main/packages/tokens#readme",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
@@ -28,10 +28,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/caiotracera/yoga.git"
+    "url": "git+https://github.com/caiotracera/krama.git"
   },
   "bugs": {
-    "url": "https://github.com/caiotracera/yoga/issues"
+    "url": "https://github.com/caiotracera/krama/issues"
   },
   "tsup": {
     "entry": [

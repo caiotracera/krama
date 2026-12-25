@@ -1,12 +1,12 @@
 # Contributing to Krama
 
-This guide covers local environment setup, verification commands, and the pull request workflow for [`caiotracera/yoga`](https://github.com/caiotracera/yoga).
+This guide covers local environment setup, verification commands, and the pull request workflow for [`caiotracera/krama`](https://github.com/caiotracera/krama).
 
 Active work prioritizes Web stabilization and modernization. Mobile/React Native packages remain in the monorepo, but mobile modernization is deferred until the Web library is healthy.
 
 ## Before you start
 
-- Check open [issues](https://github.com/caiotracera/yoga/issues) before starting work or reporting a bug.
+- Check open [issues](https://github.com/caiotracera/krama/issues) before starting work or reporting a bug.
 - Open an issue first for larger changes so scope and direction are aligned.
 - Keep pull requests focused and include test updates for behavior changes.
 
@@ -17,8 +17,8 @@ Active work prioritizes Web stabilization and modernization. Mobile/React Native
 Clone the repository directly (or fork it first if you do not have push access, then clone your fork):
 
 ```bash
-git clone git@github.com:caiotracera/yoga.git
-cd yoga
+git clone git@github.com:caiotracera/krama.git
+cd krama
 ```
 
 ### 2. Node.js
@@ -65,7 +65,7 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
 
 ## Verification and pull requests
 
-1. Create a descriptive branch from `master` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
+1. Create a descriptive branch from `main` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
 2. Write commit messages following [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat:`, `fix:`, `chore:`, `docs:`).
 3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. It skips the native tests unless you ran `yarn install:native`. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
 
@@ -73,7 +73,7 @@ This starts the Gatsby development server for `packages/doc` and opens it in you
    yarn verify
    ```
 
-4. Push your branch and open a pull request against `master` on [`caiotracera/yoga`](https://github.com/caiotracera/yoga/pulls):
+4. Push your branch and open a pull request against `main` on [`caiotracera/krama`](https://github.com/caiotracera/krama/pulls):
    - Fill in the pull request template, and link any related issue (for example, `Closes #2`).
    - Attach screenshots or recordings for visual changes.
    - Wait for GitHub Actions checks to pass before merging.

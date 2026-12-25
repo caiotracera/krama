@@ -104,7 +104,7 @@ const Layout = ({
         <link
           rel="icon"
           type="image/png"
-          href="/yoga/favicon.png"
+          href="/krama/favicon.png"
           sizes="32x32"
         />
         {metaTitle ? (
@@ -167,7 +167,7 @@ const Layout = ({
             </span>{' '}
             by Krama •{' '}
             <a
-              href="https://github.com/caiotracera/yoga"
+              href="https://github.com/caiotracera/krama"
               target="_blank"
               rel="noopener noreferrer"
             >
