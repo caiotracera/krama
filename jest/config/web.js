@@ -16,6 +16,7 @@ module.exports = {
     '\\.svg$': '<rootDir>/jest/mock/svg.js',
     '\\.css$': '<rootDir>/jest/mock/file.js',
   },
+  modulePathIgnorePatterns: ['<rootDir>/packages/[^/]+/dist/'],
   testPathIgnorePatterns: ['/node_modules/', '/dist/', '/native/'],
   rootDir: '../../',
 };

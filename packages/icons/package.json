@@ -9,6 +9,10 @@
   ],
   "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/icons#readme",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
   "main": "src/index.ts",
   "types": "src/index.ts",
   "sideEffects": false,
@@ -24,11 +28,17 @@
     "build:esm": "tsup --format=esm --legacy-output",
     "build:native": "tsup src/**/*.svg --outDir dist/cjs/svg --format=cjs -- native",
     "build:types": "node ../../scripts/generate-d-ts.js src/**/*.ts",
-    "build:types:native": "yarn build:types --native"
+    "build:types:native": "yarn build:types --native",
+    "prepack": "node ../../scripts/prepare-publish.js"
   },
   "peerDependencies": {
     "react": ">=16",
     "react-native-svg": ">=9.13.3"
+  },
+  "peerDependenciesMeta": {
+    "react-native-svg": {
+      "optional": true
+    }
   },
   "bugs": {
     "url": "https://github.com/caiotracera/yoga/issues"

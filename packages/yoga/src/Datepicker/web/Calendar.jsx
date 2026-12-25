@@ -2,8 +2,10 @@ import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import { ChevronLeft, ChevronRight } from '@kramaui/icons';
 import { oneOf, func, instanceOf, bool, string } from 'prop-types';
-import _ from 'lodash';
 import { Icon, Text, Box } from '../..';
+
+const range = (start, end) =>
+  Array.from({ length: end - start }, (_, i) => start + i);
 
 const CalendarWrapper = styled.div`
   ${({
@@ -271,14 +273,14 @@ function Calendar({
 
   const getFirstWeek = () => {
     const day = getDayOfWeek(1);
-    let week = _.range(1, 7 - day + 1);
+    let week = range(1, 7 - day + 1);
     const lastDayBefore = getDaysInMonthBefore();
     const daysBefore = [];
 
     for (let i = lastDayBefore - (day - 1); i <= lastDayBefore; i += 1) {
       daysBefore.push(i);
     }
-    week = _.concat(daysBefore, week);
+    week = [...daysBefore, ...week];
     return week.map(val => {
       return (
         <DayField
@@ -301,7 +303,7 @@ function Calendar({
     const weeks = [];
 
     while (firstDay + 7 <= getDaysInMonth()) {
-      weeks.push(_.range(firstDay, firstDay + 7));
+      weeks.push(range(firstDay, firstDay + 7));
       firstDay += 7;
     }
     return weeks.map((week, i) => {
@@ -328,9 +330,9 @@ function Calendar({
   const getLastWeek = () => {
     const lastDay = getDaysInMonth();
     const day = getDayOfWeek(lastDay);
-    let week = _.range(lastDay - day, lastDay + 1);
+    let week = range(lastDay - day, lastDay + 1);
 
-    week = _.concat(week, _.range(1, 7 - day));
+    week = [...week, ...range(1, 7 - day)];
     return week.map(val => {
       return (
         <DayField

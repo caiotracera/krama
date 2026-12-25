@@ -34,6 +34,7 @@ yarn lint:all                                # ESLint over packages (js, jsx, ts
 yarn typecheck                               # tsc --noEmit
 yarn test packages/yoga/src/Tag              # tests for one path
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
+yarn pack:packages                           # build and pack what npm would get, into .packs/
 yarn new MyComponent                         # scaffold a component, see "Adding a component"
 yarn dev:web                                 # Gatsby dev server for the docs
 ```
@@ -59,6 +60,10 @@ CI runs the same lint and typecheck, the full test suite, and the builds your fi
 ## Adding a component
 
 Use the `add-component` skill in `.claude/skills/add-component/SKILL.md`. It documents what `yarn new` generates and the steps it leaves manual.
+
+## Package entry points
+
+In the workspace, `main` and `types` point to `src`, so the docs, Jest and labnative work without a build. Packages are published from `dist`: `scripts/prepare-publish.js` runs as `prepack` and writes a `dist/package.json` with the built CommonJS, ES module, types and React Native entries. Lerna reads `publishConfig.directory`, but npm does not, so `npm publish` and `npm pack` fail on purpose in a package folder.
 
 ## Boundaries
 
