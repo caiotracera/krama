@@ -43,11 +43,7 @@ yarn --ignore-scripts
 
 > If you manage Node.js with `asdf`, run `asdf reshim nodejs` after `corepack enable` so the `yarn` shim picks up the Node version pinned in [`.nvmrc`](.nvmrc).
 
-Dependencies are installed with `--ignore-scripts` to avoid running third-party lifecycle scripts by default. If you plan to run or build the local Gatsby documentation site (`packages/doc`), rebuild `sharp` afterward so Gatsby can load its native image binary:
-
-```bash
-npm rebuild sharp
-```
+Dependencies are installed with `--ignore-scripts` to avoid running third-party lifecycle scripts by default.
 
 The React Native dependencies are not included, because Web work does not need them. To run the native tests or the `packages/labnative` app, install them too:
 
@@ -65,19 +61,13 @@ yarn lefthook install
 
 On each commit, [`lefthook.yml`](lefthook.yml) runs Biome on the staged files, adds its fixes to the commit, and stops the commit if an error is left.
 
-### 5. Start the local docs app
+### 5. Start the local docs site
 
-```bash
-yarn dev:web
-```
-
-This starts the Gatsby development server for `packages/doc` and opens it in your browser.
-
-A Next.js site in `packages/docs` will replace it. It has its own dependencies:
+The site in `packages/docs` has its own dependencies:
 
 ```bash
 yarn install:docs
-yarn dev:docs
+yarn dev:web
 ```
 
 Then open <http://localhost:3000>. Pull requests that change components or documentation also get a preview deployment on Vercel.
@@ -91,6 +81,8 @@ Then open <http://localhost:3000>. Pull requests that change components or docum
    ```bash
    yarn verify
    ```
+
+   If you changed a component or the documentation, also run `yarn build:docs` and `yarn check:docs`, which opens every page in Google Chrome.
 
    If you changed how a Web component looks, also run `yarn test:visual`, which needs Docker. See [the visual tests](packages/yoga/visual/README.md).
 

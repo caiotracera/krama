@@ -1,0 +1,111 @@
+---
+title: List
+description: A continuous group of text or images
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<List />` component implements all our design guidelines, be sure to wrap your items with `<List.Item/>` that uses default spacing, border and color palette tokens.
+
+If you need to use an anchor, `<List.LinkItem/>` is also available.
+
+### Usage
+
+```jsx live noInline
+const SwitchLine = props => (
+  <Box
+    display="flex"
+    justifyContent="space-between"
+    {...props}
+  />
+);
+
+render(() => {
+  const [locker, toggleLocker] = useState(false);
+  const [wifi, toggleWifi] = useState(false);
+  const [parking, toggleParking] = useState(false);
+
+  return (
+    <List>
+      <List.Item>
+        <SwitchLine>
+          <span>Locker</span>
+          <Checkbox.Switch
+            checked={locker}
+            onChange={() => toggleLocker(!locker)}
+          />
+        </SwitchLine>
+      </List.Item>
+
+      <List.Item>
+        <SwitchLine>
+          <span>Wi-fi</span>
+          <Checkbox.Switch checked={wifi} onChange={() => toggleWifi(!wifi)} />
+        </SwitchLine>
+      </List.Item>
+
+      <List.Item>
+        <SwitchLine>
+          <span>Parking</span>
+          <Checkbox.Switch
+            checked={parking}
+            onChange={() => toggleParking(!parking)}
+          />
+        </SwitchLine>
+      </List.Item>
+
+      <List.LinkItem
+        href="https://example.com"
+        target="_blank"
+      >
+        <Text>Link</Text>
+      </List.LinkItem>
+    </List>
+  );
+});
+```
+
+### Props
+
+<PropsTable component="List" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama List component extends from react-native's `FlatList` you can check it out [here](https://facebook.github.io/react-native/docs/flatlist). Flatlist is a performant interface for rendering basic, flat lists, supporting the most handy features. We extend `FlatList` implementing all our design guidelines, be sure to wrap your items with `<List.Item/>` that uses default spacing, border and color palette tokens.
+
+### Usage
+
+```jsx
+<List
+  data={[
+    { key: 'Locker', checked: true },
+    { key: 'Wi-fi', checked: false },
+    { key: 'Parking', checked: false },
+  ]}
+  renderItem={({ item }) => (
+    <List.Item
+      style={{ flexDirection: 'row', justifyContent: 'space-between' }}
+    >
+      <Text>{item.key}</Text>
+      <Checkbox.Switch checked={item.checked} />
+    </List.Item>
+  )}
+/>
+```
+
+### Props
+
+<PropsTable component="List" platform="native" />
+
+</Platform>
+</Platforms>

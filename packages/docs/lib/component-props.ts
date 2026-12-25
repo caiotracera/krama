@@ -51,9 +51,9 @@ const typeName = (type?: PropTypeDescriptor): string => {
   }
 };
 
-const parseFile = (file: string): Documentation[] => {
+const parseSource = (source: string, file: string): Documentation[] => {
   try {
-    return parse(fs.readFileSync(file, 'utf8'), {
+    return parse(source, {
       filename: file,
       resolver: new builtinResolvers.FindAllDefinitionsResolver(),
       babelOptions: { babelrc: false, configFile: false },
@@ -69,6 +69,26 @@ const parseFile = (file: string): Documentation[] => {
 };
 
 /**
+ * The files where a component can be: its own folder first, because others can
+ * reuse its name, then the rest, because PlanCard is in the folder of Card.
+ */
+const sourceFiles = (name: string, platform: Platform) => {
+  const other = platform === 'web' ? 'native' : 'web';
+  const isOwn = (file: string) => file.startsWith(`${name}${path.sep}`);
+
+  return fs
+    .readdirSync(LIBRARY, { recursive: true, encoding: 'utf8' })
+    .filter(
+      file =>
+        /\.[jt]sx$/.test(file) &&
+        !file.includes('.test.') &&
+        !file.split(path.sep).includes(other),
+    )
+    .sort((a, b) => Number(isOwn(b)) - Number(isOwn(a)) || (a < b ? -1 : 1))
+    .map(file => path.join(LIBRARY, file));
+};
+
+/**
  * Reads the props of a component, such as `Button.Icon`, from its `propTypes`
  * and prop comments. Throws when the component does not exist, so that a page
  * never shows an empty table by mistake.
@@ -77,33 +97,27 @@ export const getComponentProps = (
   component: string,
   platform: Platform,
 ): { file: string; props: ComponentProp[] } => {
-  const [folder] = component.split('.');
-  const directory = path.join(LIBRARY, folder, platform);
+  const [name] = component.split('.');
 
-  if (fs.existsSync(directory)) {
-    const files = fs
-      .readdirSync(directory, { recursive: true, encoding: 'utf8' })
-      .filter(file => /\.[jt]sx$/.test(file) && !file.includes('.test.'))
-      .sort()
-      .map(file => path.join(directory, file));
-
-    for (const file of files) {
-      const match = parseFile(file).find(
+  for (const file of sourceFiles(name, platform)) {
+    const source = fs.readFileSync(file, 'utf8');
+    const match =
+      source.includes(name) &&
+      parseSource(source, file).find(
         ({ displayName }) => displayName === component,
       );
 
-      if (match) {
-        return {
-          file,
-          props: Object.entries(match.props ?? {}).map(([name, prop]) => ({
-            name,
-            type: typeName(prop.type),
-            defaultValue: oneLine(String(prop.defaultValue?.value ?? '')),
-            required: Boolean(prop.required),
-            description: oneLine(prop.description),
-          })),
-        };
-      }
+    if (match) {
+      return {
+        file,
+        props: Object.entries(match.props ?? {}).map(([prop, details]) => ({
+          name: prop,
+          type: typeName(details.type),
+          defaultValue: oneLine(String(details.defaultValue?.value ?? '')),
+          required: Boolean(details.required),
+          description: oneLine(details.description),
+        })),
+      };
     }
   }
 

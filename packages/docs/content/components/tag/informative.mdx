@@ -1,0 +1,118 @@
+---
+title: Tag.Informative
+description: Tag component is used when you want to categorize your content
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Basic Tag
+
+```jsx live
+<Tag.Informative>tag</Tag.Informative>
+```
+
+### Colors
+The tag component has following variants: `neutral`, `success`, `informative` and `attention`
+
+```jsx live
+<Box d="flex">
+  <Tag.Informative variant="neutral" style={{ marginRight: 16 }}>
+    neutral
+  </Tag.Informative>
+
+  <Tag.Informative variant="success" style={{ marginRight: 16 }}>
+    success
+  </Tag.Informative>
+
+  <Tag.Informative variant="informative" style={{ marginRight: 16 }}>
+    informative
+  </Tag.Informative>
+
+  <Tag.Informative variant="attention">
+    attention
+  </Tag.Informative>
+</Box>
+```
+
+### Sizes
+Use the prop `small` to control its size
+
+```jsx live
+<Box d="flex" flexDirection="column" alignItems="center">
+  <Tag.Informative variant="informative" small style={{ marginBottom: 16 }}>
+    I'm a small tag
+  </Tag.Informative>
+
+  <Tag.Informative variant="informative">
+    I'm a regular tag
+  </Tag.Informative>
+</Box>
+```
+
+### Ellipsis
+Use the prop `ellipsis` with `maxWidth` to cut large texts
+
+```jsx live
+<Box d="flex" flexDirection="column" alignItems="center">
+  <Tag.Informative style={{ maxWidth: 110 }} variant="informative" ellipsis>
+    I'm a ellipsis tag
+  </Tag.Informative>
+</Box>
+```
+
+### Adornments
+Use the prop `icon` to add an icon. Refer to [icons](/components/icons) to check the library.
+
+```jsx live
+<Tag.Informative variant="attention" icon={AlertTriangle}>
+  You have pending actions
+</Tag.Informative>
+```
+
+### Props
+
+<PropsTable component="Tag.Informative" platform="web" />
+
+The Tag component also has support for margins props as you can see in [our system](/system/spacing)
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+```jsx
+<Tag.Informative mv="medium" variant="neutral">neutral</Tag.Informative>
+<Tag.Informative variant="success" icon={Building}>
+  neutral with custom icon
+</Tag.Informative>
+
+<Tag.Informative mv="medium" variant="success">success</Tag.Informative>
+<Tag.Informative variant="success" icon={Building}>
+  success with custom icon
+</Tag.Informative>
+
+<Tag.Informative marginVertical="medium" variant="informative" >informative</Tag.Informative>
+<Tag.Informative icon={Building}>informative with custom icon</Tag.Informative>
+
+<Tag.Informative mv="medium" variant="informative" small>informative small</Tag.Informative>
+<Tag.Informative icon={Building} small>informative small with custom icon</Tag.Informative>
+
+<Tag.Informative variant="attention">attention</Tag.Informative>
+<Tag.Informative variant="attention" icon={Building}>
+  attention with custom icon
+</Tag.Informative>
+```
+
+### Props
+
+The Tag component also has support for margins props as you can see in [our system](/system/spacing)
+
+<PropsTable component="Tag.Informative" platform="native" />
+
+</Platform>
+</Platforms>

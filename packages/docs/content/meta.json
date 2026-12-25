@@ -1,5 +1,5 @@
 {
   "title": "Krama Design System",
   "description": "React and React Native component library, design tokens and style props.",
-  "pages": ["components"]
+  "pages": ["components", "guidelines", "system"]
 }

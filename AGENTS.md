@@ -10,8 +10,7 @@ All packages live in `packages/` and are published under the `@kramaui/*` names.
 - `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Components read them through the theme in `packages/yoga/src/Theme`.
 - `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
-- `doc` (`@kramaui/doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`. See `packages/doc/AGENTS.md`.
-- `docs` (`@kramaui/docs`): the Next.js and Fumadocs site that will replace `doc`. It has Getting started and Button so far. Like `labnative`, it is not a workspace. See `packages/docs/AGENTS.md`.
+- `docs` (`@kramaui/docs`): the documentation site, in Next.js and Fumadocs. Content is MDX in `packages/docs/content`. Like `labnative`, it is not a workspace: it has its own `yarn.lock`. See `packages/docs/AGENTS.md`.
 - `labnative`: React Native playground app, one page per component in `packages/labnative/pages`. It is not a workspace: it has its own `yarn.lock` and holds every native dependency, including those of the native tests.
 
 The reasons behind the fork, the styling engine and the tooling are in `docs/decisions/`. Read them before you replace any of those.
@@ -47,10 +46,10 @@ yarn build:tokens                            # build one package (build:yoga, bu
 yarn pack:packages                           # build and pack what npm would get, into .packs/
 yarn audit:packages                          # security audit of what the published packages install
 yarn new MyComponent                         # scaffold a component, see "Adding a component"
-yarn dev:web                                 # Gatsby dev server for the docs
-yarn install:docs                            # install the dependencies of the new docs site
-yarn dev:docs                                # Next.js dev server for the new docs site
-yarn build:docs                              # typecheck and build the new docs site
+yarn dev:web                                 # dev server of the docs site, needs install:docs
+yarn install:docs                            # install the dependencies of the docs site
+yarn build:docs                              # typecheck and build the docs site
+yarn check:docs                              # open every built page: links and live examples
 ```
 
 `yarn test` builds the workspace packages first (`pretest`), so the first run is slow. Run a path or a small set tied to your change, never the whole suite locally. CI runs the full suite.
@@ -59,7 +58,7 @@ yarn build:docs                              # typecheck and build the new docs 
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/main`. Any lint, type or test error makes it exit non-zero.
 
-CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, the visual tests when Web or shared code changes, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
+CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, the visual tests when Web or shared code changes, and the builds your files affect. The `changes`, `checks`, `visual`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
 ## Conventions the linter does not enforce
 
@@ -85,7 +84,7 @@ In the workspace, `main` and `types` point to `src`, so the docs, Jest and labna
 
 - Never edit build output (`dist/`, `.nx/`, `coverage/`) by hand. Rebuild instead.
 - Never hand-edit `yarn.lock`. Change `package.json` and run `yarn --ignore-scripts`. For `packages/labnative` and `packages/docs`, add `--cwd` with the folder.
-- Renovate updates the dependencies weekly, as set in `renovate.json`. It leaves out `packages/doc` and `packages/labnative`, and major versions wait for approval in its Dependency Dashboard issue.
+- Renovate updates the dependencies weekly, as set in `renovate.json`. It leaves out `packages/labnative`, and major versions wait for approval in its Dependency Dashboard issue.
 - Do not add dependencies for a few lines of code.
 - Native-only dependencies go in `packages/labnative/package.json`. If published code of a package imports one, also list it there as an optional peer dependency.
 - Do not touch `.env*` files.

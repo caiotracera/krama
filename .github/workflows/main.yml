@@ -101,19 +101,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Rebuild sharp (needed by Gatsby)
-        run: npm rebuild sharp
-      - name: Build the docs site
-        run: yarn build:doc
-        env:
-          # In CI each Gatsby process waits up to a minute to send telemetry.
-          GATSBY_TELEMETRY_DISABLED: 1
-      # The Next.js site that will replace the one above, see issue 58.
-      - name: Install the dependencies of the new docs site
-        if: ${{ !cancelled() }}
+      - name: Install the dependencies of the docs site
         run: yarn install:docs
-      - name: Build and typecheck the new docs site
-        if: ${{ !cancelled() }}
+      - name: Build and typecheck the docs site
         run: yarn build:docs
         env:
           NEXT_TELEMETRY_DISABLED: 1
+      # The runner has Google Chrome, which this needs.
+      - name: Check the links and the live examples of every page
+        run: yarn check:docs

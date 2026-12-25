@@ -1,17 +1,19 @@
-# AGENTS.md (new docs site)
+# AGENTS.md (docs site)
 
 Adds to the root `AGENTS.md`. The site is Next.js with Fumadocs, exported as static files to `out/`. The reasons are in `docs/decisions/0006-nextjs-and-fumadocs-for-the-docs.md`. Fumadocs changes often, so check <https://fumadocs.dev/llms.txt> instead of relying on memory.
 
 - It is not a workspace. Run the root install, then `yarn install:docs`. The `@kramaui/*` packages and `styled-components` come from the root `node_modules`, so do not add them to this `package.json`.
-- A page is an `.mdx` file in `content/` with a `title` and a `description`, listed in the `meta.json` of its folder. The file path is the address.
+- A page is an `.mdx` file in `content/` with a `title` and a `description`, listed in the `meta.json` of its folder. The file path is the address, so when you move a page, add a redirect to `vercel.json`.
 - Import the library only in `components/live-example/library.jsx`. Another import would load it on the server, where it fails, or typecheck its source.
-- Check a change with `yarn build:docs`.
+- Check a change with `yarn build:docs`, then `yarn check:docs`. The second one opens every built page in Google Chrome (or in `CHROME_PATH`) and fails on an example that throws, a console error, an empty table or a broken internal link. Add addresses to check only those: `yarn check:docs /components/tag`.
 - Vercel deploys the site, as set in `vercel.json`: `main` to production, and a preview for each pull request that changes what `.github/scripts/changes.sh` counts as `docs`.
 
 ## In a page
 
 - ` ```jsx live ` is an editable example made of one JSX element. ` ```jsx live noInline ` is code that calls `render()`, for examples with state. Everything the library exports is in scope, icons included. Use plain ` ```jsx ` for native code, which cannot run here.
 - `<PropsTable component="Button.Icon" platform="web" />` is read from the `propTypes`, default values and prop comments of the component, so fix wrong props there. The build fails when the component does not exist. After you change a component, restart the dev server to see the new table.
+- `<TokenTable token="spacing" />` lists the values of a token, `<Gallery name="UIIcons" />` shows every icon or illustration, and `<ThemeInspector />` shows the theme. They read the packages, so there is nothing to update by hand.
+- The names in scope cannot be declared again in an example: call a local list `Items`, not `List`.
 - `<Platforms>` holds a `<Platform name="Web">` and a `<Platform name="Native">`. Start each one with a `## Web` or `## Native` heading. It is hidden on the page, because the tab shows it, and used in the table of contents, the search and the markdown copy.
 
 <!-- BEGIN:nextjs-agent-rules -->

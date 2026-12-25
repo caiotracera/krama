@@ -1,0 +1,128 @@
+---
+title: Rating
+description: "Use the Rating component to view other people's opinions and experiences"
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live noInline
+const Center = props => (
+  <Box
+    display="flex"
+    flexDirection="column"
+    {...props}
+  />
+);
+
+render(
+  <Center>
+    <Rating value={1} />
+    <Rating value={1.5} />
+    <Rating value={2} />
+    <Rating value={2.5} />
+    <Rating value={3} />
+    <Rating value={3.5} />
+    <Rating value={4} />
+    <Rating value={4.5} />
+  </Center>,
+);
+```
+
+#### Working
+
+```jsx live noInline
+render(() => {
+  const [rating, setRating] = useState(2);
+
+  return <Rating value={rating} onRate={setRating} readOnly={false} />;
+});
+```
+
+#### Custom Icons
+
+```jsx live noInline
+const Center = props => (
+  <Box
+    display="flex"
+    flexDirection="column"
+    {...props}
+  />
+);
+
+render(
+  <Center>
+    <Rating value={1} />
+    <Rating icon={{ type: FavoriteFilled }} value={1.5} />
+    <Rating icon={{ type: LikeFilled }} value={2} />
+    <Rating icon={{ type: CompassFilled }} value={2.5} />
+    <Rating icon={{ type: DislikeFilled }} value={3} />
+    <Rating icon={{ type: UserFilled }} value={3.5} />
+    <Rating icon={{ type: SmartphoneFilled }} value={4} />
+    <Rating icon={{ type: PlayFilled }} value={4.5} />
+  </Center>,
+);
+```
+
+### Props
+
+<PropsTable component="Rating" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+```jsx
+const { useState } = React;
+
+const RatingPage = () => {
+  const [rating, setRating] = useState(2);
+
+  return (
+    <ThemeProvider>
+      <ScrollView
+        style={{
+          width: '100%',
+          marginBottom: 50,
+          padding: 10,
+        }}
+        contentContainerStyle={{
+          alignItems: 'center',
+          justifyContent: 'center',
+          paddingBottom: 60,
+        }}
+      >
+        <Text>Rating</Text>
+
+        <Rating value={1} />
+        <Rating value={1.5} />
+        <Rating value={2} />
+        <Rating value={2.5} />
+        <Rating value={3} />
+        <Rating value={3.5} />
+        <Rating value={4} />
+        <Rating value={4.5} />
+
+        <Text>Working</Text>
+        <Rating readOnly={false} value={rating} onRate={setRating} />
+      </ScrollView>
+    </ThemeProvider>
+  );
+};
+
+export default RatingPage;
+```
+
+### Props
+
+<PropsTable component="Rating" platform="native" />
+
+</Platform>
+</Platforms>

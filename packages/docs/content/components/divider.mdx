@@ -1,0 +1,58 @@
+---
+title: Divider
+description: Divides two parts of a page
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+The Divider component is used to divide two parts.
+
+### Usage
+
+```jsx live
+<Box flex={1} display="flex" flexDirection="column" minHeight={50}>
+  <Text.Regular>First Content</Text.Regular>
+  <Divider />
+  <Text.Regular>Second Content</Text.Regular>
+</Box>
+```
+
+### Props
+
+<PropsTable component="Divider" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+The Divider component is used to divide two parts.
+
+### Usage
+
+```jsx
+  <Box
+  display="flex"
+  flexDirection="column"
+  minWidth={300}
+  justifyContent="space-between"
+>
+  <Text.H4>First Content</Text.H4>
+  <Divider />
+  <Text.H4>Second Content</Text.H4>
+</Box>
+```
+
+### Props
+
+<PropsTable component="Divider" platform="native" />
+
+</Platform>
+</Platforms>

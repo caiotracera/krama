@@ -1,0 +1,74 @@
+---
+title: AutoComplete
+description: A normal input field enhanced by a panel of suggested options
+---
+
+## Reference
+
+It accepts unlimited number of suggestions, but it filters and only display the six
+most matched options.
+
+It inherit all the [Input](/components/input/default) props.
+
+## Usage
+
+### Default
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+
+  return (
+    <AutoComplete
+      value={value}
+      onChange={value => setValue(value)}
+      onSelect={selected => console.log(selected)}
+      onClean={cleaned => console.log('cleaned', cleaned)}
+      options={[
+        'Madrid',
+        'Milan',
+        'São Paulo',
+        'New York',
+        'Paris',
+        'Buenos Aires',
+        'Amsterdam',
+        'Los Angeles',
+        'Hollywood',
+      ]}
+    />
+  );
+});
+```
+
+### With first option highlighted
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+
+  return (
+    <AutoComplete
+      value={value}
+      highlightFirst
+      onChange={value => setValue(value)}
+      onSelect={selected => console.log(selected)}
+      onClean={cleaned => console.log('cleaned', cleaned)}
+      options={[
+        'Madrid',
+        'Milan',
+        'São Paulo',
+        'New York',
+        'Paris',
+        'Buenos Aires',
+        'Amsterdam',
+        'Los Angeles',
+        'Hollywood',
+      ]}
+    />
+  );
+});
+```
+
+## Props
+
+<PropsTable component="AutoComplete" platform="web" />

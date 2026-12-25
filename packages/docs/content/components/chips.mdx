@@ -1,0 +1,147 @@
+---
+title: Chips
+description: A selectable option, with an optional icon
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<Chips />` description
+
+### Usage
+
+```jsx live noInline
+render(() => {
+  const [first, toggleFirst] = useState(false);
+  const [second, toggleSecond] = useState(false);
+  const onToggleFirst = () => toggleFirst(!first);
+  const onToggleSecond = () => toggleSecond(!second);
+
+  return (
+    <>
+      <Chips selected={first} onToggle={onToggleFirst}>
+        Classes
+      </Chips>
+      <Chips selected={second} onToggle={onToggleSecond}>
+        Gyms and studios
+      </Chips>
+    </>
+  );
+});
+```
+
+With icons:
+
+```jsx live noInline
+render(() => {
+  const [first, toggleFirst] = useState(true);
+  const [second, toggleSecond] = useState(false);
+  const [third, toggleThird] = useState(false);
+  const onToggleFirst = () => toggleFirst(!first);
+  const onToggleSecond = () => toggleSecond(!second);
+  const onToggleThird = () => toggleThird(!third);
+
+  return (
+    <>
+      <Chips selected={first} onToggle={onToggleFirst} icons={[, Time]}>
+        Open now
+      </Chips>
+      <Chips selected={second} onToggle={onToggleSecond} icons={[ChevronDown]}>
+        Activities
+      </Chips>
+      <Chips
+        selected={third}
+        onToggle={onToggleThird}
+        icons={[ChevronDown, MapPin]}
+      >
+        Location
+      </Chips>
+    </>
+  );
+});
+```
+
+### Props
+
+<PropsTable component="Chips" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Chips />` description
+
+### Usage
+
+```jsx
+const { useState } = React;
+
+function App() {
+  const [first, toggleFirst] = useState(false);
+  const [second, toggleSecond] = useState(false);
+  const onToggleFirst = () => toggleFirst(!first);
+  const onToggleSecond = () => toggleSecond(!second);
+
+  return (
+    <ThemeProvider>
+      <Chips selected={first} onPress={onToggleFirst}>
+        Classes
+      </Chips>
+      <Chips selected={second} onToggle={onToggleSecond}>
+        Gyms and studios
+      </Chips>
+    </ThemeProvider>
+  );
+}
+
+export default App;
+```
+
+With icons:
+
+```jsx
+const { useState } = React;
+
+function App() {
+  const [first, toggleFirst] = useState(true);
+  const [second, toggleSecond] = useState(false);
+  const [third, toggleThird] = useState(false);
+  const onToggleFirst = () => toggleFirst(!first);
+  const onToggleSecond = () => toggleSecond(!second);
+  const onToggleThird = () => toggleThird(!third);
+
+  return (
+    <ThemeProvider>
+      <Chips selected={first} onPress={onToggleFirst} icons={[, Time]}>
+        Open now
+      </Chips>
+      <Chips selected={second} onToggle={onToggleSecond} icons={[ChevronDown]}>
+        Activities
+      </Chips>
+      <Chips
+        selected={third}
+        onToggle={onToggleThird}
+        icons={[ChevronDown, MapPin]}
+      >
+        Location
+      </Chips>
+    </ThemeProvider>
+  );
+}
+
+export default App;
+```
+
+### Props
+
+<PropsTable component="Chips" platform="native" />
+
+</Platform>
+</Platforms>

@@ -1,0 +1,77 @@
+---
+title: TextArea
+description: A text field with a larger initial size, to encourage a bigger user input
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live
+<TextArea placeholder="Find an activity" />
+```
+
+#### With Label, helper text and max length props
+
+```jsx live
+<TextArea label="Label" helper="Helper text" maxLength={20} />
+```
+
+### Props
+
+<PropsTable component="TextArea" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+TextArea extends from
+[TextInput](https://facebook.github.io/react-native/docs/textinput) component.
+
+### Usage
+
+```jsx
+<ScrollView
+  style={{ width: '100%', marginTop: 20, marginBottom: 50 }}
+  contentContainerStyle={{
+    height: 600,
+    width: '100%',
+    padding: 10,
+    alignItems: 'center',
+  }}
+>
+  <TextArea style={{ marginBottom: 20 }} placeholder="Find an activity" />
+  <TextArea
+    style={{ marginBottom: 20 }}
+    helper="Helper text"
+    maxLength={20}
+    label="Label"
+  />
+  <TextArea
+    style={{ marginBottom: 20 }}
+    label="Label"
+    error="Error text"
+    maxLength={20}
+  />
+  <TextArea
+    style={{ marginBottom: 20 }}
+    disabled
+    label="Label"
+    helper="Helper text"
+    maxLength={20}
+  />
+</ScrollView>
+```
+
+### Props
+
+<PropsTable component="TextArea" platform="native" />
+
+</Platform>
+</Platforms>

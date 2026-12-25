@@ -43,8 +43,24 @@ export const importsOf = code => {
   }).join('\n');
 };
 
+/** The drawings that the pages list. */
+export const galleries = {
+  FlagsIcons: Icons.FlagsIcons,
+  UIIcons: Icons.UIIcons,
+  Illustrations,
+};
+
+// Without a color, the columns of the grid examples cannot be seen.
+const Columns = styled.div`
+  ${Components.Col} {
+    border: 1px solid;
+    background-color: rgba(216, 56, 94, 0.5);
+    color: #fff;
+  }
+`;
+
 export const Theme = ({ children }) => (
   <Components.ThemeProvider theme={Components.v3theme}>
-    {children}
+    <Columns>{children}</Columns>
   </Components.ThemeProvider>
 );

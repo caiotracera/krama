@@ -1,0 +1,61 @@
+---
+title: Tag
+description: Tag component is used when you want to categorize your content
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live noInline
+render(
+  <Box display="flex" flexDirection="column">
+    <Tag>default</Tag>
+    <Tag style={{ margin: '20px 0' }} variant="success">success</Tag>
+    <Tag variant="informative">informative</Tag>
+    <Tag variant="attention" small>attention</Tag>
+  </Box>
+);
+```
+
+#### Ellipsis
+The tag component can receive an ellipsis prop that will add "..." if is a large text.
+
+```jsx live
+<Box d="flex">
+  <Tag style={{ maxWidth: 138 }} ellipsis >default with large text</Tag>
+</Box>
+```
+
+### Props
+
+The Tag component also has support for margins props as you can see in [our system](/system/spacing)
+
+<PropsTable component="Tag" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+```jsx
+<Tag>default</Tag>
+
+<Tag mv="medium" variant="success">success</Tag>
+<Tag variant="informative">informative</Tag>
+<Tag variant="attention" small>attention</Tag>
+```
+
+### Props
+
+The Tag component also has support for margins props as you can see in [our system](/system/spacing)
+
+<PropsTable component="Tag" platform="native" />
+
+</Platform>
+</Platforms>

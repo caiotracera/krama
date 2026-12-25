@@ -13,7 +13,7 @@ description: Add a new component to the Krama library (web, native, or both). Us
 ## What `yarn new` generates
 
 - `packages/yoga/src/<Name>/`: `index.js`, `index.native.js`, `<Name>.theme.js`, and `web/` and `native/` folders, each with `<Name>.jsx`, `index.js` and a snapshot test.
-- `packages/doc/content/components/components/<name>/`: an `index.mdx` plus web and native doc pages.
+- `packages/docs/content/components/<name>.mdx`: the documentation page, with a tab for each platform.
 - `packages/labnative/pages/<Name>.jsx`: the native playground page.
 - Export lines in `packages/yoga/src/index.ts`, `packages/yoga/src/index.native.js` and `packages/labnative/pages/index.js`.
 
@@ -23,9 +23,9 @@ description: Add a new component to the Krama library (web, native, or both). Us
 2. Fill `<Name>.theme.js` and register it in `packages/yoga/src/Theme/theme/componentThemes.js`. Take token values from `@kramaui/tokens`, never hardcode colors or spacing.
 3. For a web component, write its public types in `packages/yoga/src/<Name>/index.d.ts`, with the same props as `propTypes`. Reuse the helpers in `packages/yoga/src/shared/types.d.ts`. `packages/yoga/src/types.test.jsx` compares both.
 4. Write real tests beside the generated snapshot test. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
-5. Fill the doc MDX pages with props, defaults, and what is available on web and native. Look at `packages/doc/content/components/components/tag` for the shape.
+5. Fill the documentation page with a description, examples, and what is available on web and native. The props table comes from the `propTypes`. Look at `packages/docs/content/components/divider.mdx` for the shape, and run `yarn build:docs` and `yarn check:docs`. The page appears at the end of the side menu until you list it in `meta.json`.
 6. For a web component, add `packages/yoga/visual/examples/<Name>.jsx` and record its images, as `packages/yoga/visual/README.md` explains.
-7. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.
+7. If the component is web-only or native-only, delete the other platform's folder, entry file, documentation tab and export line.
 
 ## Verify
 

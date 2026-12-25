@@ -1,0 +1,56 @@
+---
+title: Spacing
+description: The style props for margins, paddings, widths and heights
+---
+
+```jsx live noInline
+const SquareWrapper = styled.div`
+  border: 1px solid tomato;
+
+  ${padding}
+`;
+
+const Square = styled.div`
+  border: 1px solid;
+
+  ${spacing}
+`;
+
+render(() => {
+  return (
+    <SquareWrapper p="xxxsmall">
+      <Square ph="medium" paddingVertical="small" mb="medium">
+        Everyone can be happy and healthy
+      </Square>
+    </SquareWrapper>
+  );
+});
+```
+
+The `spacing` module has all the props listed below
+
+_For React Native users, we strongly recommend the usage of shorthands due to
+[some](https://github.com/facebook/react-native/issues/12469) [conflicts](https://github.com/styled-components/styled-components/issues/403) [you could face](https://github.com/hyrwork/react-native-row/issues/6)_
+
+| Module              | Prop                            | CSS Property                       |
+| ------------------- | ------------------------------- | ---------------------------------- |
+| `margin`            | `margin`, `m`                   | `margin`                           |
+| `marginTop`         | `marginTop`, `mt`               | `margin-top`                       |
+| `marginRight`       | `marginRight`, `mr`             | `margin-right`                     |
+| `marginBottom`      | `marginBottom`, `mb`            | `margin-bottom`                    |
+| `marginLeft`        | `marginLeft`, `ml`              | `margin-left`                      |
+| `marginHorizontal`  | `marginHorizontal`, `mx`, `mh`  | `margin-left` and `margin-right`   |
+| `marginVertical`    | `marginVertical`, `my`, `mv`    | `margin-top` and `margin-bottom`   |
+| `padding`           | `padding`, `p`                  | `padding`                          |
+| `paddingTop`        | `paddingTop`, `pt`              | `padding-top`                      |
+| `paddingRight`      | `paddingRight`, `pr`            | `padding-right`                    |
+| `paddingBottom`     | `paddingBottom`, `pb`           | `padding-bottom`                   |
+| `paddingLeft`       | `paddingLeft`, `pl`             | `padding-left`                     |
+| `paddingHorizontal` | `paddingHorizontal`, `px`, `ph` | `padding-left` and `padding-right` |
+| `paddingVertical`   | `paddingVertical`, `py`, `pv`   | `padding-top` and `padding-bottom` |
+| `width`             | `width`, `w`                    | `width`                            |
+| `maxWidth`          | `maxWidth`, `maxW`              | `max-width`                        |
+| `minWidth`          | `minWidth`, `minW`              | `min-width`                        |
+| `height`            | `height`, `h`                   | `height`                           |
+| `maxHeight`         | `maxHeight`, `maxH`             | `max-height`                       |
+| `minHeight`         | `minHeight`, `minH`             | `min-height`                       |

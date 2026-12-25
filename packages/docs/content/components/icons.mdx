@@ -1,0 +1,71 @@
+---
+title: Icons
+description: "The icons of the @kramaui/icons package"
+---
+
+Krama provides a package called `@kramaui/icons` that contains icons to be
+used at your application.
+
+## Installation
+
+```bash
+yarn add @kramaui/icons
+```
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+#### Individual
+
+Icon components receive all the available svg tag attributes.
+
+```jsx live
+<Star stroke="#ffc24c" width={26} height={26} />
+```
+
+#### Group
+
+You can use icon groups: `FlagsIcons` and `UIIcons`. You can also use an icon specific of these groups.
+
+Remembering that icon groups are `objects` you can work with.
+
+```jsx live
+<Box d="flex" flexDirection="column" alignItems="center" gap="small">
+  <UIIcons.Favorite fill="#d8385e" width={26} height={26} />
+  <FlagsIcons.FlagBrazil width={26} height={26} />
+
+  <Box d="flex" gap="small" flexWrap="wrap">
+    {Object.entries(FlagsIcons).map(([name, Component]) => (
+      <Component width={26} height={26} key={name} />
+    ))}
+  </Box>
+</Box>
+```
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+To use in `react-native` make sure you have installed [react-native-svg](https://github.com/react-native-community/react-native-svg#installation)
+
+```jsx
+<Star stroke="#ffc24c" />
+```
+
+</Platform>
+</Platforms>
+
+## Flags Icons
+
+<Gallery name="FlagsIcons" />
+
+## UI Icons
+
+<Gallery name="UIIcons" />

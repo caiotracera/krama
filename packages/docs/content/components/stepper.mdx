@@ -1,0 +1,178 @@
+---
+title: Stepper
+description: Guides the user through determined steps
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<Stepper />` component is used to guide the user through determined steps.
+
+### Usage
+
+You can use it with or without children.
+
+#### Simple
+
+```jsx live noInline
+render(() => {
+  const [activeStep, setActiveStep] = useState(0);
+
+  const Section = props => (
+   <Box
+    textAlign="center"
+    padding={20}
+    {...props}
+   />
+  );
+
+  const Actions = props => (
+   <Box
+    display="flex"
+    justifyContent="space-between"
+    {...props}
+   />
+  );
+
+  return (
+    <Stepper activeStep={activeStep}>
+      <Stepper.Step label="Confirm Booking">
+        <Section>Confirm booking content</Section>
+        <Actions>
+          <Button small disabled>
+            Previous
+          </Button>
+          <Button small onClick={() => setActiveStep(1)}>
+            Next
+          </Button>
+        </Actions>
+      </Stepper.Step>
+      <Stepper.Step label="Class Booked">
+        <Section>Class Booked content</Section>
+        <Actions>
+          <Button small onClick={() => setActiveStep(0)}>
+            Previous
+          </Button>
+          <Button small onClick={() => setActiveStep(2)}>
+            Next
+          </Button>
+        </Actions>
+      </Stepper.Step>
+      <Stepper.Step label="Check-in">
+        <Section>Check-in content</Section>
+        <Actions>
+          <Button small onClick={() => setActiveStep(1)}>
+            Previous
+          </Button>
+          <Button small disabled>
+            Next
+          </Button>
+        </Actions>
+      </Stepper.Step>
+    </Stepper>
+  );
+});
+```
+
+### Props
+
+#### Stepper
+
+<PropsTable component="Stepper" platform="web" />
+
+#### Stepper.Step
+
+<PropsTable component="Stepper.Step" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Stepper />` component is used to guide the user through determined steps.
+
+### Usage
+
+```jsx
+const { useState } = React;
+
+const App = () => {
+  const [activeStep, setActiveStep] = useState(0);
+  const styles = StyleSheet.create({
+    container: {
+      flex: 1,
+      justifyContent: 'center',
+      alignItems: 'center',
+      backgroundColor: '#ecf0f1',
+    },
+    stepper: {
+      height: 50,
+      width: 320,
+    },
+    text: {
+      textAlign: 'center',
+      marginTop: 20,
+    },
+    buttons: {
+      width: 200,
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      marginTop: 50,
+    },
+  });
+
+  return (
+    <ThemeProvider>
+      <View style={styles.container}>
+        <View style={styles.stepper}>
+          <Stepper activeStep={activeStep}>
+            <Stepper.Step label="Confirm Booking" />
+            <Stepper.Step label="Class Booked">
+              <View style={styles.text}>Steps can have childrens too</View>
+            </Stepper.Step>
+            <Stepper.Step label="Check-in" />
+          </Stepper>
+        </View>
+
+        <View style={styles.buttons}>
+          <Button
+            small
+            onClick={() => setActiveStep(activeStep - 1)}
+            disabled={activeStep === 0}
+          >
+            Previous
+          </Button>
+
+          <Button
+            small
+            onClick={() => setActiveStep(activeStep + 1)}
+            disabled={activeStep === 2}
+          >
+            Next
+          </Button>
+        </View>
+      </View>
+    </ThemeProvider>
+  );
+};
+export default App;
+```
+
+### Props
+
+#### Stepper
+
+<PropsTable component="Stepper" platform="native" />
+
+#### Stepper.Step
+
+<PropsTable component="Stepper.Step" platform="native" />
+
+</Platform>
+</Platforms>
