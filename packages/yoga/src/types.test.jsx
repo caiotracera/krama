@@ -1,10 +1,9 @@
-/* eslint-disable no-bitwise, react/forbid-foreign-prop-types -- TypeScript flags, and test-only access */
 /**
  * The public types are written by hand in the `index.d.ts` of each component.
  * This compares them with the components and their `propTypes`.
  */
 import React from 'react';
-import path from 'path';
+import path from 'node:path';
 import { checkPropTypes, resetWarningCache } from 'prop-types';
 import ts from 'typescript';
 
@@ -118,7 +117,9 @@ const problemsOf = (label, component, type) => {
 
     samplesOf(typeOf(prop))
       .filter(value => !accepts(propType, name, value, context[label]))
-      .forEach(value => problems.push(`${name} should not accept ${value}`));
+      .forEach(value => {
+        problems.push(`${name} should not accept ${value}`);
+      });
 
     return problems;
   });

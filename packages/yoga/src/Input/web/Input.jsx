@@ -66,15 +66,17 @@ const IconWrapper = styled.div`
       fill: ${input.font.color.default};
     }
 
-    ${disabled
-      ? `
+    ${
+      disabled
+        ? `
       cursor: not-allowed;
       pointer-events: none;
       svg {
         fill: ${colors.steady};
       }
     `
-      : ''}
+        : ''
+    }
   `}
 `;
 

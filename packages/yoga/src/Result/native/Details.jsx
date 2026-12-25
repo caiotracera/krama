@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the items have no id
 import React from 'react';
 import {
   arrayOf,
@@ -59,7 +60,6 @@ const ResultDetails = ({
               isLastItem && limit !== 0 && limit < items.length;
 
             return (
-              // eslint-disable-next-line react/no-array-index-key
               <React.Fragment key={index}>
                 {IconComponent && (
                   <>

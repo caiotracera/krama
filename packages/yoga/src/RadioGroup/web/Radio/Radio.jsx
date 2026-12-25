@@ -80,8 +80,8 @@ const Wrapper = styled.div`
     &:active {
       ${Radio} {
         box-shadow: 0 0 0 ${radiogroup.radio.size * 0.4}px ${
-      stateColors.active
-    };
+          stateColors.active
+        };
         background-color: ${hexToRgb(radiogroup.hover.backgroundColor, 0.75)};
       }
     }

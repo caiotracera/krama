@@ -236,11 +236,11 @@ describe('<Datepicker />', () => {
       const previousMonthArrow = screen.getByTestId('previous-month-arrow');
 
       fireEvent.click(previousMonthArrow);
-      [...Array(25)].forEach((_e, i) =>
+      [...Array(25)].forEach((_e, i) => {
         expect(
           screen.getAllByText(`${i + 1}`)[0].closest('div'),
-        ).toHaveAttribute('disabled'),
-      );
+        ).toHaveAttribute('disabled');
+      });
     });
     it('should disable future dates', () => {
       render(
@@ -253,11 +253,11 @@ describe('<Datepicker />', () => {
       const nextMonthArrow = screen.getByTestId('next-month-arrow');
 
       fireEvent.click(nextMonthArrow);
-      [...Array(25)].forEach((_e, i) =>
+      [...Array(25)].forEach((_e, i) => {
         expect(
           screen.getAllByText(`${i + 1}`)[0].closest('div'),
-        ).toHaveAttribute('disabled'),
-      );
+        ).toHaveAttribute('disabled');
+      });
     });
     it('should disable past dates from specific date', () => {
       jest.useFakeTimers('modern').setSystemTime(testDate);

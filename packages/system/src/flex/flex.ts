@@ -1,5 +1,5 @@
 import { compose, generator, getSpacing } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 import { toPx } from '../unit';
 
 const flexDirection = (props: GeneratorProps['props']) =>

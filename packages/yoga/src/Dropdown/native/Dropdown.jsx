@@ -127,7 +127,7 @@ const Dropdown = React.forwardRef(
               ref={ref}
             >
               <Label disabled={disabled} selected={selected}>
-                {(selected && selected.label) || label}
+                {selected?.label || label}
               </Label>
               <ChevronDown width={20} height={20} fill={iconColor()} />
             </Selector>

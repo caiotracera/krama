@@ -30,14 +30,16 @@ const textStyle = type => () =>
       }
 
       return css`
-        ${numberOfLines
-          ? `
+        ${
+          numberOfLines
+            ? `
             display: -webkit-box;
             -webkit-box-orient: vertical;
             -webkit-line-clamp: ${numberOfLines};
             overflow: hidden;
           `
-          : ''}
+            : ''
+        }
 
         font-family: ${`${themeFontFamily}${baseFont.family}`};
         ${finalFontWeight ? `font-weight: ${finalFontWeight};` : ''}

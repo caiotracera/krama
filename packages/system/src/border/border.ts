@@ -1,5 +1,5 @@
 import { toPx } from '../unit';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 import {
   getBorder,
   getColor,

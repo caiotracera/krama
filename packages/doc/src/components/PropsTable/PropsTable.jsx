@@ -97,9 +97,7 @@ export const Table = ({ properties = [] }) => (
               <td>{description}</td>
               <td>{type}</td>
               <td>
-                <InlineCode>
-                  {defaultValue && defaultValue.value.replace(/'/g, '')}
-                </InlineCode>
+                <InlineCode>{defaultValue?.value.replace(/'/g, '')}</InlineCode>
               </td>
               <td>{String(isRequired)}</td>
             </tr>

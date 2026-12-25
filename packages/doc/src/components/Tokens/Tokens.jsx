@@ -93,39 +93,38 @@ const Tokens = ({ data, example = undefined, columns = undefined }) => (
       </tr>
     </thead>
     <tbody>
-      {data &&
-        data.map(token => (
-          <tr key={token.id}>
-            <td>{token.key}</td>
-            <td>{token.alias}</td>
-            {columns ? (
-              columns.map(column => {
-                const prop = token.value[column];
+      {data?.map(token => (
+        <tr key={token.id}>
+          <td>{token.key}</td>
+          <td>{token.alias}</td>
+          {columns ? (
+            columns.map(column => {
+              const prop = token.value[column];
 
-                return <td key={prop}>{prop}</td>;
-              })
-            ) : (
-              <td>
-                {typeof token.value === 'string'
-                  ? token.value
-                  : JSON.stringify(token.value)}
-              </td>
-            )}
+              return <td key={prop}>{prop}</td>;
+            })
+          ) : (
+            <td>
+              {typeof token.value === 'string'
+                ? token.value
+                : JSON.stringify(token.value)}
+            </td>
+          )}
 
-            {example && (
-              <td>
-                <Example
-                  property={example.property}
-                  valueUnit={example.valueUnit}
-                  hasBackground={example.hasBackground}
-                  value={token.value}
-                >
-                  {example.text}
-                </Example>
-              </td>
-            )}
-          </tr>
-        ))}
+          {example && (
+            <td>
+              <Example
+                property={example.property}
+                valueUnit={example.valueUnit}
+                hasBackground={example.hasBackground}
+                value={token.value}
+              >
+                {example.text}
+              </Example>
+            </td>
+          )}
+        </tr>
+      ))}
     </tbody>
   </StyledTable>
 );

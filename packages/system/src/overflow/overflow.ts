@@ -1,5 +1,5 @@
 import { compose, generator } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 const overflow = (props: GeneratorProps['props']) =>
   generator({

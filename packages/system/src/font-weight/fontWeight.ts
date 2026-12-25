@@ -1,5 +1,5 @@
 import { getFontWeight, generator } from '../theme';
-import { GeneratorProps } from '../types';
+import type { GeneratorProps } from '../types';
 
 export const fontWeight = (props: GeneratorProps['props']) =>
   generator({

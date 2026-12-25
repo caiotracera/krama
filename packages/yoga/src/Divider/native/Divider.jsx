@@ -11,9 +11,11 @@ const StyledDivider = styled.View`
   }) => {
     return css`
       ${vertical ? 'height: auto' : 'width: auto'};
-      ${vertical
-        ? `border-left-width: ${borders.small}`
-        : `border-bottom-width: ${borders.small}`};
+      ${
+        vertical
+          ? `border-left-width: ${borders.small}`
+          : `border-bottom-width: ${borders.small}`
+      };
 
       border-color: ${colors.text.disabled};
     `;

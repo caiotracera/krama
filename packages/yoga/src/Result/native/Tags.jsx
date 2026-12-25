@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noArrayIndexKey: the items have no id
 import React from 'react';
 import { arrayOf, shape, bool } from 'prop-types';
 import styled from 'styled-components';
@@ -29,7 +30,6 @@ const ResultTags = ({ items, disableScroll = false }) => (
     showsHorizontalScrollIndicator={false}
   >
     {items.map(({ ...props }, index) => (
-      // eslint-disable-next-line react/no-array-index-key
       <TagStyled small key={index} {...props} />
     ))}
   </Wrapper>

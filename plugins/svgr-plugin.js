@@ -1,5 +1,5 @@
 import { transform } from '@svgr/core';
-import { readFileSync } from 'fs';
+import { readFileSync } from 'node:fs';
 
 const svgrPlugin = (options = {}) => {
   const { native } = options;

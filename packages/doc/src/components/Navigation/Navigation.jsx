@@ -25,7 +25,7 @@ const getSorting = kind =>
   ({
     [SORTING.orderAscending]: (a, b) => (a.order > b.order ? 1 : -1),
     [SORTING.alphabeticAscending]: (a, b) => (a.title > b.title ? 1 : -1),
-  }[kind ?? SORTING.orderAscending]);
+  })[kind ?? SORTING.orderAscending];
 
 const Wrapper = styled.aside`
   ${({
@@ -202,7 +202,6 @@ const ListItem = ({
       </Collapsible>
       {hasChildren && (
         <StyledList level={level}>
-          {/* eslint-disable-next-line no-use-before-define -- the two components render each other */}
           <List
             tree={childrenContent}
             level={level + 1}

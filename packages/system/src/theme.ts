@@ -1,6 +1,6 @@
-import { CSSObject, css } from 'styled-components';
+import { type CSSObject, css } from 'styled-components';
 import get from 'lodash.get';
-import { DesignTokens, GeneratorProps } from './types';
+import type { DesignTokens, GeneratorProps } from './types';
 
 const getFromTheme = props => (spec: keyof DesignTokens) => {
   const {
@@ -32,17 +32,15 @@ const generator = ({
 
   // If prop is an array, ex: ['border', 'b'], we run the generator for each one
   if (Array.isArray(prop)) {
-    return prop
-      .map(p =>
-        generator({
-          props: componentProps,
-          prop: p,
-          cssProperty,
-          getter,
-          transform,
-        }),
-      )
-      .flat();
+    return prop.flatMap(p =>
+      generator({
+        props: componentProps,
+        prop: p,
+        cssProperty,
+        getter,
+        transform,
+      }),
+    );
   }
 
   // Getting the desired prop from your component props
@@ -72,10 +70,7 @@ const generator = ({
 const compose =
   (...functions) =>
   args =>
-    functions
-      .map(fn => fn(args))
-      .flat()
-      .filter(Boolean);
+    functions.flatMap(fn => fn(args)).filter(Boolean);
 
 export {
   getFromTheme,

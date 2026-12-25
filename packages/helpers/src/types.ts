@@ -1,6 +1,6 @@
-import { BreakpointsKey } from '@kramaui/tokens';
+import type { BreakpointsKey } from '@kramaui/tokens';
 
-import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
+import type { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 
 export type Width = BreakpointsKey | BreakpointsKey[];
 
