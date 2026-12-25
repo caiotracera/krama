@@ -3,10 +3,7 @@ import { MenuMore } from '@kramaui/icons';
 import styled, { css } from 'styled-components';
 
 import Icon from '../../../Icon';
-import Menu from '../../../Menu/web/Menu';
-import MenuAction from '../../../Menu/web/MenuAction';
-import MenuItem from '../../../Menu/web/MenuItem';
-import MenuList from '../../../Menu/web/MenuList';
+import Menu from '../../../Menu';
 
 const StyledAction = styled.div<React.PropsWithChildren>`
   ${({
@@ -59,21 +56,19 @@ function Actions({ actions, sideOffset, zIndex }: ActionsProps) {
 
   return (
     <Menu onMouseHover={false}>
-      <MenuAction>
+      <Menu.Action>
         <StyledAction>
           <Icon as={MenuMore} size="medium" />
         </StyledAction>
-      </MenuAction>
+      </Menu.Action>
 
-      {/* ponytail: MenuList is untyped JS (props inferred as {}); type it with JSDoc/TS when Menu migrates. */}
-      {/* @ts-expect-error -- see note above */}
-      <MenuList side="right" sideOffset={sideOffset} zIndex={`${zIndex ?? 2}`}>
+      <Menu.List side="right" sideOffset={sideOffset} zIndex={`${zIndex ?? 2}`}>
         {actions.map(({ id, label, onClick }) => (
-          <MenuItem key={id} onClick={onClick}>
+          <Menu.Item key={id} onClick={onClick}>
             {label}
-          </MenuItem>
+          </Menu.Item>
         ))}
-      </MenuList>
+      </Menu.List>
     </Menu>
   );
 }

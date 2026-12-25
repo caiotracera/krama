@@ -1,0 +1,19 @@
+{
+  "extends": "../../../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": [],
+    // What npm would get, instead of the source. The packages must be built.
+    "paths": {
+      "@kramaui/common": ["./packages/common/dist/typings"],
+      "@kramaui/icons": ["./packages/icons/dist/typings"],
+      "@kramaui/react": ["./packages/yoga/dist/typings"],
+      "@kramaui/system": ["./packages/system/dist/typings"],
+      "@kramaui/tokens": ["./packages/tokens/dist/typings"],
+      // It has no types of its own, so the public types cannot depend on them.
+      "styled-components": ["./packages/yoga/type-tests/untyped"]
+    }
+  },
+  "include": ["."],
+  "exclude": []
+}

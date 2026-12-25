@@ -5,6 +5,10 @@ import Menu from './Menu';
 import Switcher from './Switcher';
 import { Item, Subitem } from './Item';
 import { BottomItems, BottomItem } from './BottomItems';
+import type {
+  PolymorphicComponent,
+  PropsWithoutRefOf,
+} from '../../shared/types';
 
 const DeskTopContainer = css`
   ${({
@@ -116,12 +120,15 @@ const StyledFooter = styled.footer`
   `}
 `;
 
-type NavigationMenuProps = {
-  children: React.ReactNode;
-  openOnMobile?: boolean;
-  responsive?: boolean;
-  zIndex: number;
-};
+type NavigationMenuProps = PropsWithoutRefOf<
+  'div',
+  {
+    children: React.ReactNode;
+    openOnMobile?: boolean;
+    responsive?: boolean;
+    zIndex?: number;
+  }
+>;
 
 const NavigationMenu = ({
   children,
@@ -140,15 +147,20 @@ const NavigationMenu = ({
   </StyledNavigationMenu>
 );
 
-NavigationMenu.Header = StyledHeader;
+// Typed by hand: the types of `styled` need @types/styled-components, which
+// the projects that use this package may not have.
+NavigationMenu.Header = StyledHeader as PolymorphicComponent<'header', unknown>;
 NavigationMenu.Menu = Menu;
 NavigationMenu.Switcher = Switcher;
-NavigationMenu.Items = StyledItems;
-NavigationMenu.ItemsGroup = StyledItemsGroup;
+NavigationMenu.Items = StyledItems as PolymorphicComponent<'nav', unknown>;
+NavigationMenu.ItemsGroup = StyledItemsGroup as PolymorphicComponent<
+  'ul',
+  unknown
+>;
 NavigationMenu.Item = Item;
 NavigationMenu.Subitem = Subitem;
 NavigationMenu.BottomItems = BottomItems;
 NavigationMenu.BottomItem = BottomItem;
-NavigationMenu.Footer = StyledFooter;
+NavigationMenu.Footer = StyledFooter as PolymorphicComponent<'footer', unknown>;
 
 export default NavigationMenu;

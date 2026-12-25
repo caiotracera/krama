@@ -8,7 +8,7 @@ import Icon from '../../Icon';
 import NavigationMenu from './NavigationMenu';
 
 type IconProps = {
-  icon: React.ReactElement<typeof Icon>;
+  icon: React.ElementType;
 };
 
 describe('<NavigationMenu />', () => {
