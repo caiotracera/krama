@@ -1,6 +1,6 @@
 import React from 'react';
 import { Alert } from 'react-native';
-import { Text, List } from '@krama/ui';
+import { Text, List } from '@kramaui/react';
 
 const listItemData = [
   { key: 'Devin' },

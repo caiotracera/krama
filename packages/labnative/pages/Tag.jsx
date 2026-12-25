@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Tag } from '@krama/ui';
-import { Building } from '@krama/icons';
+import { Tag } from '@kramaui/react';
+import { Building } from '@kramaui/icons';
 
 import { DocTitle } from '../components';
 

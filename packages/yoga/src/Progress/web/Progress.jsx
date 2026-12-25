@@ -8,7 +8,7 @@ import {
   positions,
   display,
   spacing as systemSpacing,
-} from '@krama/system';
+} from '@kramaui/system';
 
 import { charLength } from '../../shared';
 

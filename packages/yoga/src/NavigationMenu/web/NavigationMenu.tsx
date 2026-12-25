@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
-import { media } from '@krama/helpers';
+import { media } from '@kramaui/helpers';
 import Menu from './Menu';
 import Switcher from './Switcher';
 import { Item, Subitem } from './Item';

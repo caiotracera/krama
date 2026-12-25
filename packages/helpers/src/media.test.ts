@@ -1,5 +1,5 @@
 /* eslint-disable import/no-named-as-default-member */
-import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@krama/tokens';
+import { breakpoints, BREAKPOINTS_KEYS, BreakpointsKey } from '@kramaui/tokens';
 
 import media, { matcher, not } from './media';
 import { Matcher } from './types';

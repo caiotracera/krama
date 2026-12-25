@@ -1,6 +1,6 @@
 import React from 'react';
 import { withTheme } from 'styled-components';
-import { Box } from '@krama/ui';
+import { Box } from '@kramaui/react';
 
 import { Table } from './Breakpoints';
 

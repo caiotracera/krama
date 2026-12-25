@@ -1,4 +1,4 @@
-import { breakpoints, BreakpointsType } from '@krama/tokens';
+import { breakpoints, BreakpointsType } from '@kramaui/tokens';
 
 import { css } from 'styled-components';
 

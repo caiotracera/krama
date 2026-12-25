@@ -15,10 +15,10 @@
 ## Instalation
 
 ```
-yarn add @krama/icons
+yarn add @kramaui/icons
 ```
 
-`@krama/icons` is a pacakge containing all icons used in `@krama/ui` package.
+`@kramaui/icons` is a pacakge containing all icons used in `@kramaui/react` package.
 
 ### React native
 
@@ -29,7 +29,7 @@ To use in `react-native` make sure you have installed [react-native-svg](https:/
 Icon works out of the box for both platforms.
 
 ```
-import { Star } from '@krama/icons';
+import { Star } from '@kramaui/icons';
 
 export default () => <Star fill="#f01 />;
 ```

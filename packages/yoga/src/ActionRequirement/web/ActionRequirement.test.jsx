@@ -1,6 +1,6 @@
 import React from 'react';
 import { render } from '@testing-library/react';
-import { Dumbbell, User, Star } from '@krama/icons';
+import { Dumbbell, User, Star } from '@kramaui/icons';
 import { Text, ThemeProvider } from '../..';
 import ActionRequirement from './ActionRequirement';
 

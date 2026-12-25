@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, Switch } from 'react-native';
-import { ThemeProvider, v3theme } from '@krama/ui';
+import { ThemeProvider, v3theme } from '@kramaui/react';
 import { ThemeConsumer } from 'styled-components';
 
 const CenteredView = props => {

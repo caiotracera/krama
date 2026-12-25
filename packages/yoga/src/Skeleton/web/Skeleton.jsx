@@ -3,7 +3,7 @@ import React from 'react';
 import { checkPropTypes, oneOf } from 'prop-types';
 import styled, { css } from 'styled-components';
 
-import { margins, widths, heights } from '@krama/system';
+import { margins, widths, heights } from '@kramaui/system';
 
 const StyledSkeleton = styled.div`
   display: flex;

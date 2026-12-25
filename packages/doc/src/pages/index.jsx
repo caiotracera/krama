@@ -1,8 +1,8 @@
 import React from 'react';
 import styled from 'styled-components';
 import Helmet from 'react-helmet';
-import { ThemeProvider } from '@krama/ui';
-import { version } from '@krama/ui/package.json';
+import { ThemeProvider } from '@kramaui/react';
+import { version } from '@kramaui/react/package.json';
 
 import { GlobalStyle, Home } from 'components';
 

@@ -1,5 +1,5 @@
 {
-  "name": "@krama/labnative",
+  "name": "@kramaui/labnative",
   "version": "2.6.130",
   "private": true,
   "scripts": {
@@ -10,9 +10,9 @@
     "test": "jest"
   },
   "dependencies": {
-    "@krama/ui": "^7.145.5",
-    "@krama/icons": "npm:@gympass/yoga-icons@1.15.0",
-    "@krama/illustrations": "npm:@gympass/yoga-illustrations@0.5.1",
+    "@kramaui/react": "^7.145.5",
+    "@kramaui/icons": "npm:@gympass/yoga-icons@1.15.0",
+    "@kramaui/illustrations": "npm:@gympass/yoga-illustrations@0.5.1",
     "@react-native-masked-view/masked-view": "^0.2.6",
     "@react-native-picker/picker": "^2.4.9",
     "@react-navigation/drawer": "^6.4.1",

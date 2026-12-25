@@ -7,7 +7,7 @@ const web = (imports, code) => {
     component => `import React, { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom';
 import styled from 'styled-components';
-${injectImport(imports, ['ThemeProvider, FontLoader'], ['@krama/ui'])}
+${injectImport(imports, ['ThemeProvider, FontLoader'], ['@kramaui/react'])}
 
 ${component}
 

@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
-import { ChevronDown } from '@krama/icons';
+import { ChevronDown } from '@kramaui/icons';
 import Text from '../../../Text';
 import Icon from '../../../Icon';
 

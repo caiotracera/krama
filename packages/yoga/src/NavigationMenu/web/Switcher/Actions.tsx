@@ -1,5 +1,5 @@
 import React from 'react';
-import { MenuMore } from '@krama/icons';
+import { MenuMore } from '@kramaui/icons';
 import styled, { css } from 'styled-components';
 
 import Icon from '../../../Icon';

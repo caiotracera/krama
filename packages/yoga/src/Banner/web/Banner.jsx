@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 
 import styled from 'styled-components';
-import { borders, margins, paddings } from '@krama/system';
+import { borders, margins, paddings } from '@kramaui/system';
 import {
   checkPropTypes,
   elementType,

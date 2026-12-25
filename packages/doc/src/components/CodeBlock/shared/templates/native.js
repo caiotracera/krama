@@ -5,7 +5,7 @@ import styled from 'styled-components';
 ${injectImport(
   imports,
   ['ThemeProvider, FontLoader', 'View, StyleSheet'],
-  ['@krama/ui', 'react-native'],
+  ['@kramaui/react', 'react-native'],
 )}
 
 const App = () => (

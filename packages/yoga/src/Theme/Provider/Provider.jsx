@@ -1,4 +1,4 @@
-import * as yogaTokens from '@krama/tokens';
+import * as yogaTokens from '@kramaui/tokens';
 import PropTypes from 'prop-types';
 import React from 'react';
 import { ThemeProvider } from 'styled-components';

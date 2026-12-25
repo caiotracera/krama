@@ -2,7 +2,7 @@ import React, { forwardRef } from 'react';
 import styled, { withTheme } from 'styled-components';
 
 import { bool, node } from 'prop-types';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import withTouchable from './withTouchable';
 import { Label, ButtonContainer } from './Button';
 

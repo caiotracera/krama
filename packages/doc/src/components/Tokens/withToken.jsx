@@ -1,5 +1,5 @@
 import React from 'react';
-import yogaTokensModule from '@krama/tokens';
+import yogaTokensModule from '@kramaui/tokens';
 import { element, string } from 'prop-types';
 
 const getKeys = (tokensModule, values) => {

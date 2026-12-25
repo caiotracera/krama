@@ -1,4 +1,4 @@
-import { colors } from '@krama/tokens';
+import { colors } from '@kramaui/tokens';
 
 type ColorsValues = typeof colors | string;
 

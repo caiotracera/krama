@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { TouchableWithoutFeedback, Keyboard } from 'react-native';
 import styled, { withTheme } from 'styled-components';
 import { bool, func, shape } from 'prop-types';
-import { Visibility, VisibilityOff } from '@krama/icons';
+import { Visibility, VisibilityOff } from '@kramaui/icons';
 
 import Input from './Input';
 

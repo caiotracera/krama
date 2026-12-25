@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import styled from 'styled-components';
 import { bool, string, shape } from 'prop-types';
-import { Visibility, VisibilityOff } from '@krama/icons';
+import { Visibility, VisibilityOff } from '@kramaui/icons';
 
 import Input from './Input';
 

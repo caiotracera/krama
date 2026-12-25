@@ -1,6 +1,6 @@
 import React, { useContext } from 'react';
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 
 import CodeIcon from 'images/code.svg';
 import MoonVector from 'images/moon.svg';

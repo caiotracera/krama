@@ -2,10 +2,10 @@ import React, { useState, useContext } from 'react';
 import styled from 'styled-components';
 import githubTheme from 'prism-react-renderer/themes/github';
 import { LiveProvider, LiveError, LivePreview } from 'react-live';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import { MDXContext } from '@mdx-js/react';
 
-import * as YogaComponents from '@krama/ui';
+import * as YogaComponents from '@kramaui/react';
 import PrismHighlight from '../PrismHighlight';
 
 import CodeToolbar from './CodeToolbar';

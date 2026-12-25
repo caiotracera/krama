@@ -1,4 +1,4 @@
-import * as tokens from '@krama/tokens';
+import * as tokens from '@kramaui/tokens';
 import createTheme from './index';
 
 describe('given theme generator:createTheme()', () => {

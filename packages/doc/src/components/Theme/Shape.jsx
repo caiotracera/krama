@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
-import { Box } from '@krama/ui';
-import { media } from '@krama/helpers';
+import { Box } from '@kramaui/react';
+import { media } from '@kramaui/helpers';
 
 const Wrapper = styled.div`
   display: flex;

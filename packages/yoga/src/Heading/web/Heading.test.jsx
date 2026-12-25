@@ -1,7 +1,7 @@
 import React from 'react';
 import { render } from '@testing-library/react';
 
-import { Upload2 } from '@krama/icons/src';
+import { Upload2 } from '@kramaui/icons/src';
 import { ThemeProvider, Heading } from '../..';
 import Title from './Title';
 import BackButton from './BackButton';

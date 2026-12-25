@@ -1,5 +1,5 @@
 {
-  "name": "@krama/common",
+  "name": "@kramaui/common",
   "version": "1.4.2",
   "description": "Shared resources between packages",
   "homepage": "https://github.com/caiotracera/yoga/tree/master/packages/common#readme",

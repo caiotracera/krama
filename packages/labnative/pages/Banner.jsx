@@ -2,9 +2,9 @@ import React from 'react';
 
 import styled from 'styled-components';
 
-import { Banner } from '@krama/ui';
+import { Banner } from '@kramaui/react';
 
-import { AlertCircle, AlertTriangle, CheckedFull } from '@krama/icons';
+import { AlertCircle, AlertTriangle, CheckedFull } from '@kramaui/icons';
 import { DocTitle } from '../components';
 
 const ScrollView = styled.ScrollView`

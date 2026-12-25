@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import { Rating } from '@krama/ui';
+import { Rating } from '@kramaui/react';
 import {
   CompassFilled,
   DislikeFilled,
@@ -9,7 +9,7 @@ import {
   PlayFilled,
   SmartphoneFilled,
   UserFilled,
-} from '@krama/icons';
+} from '@kramaui/icons';
 
 import { DocTitle } from '../components';
 

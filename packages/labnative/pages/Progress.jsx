@@ -1,6 +1,6 @@
 import React from 'react';
 import { ScrollView } from 'react-native';
-import { Progress } from '@krama/ui';
+import { Progress } from '@kramaui/react';
 
 const ProgressPage = () => (
   <ScrollView

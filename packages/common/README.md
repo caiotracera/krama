@@ -1,9 +1,9 @@
-# `@krama/common`
+# `@kramaui/common`
 
 This package contains some helpers used in all Krama packages:
 
-- @krama/ui
-- @krama/doc
-- @krama/icons
-- @krama/labnative
-- @krama/tokens
+- @kramaui/react
+- @kramaui/doc
+- @kramaui/icons
+- @kramaui/labnative
+- @kramaui/tokens

@@ -1,5 +1,5 @@
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 
 import Button from './Button';
 

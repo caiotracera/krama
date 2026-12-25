@@ -1,4 +1,4 @@
-import YogaTokens from '@krama/tokens';
+import YogaTokens from '@kramaui/tokens';
 
 type ThemeVars = {
   (tokens: typeof YogaTokens): object;

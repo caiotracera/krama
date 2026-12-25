@@ -1,4 +1,4 @@
-import { merge } from '@krama/common';
+import { merge } from '@kramaui/common';
 
 const createObjectNesting = (routes, { title, url, linkable, order, open }) => {
   const newObj = {};
