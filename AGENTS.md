@@ -11,7 +11,7 @@ All packages live in `packages/` and are published under the `@kramaui/*` names.
 - `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
 - `doc` (`@kramaui/doc`): Gatsby 2 documentation site. Content is MDX in `packages/doc/content`. See `packages/doc/AGENTS.md`.
-- `labnative`: React Native playground app, one page per component in `packages/labnative/pages`.
+- `labnative`: React Native playground app, one page per component in `packages/labnative/pages`. It is not a workspace: it has its own `yarn.lock` and holds every native dependency, including those of the native tests.
 
 The reasons behind the fork, the styling engine and the tooling are in `docs/decisions/`. Read them before you replace any of those.
 
@@ -24,6 +24,8 @@ corepack enable
 yarn --ignore-scripts
 ```
 
+This is all that Web work needs to lint, test and build, native files included. To run the native tests or labnative, also run `yarn install:native`. Without it, `yarn test` and `yarn verify` skip the native tests and say so, so run it before you change native or shared code.
+
 ## Commands
 
 Run from the repo root.
@@ -34,6 +36,8 @@ yarn lint:all                                # ESLint over packages (js, jsx, ts
 yarn typecheck                               # tsc --noEmit
 yarn typecheck:dist                          # typecheck the built types, after build:packages
 yarn test packages/yoga/src/Tag              # tests for one path
+yarn install:native                          # install the native dependencies (optional)
+yarn test:native packages/yoga/src/Tag       # native tests, need install:native
 yarn build:tokens                            # build one package (build:yoga, build:system, ...)
 yarn pack:packages                           # build and pack what npm would get, into .packs/
 yarn new MyComponent                         # scaffold a component, see "Adding a component"
@@ -46,7 +50,7 @@ yarn dev:web                                 # Gatsby dev server for the docs
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/master`. Any lint, type or test error makes it exit non-zero.
 
-CI runs the same lint and typecheck, the full test suite, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
+CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
 ## Conventions the linter does not enforce
 
@@ -70,6 +74,7 @@ In the workspace, `main` and `types` point to `src`, so the docs, Jest and labna
 ## Boundaries
 
 - Never edit build output (`dist/`, `.nx/`, `coverage/`) by hand. Rebuild instead.
-- Never hand-edit `yarn.lock`. Change `package.json` and run `yarn --ignore-scripts`.
+- Never hand-edit `yarn.lock`. Change `package.json` and run `yarn --ignore-scripts`. For `packages/labnative`, run it with `--cwd packages/labnative`.
 - Do not add dependencies for a few lines of code.
+- Native-only dependencies go in `packages/labnative/package.json`. If published code of a package imports one, also list it there as an optional peer dependency.
 - Do not touch `.env*` files.

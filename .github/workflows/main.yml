@@ -23,6 +23,7 @@ jobs:
       code: ${{ steps.filter.outputs.code }}
       packages: ${{ steps.filter.outputs.packages }}
       docs: ${{ steps.filter.outputs.docs }}
+      native: ${{ steps.filter.outputs.native }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -48,6 +49,14 @@ jobs:
       - name: Run tests
         if: ${{ !cancelled() }}
         run: yarn test:coverage
+      # Installed after the steps above, so they prove that Web work does not
+      # need the native dependencies.
+      - name: Install native dependencies
+        if: ${{ !cancelled() && needs.changes.outputs.native == 'true' }}
+        run: yarn install:native
+      - name: Run native tests
+        if: ${{ !cancelled() && needs.changes.outputs.native == 'true' }}
+        run: yarn test:native --ci
 
   build_packages:
     needs: changes

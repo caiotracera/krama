@@ -1,3 +1,11 @@
+const { nativeInstalled } = require('./labnative');
+
+if (!nativeInstalled) {
+  throw new Error(
+    'The native tests need the packages/labnative dependencies. Run "yarn install:native" first.',
+  );
+}
+
 module.exports = {
   testMatch: [
     '<rootDir>/packages/**/native/**/*.test.js',
@@ -7,7 +15,7 @@ module.exports = {
   ],
   transform: { '^.+\\.jsx?$': 'babel-jest' },
   displayName: 'native',
-  preset: 'react-native',
+  preset: '<rootDir>/packages/labnative/node_modules/react-native',
   setupFilesAfterEnv: ['<rootDir>/jest/setup/native.js'],
   moduleDirectories: [
     '<rootDir>/node_modules',

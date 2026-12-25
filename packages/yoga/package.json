@@ -41,10 +41,8 @@
     "@kramaui/illustrations": "^0.7.3",
     "@kramaui/system": "^0.25.1",
     "@kramaui/tokens": "^3.9.0",
-    "@ptomasroos/react-native-multi-slider": "^2.1.1",
     "@radix-ui/react-dropdown-menu": "^2.0.1",
     "date-fns": "^2.29.2",
-    "deprecated-react-native-prop-types": "^2.3.0",
     "downshift": "^5.0.0",
     "lodash.get": "^4.4.2",
     "prop-types": "^15.7.2",
@@ -55,22 +53,28 @@
   },
   "devDependencies": {
     "@kramaui/icons": "^1.58.1",
-    "@react-native-community/eslint-config": "^3.0.1",
     "@types/styled-components": "^5.1.34",
     "babel-plugin-inline-react-svg": "^1.1.1",
-    "react-native": "0.72.3",
     "styled-components": "^4.4.0"
   },
   "peerDependencies": {
     "@kramaui/icons": "^1.28.0",
+    "@ptomasroos/react-native-multi-slider": "^2.1.1",
     "@react-native-picker/picker": "^2.4.9",
+    "deprecated-react-native-prop-types": "^2.3.0",
     "react": ">=16",
     "react-dom": ">=16",
     "react-native": "0.72.3",
     "styled-components": "^4.4.0"
   },
   "peerDependenciesMeta": {
+    "@ptomasroos/react-native-multi-slider": {
+      "optional": true
+    },
     "@react-native-picker/picker": {
+      "optional": true
+    },
+    "deprecated-react-native-prop-types": {
       "optional": true
     },
     "react-dom": {

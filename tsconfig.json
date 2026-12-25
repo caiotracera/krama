@@ -33,5 +33,10 @@
     "checkJs": false,
     "jsx": "react-jsx"
   },
-  "exclude": ["**/node_modules", "**/dist"]
+  "exclude": [
+    "**/node_modules",
+    "**/dist",
+    "packages/labnative",
+    "packages/*/src/**/native/**/*.test.*"
+  ]
 }

@@ -27,6 +27,8 @@ module.exports = (async () => {
       `${reactNativeLib}/packages/system`,
     ],
     resolver: {
+      // Native-only dependencies of packages/yoga are installed here.
+      nodeModulesPaths: [path.resolve(__dirname, 'node_modules')],
       extraNodeModules: {
         'react-native': path.resolve(__dirname, 'node_modules/react-native'),
         'react-native-svg': path.resolve(
