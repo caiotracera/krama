@@ -15,25 +15,25 @@ describe('<Header />', () => {
   });
 
   it('should have link', () => {
-    const gympassLink = 'https://site.gympass.com/br';
+    const link = 'https://example.com';
 
     render(
       <ThemeProvider>
-        <Header link={gympassLink} />
+        <Header link={link} />
       </ThemeProvider>,
     );
 
-    screen.getByRole('link', { href: gympassLink });
+    screen.getByRole('link', { href: link });
   });
 
-  it('should show gympass logo', () => {
+  it('should show krama logo', () => {
     render(
       <ThemeProvider>
         <Header />
       </ThemeProvider>,
     );
 
-    screen.getByTitle('Gympass Logo');
+    screen.getByTitle('Krama Logo');
   });
 
   it('should show custom logo', () => {

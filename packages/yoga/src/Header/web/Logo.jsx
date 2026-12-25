@@ -1,10 +1,10 @@
 import React from 'react';
 import { elementType } from 'prop-types';
 
-import GympassLogo from './GympassLogo';
+import KramaLogo from './KramaLogo';
 
 const Logo = ({ customLogo: CustomLogo = null }) =>
-  CustomLogo ? <CustomLogo /> : <GympassLogo />;
+  CustomLogo ? <CustomLogo /> : <KramaLogo />;
 
 Logo.propTypes = {
   customLogo: elementType,
