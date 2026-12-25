@@ -1,0 +1,37 @@
+name: Setup
+description: Install Node and dependencies, and restore the Nx cache
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version-file: .nvmrc
+        cache: 'yarn'
+        cache-dependency-path: yarn.lock
+    - name: Install dependencies
+      shell: bash
+      run: yarn --ignore-scripts
+    - name: Restore the Nx cache
+      uses: actions/cache@v6
+      with:
+        # Nx ignores .nx/cache without the database that describes it.
+        path: |
+          .nx/cache
+          .nx/workspace-data/*.db*
+        key: nx-${{ runner.os }}-${{ github.job }}-${{ github.sha }}
+        restore-keys: |
+          nx-${{ runner.os }}-${{ github.job }}-
+          nx-${{ runner.os }}-build_docs-
+    - name: Adopt the restored Nx database
+      # Nx names the database after the machine id, which differs per runner.
+      # If the name is wrong, Nx only misses the cache.
+      shell: bash
+      run: |
+        id=$(cat /var/lib/dbus/machine-id 2>/dev/null || cat /etc/machine-id)
+        for file in .nx/workspace-data/*.db*; do
+          target=".nx/workspace-data/$id.db${file##*.db}"
+          if [ -e "$file" ] && [ "$file" != "$target" ]; then
+            mv "$file" "$target"
+          fi
+        done
