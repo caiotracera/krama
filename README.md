@@ -8,6 +8,8 @@ Krama is a Web-first revival of the MIT-licensed Yoga design system by Gympass, 
 
 > Project status: phases 1 and 2 of 4 are done, and phase 3 is next. The packages are named `@kramaui/*` and are not published to npm yet, so `yarn add @kramaui/react` does not work for now.
 
+Documentation: <https://krama-rouge.vercel.app>. It has Getting started and Button so far, and the other pages move there in [#58](https://github.com/caiotracera/krama/issues/58).
+
 ## Packages
 
 | Package                                            | What it is                                    |
