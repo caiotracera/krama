@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { PanResponder } from 'react-native';
 import styled, { withTheme } from 'styled-components';
 import { number, func, bool, shape } from 'prop-types';
-import { StarFilled } from '@krama/icons';
+import { StarFilled } from '@kramaui/icons';
 
 import { max as maxPropType } from '../../shared';
 

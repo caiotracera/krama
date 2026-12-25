@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react-native';
-import { Star, MapPin } from '@krama/icons';
+import { Star, MapPin } from '@kramaui/icons';
 import { ThemeProvider, Button, Icon } from '../../..';
 import PlanCard from '.';
 

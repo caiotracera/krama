@@ -1,8 +1,8 @@
 import React from 'react';
 import { View } from 'react-native';
-import { ActionRequirement, Box, Checkbox, Text } from '@krama/ui';
-import { Img2d01 } from '@krama/illustrations';
-import { Dumbbell, User, Star } from '@krama/icons';
+import { ActionRequirement, Box, Checkbox, Text } from '@kramaui/react';
+import { Img2d01 } from '@kramaui/illustrations';
+import { Dumbbell, User, Star } from '@kramaui/icons';
 
 function handleGetCheckableContent() {
   return (

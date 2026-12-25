@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ScrollView } from 'react-native';
-import { Checkbox } from '@krama/ui';
+import { Checkbox } from '@kramaui/react';
 import styled from 'styled-components';
 
 import { DocTitle } from '../components';

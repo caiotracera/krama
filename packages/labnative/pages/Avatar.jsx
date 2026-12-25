@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Avatar, Text } from '@krama/ui';
-import { Youtube } from '@krama/icons';
+import { Avatar, Text } from '@kramaui/react';
+import { Youtube } from '@kramaui/icons';
 import { DocTitle } from '../components';
 import avatar from '../assets/images/avatarIcons/avatar.png';
 import classIcon from '../assets/images/avatarIcons/class.png';

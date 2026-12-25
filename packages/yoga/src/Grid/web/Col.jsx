@@ -1,7 +1,7 @@
 import { number, arrayOf, oneOf } from 'prop-types';
 import styled from 'styled-components';
-import tokens from '@krama/tokens';
-import { media } from '@krama/helpers';
+import tokens from '@kramaui/tokens';
+import { media } from '@kramaui/helpers';
 
 const { breakpoints } = tokens;
 

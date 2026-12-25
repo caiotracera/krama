@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { oneOf, bool } from 'prop-types';
-import { newSystem } from '@krama/system';
+import { newSystem } from '@kramaui/system';
 import textStyle from '../textStyle';
 import { deprecated } from '../../shared';
 

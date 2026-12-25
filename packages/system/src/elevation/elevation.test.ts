@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { Theme } from '@krama/ui/Theme';
+import { Theme } from '@kramaui/react/Theme';
 import { elevation } from '.';
 import { elevation as androidElevation } from './elevation.android';
 

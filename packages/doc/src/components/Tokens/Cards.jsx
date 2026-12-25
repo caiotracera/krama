@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { arrayOf, oneOfType, shape, number, string } from 'prop-types';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import withToken from './withToken';
 
 import Tag from './Tag';

@@ -10,7 +10,7 @@ import {
   arrayOf,
 } from 'prop-types';
 import styled, { withTheme } from 'styled-components';
-import { Close } from '@krama/icons';
+import { Close } from '@kramaui/icons';
 
 import Helper from './Helper';
 

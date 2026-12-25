@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { bool, oneOfType, string, number, shape } from 'prop-types';
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 
 import RadioGroupContext from '../../RadioGroupContext';
 import { HiddenInput } from '../../../shared';

@@ -1,4 +1,4 @@
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 
 const CheckboxSwitch = ({
   colors,

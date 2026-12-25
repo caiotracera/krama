@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { oneOf, node, bool } from 'prop-types';
-import { margins } from '@krama/system';
+import { margins } from '@kramaui/system';
 import Text from '../../Text';
 
 export const StyledTag = styled.View`

@@ -1,5 +1,5 @@
 {
-  "name": "@krama/tokens",
+  "name": "@kramaui/tokens",
   "version": "3.9.0",
   "description": "Gympass design tokens definitions",
   "keywords": [
@@ -19,7 +19,7 @@
     "prebuild": "rm -rf ./dist"
   },
   "dependencies": {
-    "@krama/common": "^1.4.2"
+    "@kramaui/common": "^1.4.2"
   },
   "repository": {
     "type": "git",

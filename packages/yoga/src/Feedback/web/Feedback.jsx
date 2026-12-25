@@ -1,7 +1,7 @@
 import { arrayOf, node, oneOf, oneOfType, string, bool } from 'prop-types';
 import React from 'react';
 
-import { Attention, Delayed, Information, Success } from '@krama/icons';
+import { Attention, Delayed, Information, Success } from '@kramaui/icons';
 import Icon from '../../Icon';
 import Box from '../../Box';
 import Text from '../../Text';

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View } from 'react-native';
-import { RadioGroup } from '@krama/ui';
+import { RadioGroup } from '@kramaui/react';
 
 import { DocTitle } from '../components';
 

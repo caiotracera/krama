@@ -10,7 +10,7 @@ import {
   oneOfType,
 } from 'prop-types';
 import { TouchableWithoutFeedback, View } from 'react-native';
-import { ChevronDown } from '@krama/icons';
+import { ChevronDown } from '@kramaui/icons';
 
 import Options from './Options';
 import Backdrop from './Backdrop';

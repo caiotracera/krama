@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import { navigate } from 'gatsby';
 import { arrayOf, func, bool, shape, number, string } from 'prop-types';
 

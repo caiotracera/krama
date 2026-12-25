@@ -1,4 +1,4 @@
-import { spacing } from '@krama/tokens';
+import { spacing } from '@kramaui/tokens';
 
 type SpacingValues = typeof spacing | string | number;
 

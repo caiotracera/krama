@@ -3,10 +3,10 @@
 ## Instalation
 
 ```sh
-yarn add @krama/illustrations
+yarn add @kramaui/illustrations
 ```
 
-`@krama/illustrations` is a package containing all illustrations used in `@krama/ui` package.
+`@kramaui/illustrations` is a package containing all illustrations used in `@kramaui/react` package.
 
 ### React native
 
@@ -17,7 +17,7 @@ To use in `react-native` make sure you have installed [react-native-svg](https:/
 Icon works out of the box for both platforms.
 
 ```jsx
-import { Img2d11 } from '@krama/illustrations';
+import { Img2d11 } from '@kramaui/illustrations';
 
 export default () => <Img2d11 />;
 ```

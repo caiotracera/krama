@@ -12,7 +12,7 @@ const getPackage = ([imports, component]) =>
             react: 'latest',
             'react-dom': 'latest',
             'react-scripts': 'latest',
-            '@krama/ui': 'latest',
+            '@kramaui/react': 'latest',
             'styled-components': 'latest',
           },
         },

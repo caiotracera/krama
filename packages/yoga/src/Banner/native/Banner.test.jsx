@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react-native';
 
-import { CheckedFull } from '@krama/icons';
+import { CheckedFull } from '@kramaui/icons';
 import { ThemeProvider, Banner } from '../..';
 
 describe('<Banner />', () => {

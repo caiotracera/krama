@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Stepper } from '@krama/ui';
+import { Stepper } from '@kramaui/react';
 
 import { DocTitle } from '../components';
 

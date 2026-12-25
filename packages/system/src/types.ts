@@ -1,6 +1,6 @@
 import React from 'react';
-import theme from '@krama/tokens';
-import { Theme } from '@krama/ui/Theme';
+import theme from '@kramaui/tokens';
+import { Theme } from '@kramaui/react/Theme';
 
 import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Button, theme } from '@krama/ui';
-import { Booking, Edit, Add, Check, ChevronLeft, Close } from '@krama/icons';
+import { Button, theme } from '@kramaui/react';
+import { Booking, Edit, Add, Check, ChevronLeft, Close } from '@kramaui/icons';
 
 import { DocTitle } from '../components';
 

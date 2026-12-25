@@ -2,7 +2,7 @@ import React, { forwardRef } from 'react';
 import { bool, string, oneOfType, node, func } from 'prop-types';
 
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 
 import Button from './Button';
 
@@ -109,7 +109,7 @@ ButtonLink.propTypes = {
   disabled: bool,
   secondary: bool,
   href: string,
-  /** an Icon from @krama/icons package */
+  /** an Icon from @kramaui/icons package */
   icon: oneOfType([node, func]),
 };
 

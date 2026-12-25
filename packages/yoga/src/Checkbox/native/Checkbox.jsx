@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { bool, func, string, shape } from 'prop-types';
 import styled, { withTheme } from 'styled-components';
 import { TouchableWithoutFeedback, View } from 'react-native';
-import { hexToRgb } from '@krama/common';
-import { Check } from '@krama/icons';
+import { hexToRgb } from '@kramaui/common';
+import { Check } from '@kramaui/icons';
 
 import Text from '../../Text';
 

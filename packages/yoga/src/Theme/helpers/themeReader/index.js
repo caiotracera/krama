@@ -1,4 +1,4 @@
-import tokens from '@krama/tokens';
+import tokens from '@kramaui/tokens';
 
 import theme from '../../theme';
 

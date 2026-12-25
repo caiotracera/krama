@@ -2,7 +2,7 @@ import React from 'react';
 import styled, { withTheme } from 'styled-components';
 import { ImagePropTypes } from 'deprecated-react-native-prop-types';
 import { string, number } from 'prop-types';
-import { Building } from '@krama/icons';
+import { Building } from '@kramaui/icons';
 
 import Card from '../../Card';
 import Rating from '../../../../Rating';

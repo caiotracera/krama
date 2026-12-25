@@ -1,5 +1,5 @@
 import { css } from 'styled-components';
-import { merge } from '@krama/common';
+import { merge } from '@kramaui/common';
 
 const sandy = '#F6EDDF';
 

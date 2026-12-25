@@ -1,5 +1,5 @@
 import styled, { css } from 'styled-components';
-import { backgroundColor } from '@krama/system';
+import { backgroundColor } from '@kramaui/system';
 
 const StyledHeading = styled.header`
   ${({

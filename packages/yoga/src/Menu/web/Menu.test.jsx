@@ -6,7 +6,7 @@ import {
   FlagChile,
   HomeFilled,
   MenuList,
-} from '@krama/icons';
+} from '@kramaui/icons';
 
 import { ThemeProvider, Menu, Button } from '../..';
 

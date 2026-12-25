@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react';
 
 import styled from 'styled-components';
-import { borders, margins } from '@krama/system';
+import { borders, margins } from '@kramaui/system';
 import {
   func,
   oneOf,

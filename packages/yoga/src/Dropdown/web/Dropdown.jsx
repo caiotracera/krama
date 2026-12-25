@@ -10,7 +10,7 @@ import {
   bool,
   oneOfType,
 } from 'prop-types';
-import { ChevronDown } from '@krama/icons';
+import { ChevronDown } from '@kramaui/icons';
 
 import Helper from '../../Input/web/Helper';
 

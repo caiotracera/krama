@@ -1,7 +1,7 @@
 import React from 'react';
 import { View } from 'react-native';
-import { Icon } from '@krama/ui';
-import { Close } from '@krama/icons';
+import { Icon } from '@kramaui/react';
+import { Close } from '@kramaui/icons';
 import { DocTitle } from '../components';
 
 const IconPage = () => (

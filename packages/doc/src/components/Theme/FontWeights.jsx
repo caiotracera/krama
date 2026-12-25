@@ -1,7 +1,7 @@
 import React from 'react';
 import styled, { withTheme } from 'styled-components';
-import { media } from '@krama/helpers';
-import { Box } from '@krama/ui/src';
+import { media } from '@kramaui/helpers';
+import { Box } from '@kramaui/react/src';
 
 export const Wrapper = styled.div`
   display: grid;

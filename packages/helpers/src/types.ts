@@ -1,4 +1,4 @@
-import { BreakpointsKey } from '@krama/tokens';
+import { BreakpointsKey } from '@kramaui/tokens';
 
 import { CSSObject, FlattenSimpleInterpolation } from 'styled-components';
 

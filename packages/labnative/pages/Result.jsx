@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Result, Avatar } from '@krama/ui';
+import { Result, Avatar } from '@kramaui/react';
 import {
   BuildingFilled,
   Youtube,
@@ -8,7 +8,7 @@ import {
   SmartphoneFilled,
   HomeFilled,
   Accessibility,
-} from '@krama/icons';
+} from '@kramaui/icons';
 import avatar from '../assets/images/avatarIcons/avatar.png';
 import classAvatar from '../assets/images/avatarIcons/class.png';
 import { DocTitle } from '../components';

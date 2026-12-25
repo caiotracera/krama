@@ -1,7 +1,7 @@
 import React, { useRef } from 'react';
 import { View } from 'react-native';
-import { Button, Snackbar } from '@krama/ui';
-import { CheckedFull } from '@krama/icons/src';
+import { Button, Snackbar } from '@kramaui/react';
+import { CheckedFull } from '@kramaui/icons/src';
 
 import { DocTitle } from '../components';
 

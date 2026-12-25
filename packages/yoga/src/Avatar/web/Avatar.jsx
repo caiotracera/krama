@@ -1,6 +1,6 @@
 import React, { forwardRef } from 'react';
 import styled from 'styled-components';
-import { BuildingFilled } from '@krama/icons';
+import { BuildingFilled } from '@kramaui/icons';
 import { string, func, checkPropTypes } from 'prop-types';
 
 import Box from '../../Box';

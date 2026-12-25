@@ -1,6 +1,6 @@
 import React from 'react';
 import { render, fireEvent, screen, within } from '@testing-library/react';
-import { Booking, Close } from '@krama/icons';
+import { Booking, Close } from '@kramaui/icons';
 
 import ThemeProvider, { v3theme } from '../../Theme';
 import Button from '..';

@@ -1,4 +1,4 @@
-import { elevations } from '@krama/tokens';
+import { elevations } from '@kramaui/tokens';
 
 type ElevationsValues = typeof elevations | string;
 

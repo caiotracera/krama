@@ -1,6 +1,6 @@
 import React from 'react';
 import styled, { css } from 'styled-components';
-import { Text } from '@krama/ui';
+import { Text } from '@kramaui/react';
 import Icon from '../../../Icon';
 import Box from '../../../Box';
 

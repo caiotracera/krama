@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { bool } from 'prop-types';
 import styled, { withTheme } from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import { Animated } from 'react-native';
 
 import withTouchable from '../../Button/native/withTouchable';

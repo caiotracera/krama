@@ -2,7 +2,7 @@ import React from 'react';
 import { TouchableOpacity, View } from 'react-native';
 import { bool, number, shape, string } from 'prop-types';
 import styled from 'styled-components';
-import { hexToRgb } from '@krama/common';
+import { hexToRgb } from '@kramaui/common';
 import Tooltip from './Tooltip';
 
 import Box from '../../Box';

@@ -1,4 +1,4 @@
-import { elevate } from '@krama/common';
+import { elevate } from '@kramaui/common';
 import colors from './colors';
 
 const [zero, small, medium, large] = elevate({ color: colors.medium });
