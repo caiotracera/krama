@@ -103,6 +103,7 @@ import FlagLebanon from './svg/flag_lebanon.svg';
 import FlagLesotho from './svg/flag_lesotho.svg';
 import FlagLiberia from './svg/flag_liberia.svg';
 import FlagLibya from './svg/flag_libya.svg';
+import FlagLiechtenstein from './svg/flag_liechtenstein.svg';
 import FlagLithuania from './svg/flag_lithuania.svg';
 import FlagLuxembourg from './svg/flag_luxembourg.svg';
 import FlagMadagascar from './svg/flag_madagascar.svg';
@@ -112,17 +113,20 @@ import FlagMaldives from './svg/flag_maldives.svg';
 import FlagMali from './svg/flag_mali.svg';
 import FlagMalta from './svg/flag_malta.svg';
 import FlagMartinique from './svg/flag_martinique.svg';
+import FlagMarshallIslands from './svg/flag_marshallislands.svg';
 import FlagMauritania from './svg/flag_mauritania.svg';
 import FlagMauritius from './svg/flag_mauritius.svg';
 import FlagMexico from './svg/flag_mexico.svg';
 import FlagMicronesia from './svg/flag_micronesia.svg';
 import FlagMoldova from './svg/flag_moldova.svg';
+import FlagMonaco from './svg/flag_monaco.svg';
 import FlagMongolia from './svg/flag_mongolia.svg';
 import FlagMontenegro from './svg/flag_montenegro.svg';
 import FlagMorocco from './svg/flag_morocco.svg';
 import FlagMozambique from './svg/flag_mozambique.svg';
 import FlagMyanmar from './svg/flag_myanmar.svg';
 import FlagNamibia from './svg/flag_namibia.svg';
+import FlagNauru from './svg/flag_nauru.svg';
 import FlagNepal from './svg/flag_nepal.svg';
 import FlagNetherlands from './svg/flag_netherlands.svg';
 import FlagNewZealeand from './svg/flag_newzealand.svg';
@@ -134,6 +138,7 @@ import FlagNorthMacedonia from './svg/flag_northmacedonia.svg';
 import FlagNorway from './svg/flag_norway.svg';
 import FlagOman from './svg/flag_oman.svg';
 import FlagPakistan from './svg/flag_pakistan.svg';
+import FlagPalau from './svg/flag_palau.svg';
 import FlagPanama from './svg/flag_panama.svg';
 import FlagPapuaNewGuinea from './svg/flag_papuanewguinea.svg';
 import FlagParaguay from './svg/flag_paraguay.svg';
@@ -190,12 +195,14 @@ import FlagTurksAndCaicosIslands from './svg/flag_turks_and_caicos_islands.svg';
 import FlagUK from './svg/flag_uk.svg';
 import FlagUnitedArabEmirates from './svg/flag_unitedarabemirates.svg';
 import FlagUS from './svg/flag_us.svg';
+import FlagTuvalu from './svg/flag_tuvalu.svg';
 import FlagUganda from './svg/flag_uganda.svg';
 import FlagUkraine from './svg/flag_ukraine.svg';
 import FlagUSVirginIslands from './svg/flag_united_states_virgin_islands.svg';
 import FlagUruguay from './svg/flag_uruguay.svg';
 import FlagUzbekistan from './svg/flag_uzbekistan.svg';
 import FlagVanuatu from './svg/flag_vanuatu.svg';
+import FlagVaticanCity from './svg/flag_vaticano.svg';
 import FlagVenezuela from './svg/flag_venezuela.svg';
 import FlagVietnam from './svg/flag_vietnam.svg';
 import FlagYemen from './svg/flag_yemen.svg';
@@ -308,6 +315,7 @@ export {
   FlagLesotho,
   FlagLiberia,
   FlagLibya,
+  FlagLiechtenstein,
   FlagLithuania,
   FlagLuxembourg,
   FlagMadagascar,
@@ -317,17 +325,20 @@ export {
   FlagMali,
   FlagMalta,
   FlagMartinique,
+  FlagMarshallIslands,
   FlagMauritania,
   FlagMauritius,
   FlagMexico,
   FlagMicronesia,
   FlagMoldova,
+  FlagMonaco,
   FlagMongolia,
   FlagMontenegro,
   FlagMorocco,
   FlagMozambique,
   FlagMyanmar,
   FlagNamibia,
+  FlagNauru,
   FlagNepal,
   FlagNetherlands,
   FlagNewZealeand,
@@ -339,6 +350,7 @@ export {
   FlagNorway,
   FlagOman,
   FlagPakistan,
+  FlagPalau,
   FlagPanama,
   FlagPapuaNewGuinea,
   FlagParaguay,
@@ -395,12 +407,14 @@ export {
   FlagUK,
   FlagUnitedArabEmirates,
   FlagUS,
+  FlagTuvalu,
   FlagUganda,
   FlagUkraine,
   FlagUSVirginIslands,
   FlagUruguay,
   FlagUzbekistan,
   FlagVanuatu,
+  FlagVaticanCity,
   FlagVenezuela,
   FlagVietnam,
   FlagYemen,
