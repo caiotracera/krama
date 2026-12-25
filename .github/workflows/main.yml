@@ -13,6 +13,8 @@ concurrency:
   # A new push replaces the running checks of a pull request, never of master.
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
+# The branch rules require every job below. A job skipped by its `if` counts as
+# passed, so `changes` must be required too: if it fails, the others are skipped.
 jobs:
   changes:
     runs-on: ubuntu-latest
@@ -70,19 +72,3 @@ jobs:
         run: npm rebuild sharp
       - name: Build the docs site
         run: yarn build:doc
-
-  # The branch rules require a check with this name. It passes when every job
-  # above passed or had nothing to do.
-  linter_and_tests:
-    needs: [changes, checks, build_packages, build_docs]
-    if: always()
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Check the results
-        env:
-          FAILED: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
-          RESULTS: ${{ toJSON(needs.*.result) }}
-        run: |
-          echo "$RESULTS"
-          [ "$FAILED" = false ]

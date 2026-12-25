@@ -44,7 +44,7 @@ yarn dev:web                                 # Gatsby dev server for the docs
 
 `yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/master`. Any lint, type or test error makes it exit non-zero.
 
-CI runs the same lint and typecheck, the full test suite, and the builds your files affect. `linter_and_tests` is the check that must pass to merge.
+CI runs the same lint and typecheck, the full test suite, and the builds your files affect. The `changes`, `checks`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
 ## Conventions the linter does not enforce
 
