@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { copyFile, readdir, readFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { transform } from '@svgr/core';
@@ -44,7 +45,7 @@ const examplesPlugin = {
   },
 };
 
-/** Bundles the test page and its fonts into `outdir`. */
+/** Builds the test page, its fonts and the styles of the library in `outdir`. */
 const buildPage = async outdir => {
   await rm(outdir, { recursive: true, force: true });
   await build({
@@ -61,6 +62,11 @@ const buildPage = async outdir => {
     plugins: [svgPlugin, examplesPlugin],
     logLevel: 'warning',
   });
+  execFileSync(
+    'yarn',
+    ['-s', 'tailwindcss', '-i', 'styles.css', '-o', `${outdir}/styles.css`],
+    { cwd: path.join(folder, '..'), stdio: ['ignore', 'ignore', 'inherit'] },
+  );
   await copyFile(
     path.join(folder, 'page.html'),
     path.join(outdir, 'page.html'),

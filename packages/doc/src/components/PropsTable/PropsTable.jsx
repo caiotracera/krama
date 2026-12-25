@@ -87,15 +87,16 @@ export const Table = ({ properties = [] }) => (
         {properties.map(
           ({
             name,
-            description: { text: description },
-            type: { name: type },
+            description,
+            // The components in TypeScript have none.
+            type,
             defaultValue,
             required: isRequired,
           }) => (
             <tr key={name}>
               <td>{name}</td>
-              <td>{description}</td>
-              <td>{type}</td>
+              <td>{description?.text}</td>
+              <td>{type?.name}</td>
               <td>
                 <InlineCode>{defaultValue?.value.replace(/'/g, '')}</InlineCode>
               </td>

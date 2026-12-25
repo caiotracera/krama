@@ -28,6 +28,12 @@ npm install @kramaui/react
 
 ### Usage
 
+Import the stylesheet once, where your web application starts:
+
+```
+import '@kramaui/react/styles.css';
+```
+
 An important point in using it is that your whole application must be wrapped in our `ThemeProvider` component:
 
 ```

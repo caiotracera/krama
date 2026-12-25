@@ -11,7 +11,7 @@ export const Default = () => (
     <Tag variant="informative">informative</Tag>
     <Tag variant="attention">attention</Tag>
     <Tag small>small</Tag>
-    <Tag maxWidth="110px" ellipsis>
+    <Tag style={{ maxWidth: 110 }} ellipsis>
       a text that does not fit
     </Tag>
   </Stack>
@@ -28,7 +28,7 @@ export const Informative = () => (
       icon
     </Tag.Informative>
     <Tag.Informative small>small</Tag.Informative>
-    <Tag.Informative maxWidth="110px" ellipsis>
+    <Tag.Informative style={{ maxWidth: 110 }} ellipsis>
       a text that does not fit
     </Tag.Informative>
   </Stack>

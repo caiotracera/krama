@@ -96,39 +96,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   width: 32px;
 }
 
-.c17 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
-  justify-content: center;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
-  border-style: solid;
-  padding: 4px 8px 4px 8px;
-  color: #6B6B78;
-  border-radius: 4px;
-  border-width: 1px;
-  border-color: #9898A6;
-}
-
-.c20 {
-  margin: 0;
-  padding: 0;
-  font-size: 12px;
-  line-height: 16px;
-  color: #231B22;
-  font-family: Rubik;
-  font-weight: 500;
-  color: #231B22;
-}
-
-.c24 {
+.c22 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -147,19 +115,19 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   border-radius: 8px;
 }
 
-.c24 > div:first-child {
+.c22 > div:first-child {
   height: 32px;
   width: 32px;
 }
 
-.c25 {
+.c23 {
   -webkit-flex: 1;
   -ms-flex: 1;
   flex: 1;
   overflow: hidden;
 }
 
-.c26 {
+.c24 {
   margin: 0;
   padding: 0;
   font-size: 14px;
@@ -176,7 +144,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   overflow: hidden;
 }
 
-.c27 {
+.c25 {
   margin: 0;
   padding: 0;
   font-size: 12px;
@@ -206,7 +174,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   border-radius: 8px;
 }
 
-.c21 {
+.c19 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -225,12 +193,12 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   border-radius: 8px;
 }
 
-.c19 {
+.c18 {
   background-color: #231B22;
   border-radius: 9999px;
 }
 
-.c19 p {
+.c18 p {
   color: #FFFFFF;
   text-transform: uppercase;
 }
@@ -325,11 +293,11 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   fill: #D8385E;
 }
 
-.c11 a.active > .c12 > .c18 {
+.c11 a.active > .c12 > .c17 {
   background-color: #231B22;
 }
 
-.c22 {
+.c20 {
   -webkit-transition: background-color 300ms ease-in-out;
   transition: background-color 300ms ease-in-out;
   background-color: transparent;
@@ -339,82 +307,82 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   margin-right: 8px;
 }
 
-.c22 svg {
+.c20 svg {
   height: 20px;
   width: 20px;
 }
 
-.c22 a {
+.c20 a {
   -webkit-text-decoration: none;
   text-decoration: none;
   cursor: auto;
 }
 
-.c22 a:hover,
-.c22 a:focus {
+.c20 a:hover,
+.c20 a:focus {
   outline: none;
 }
 
-.c22 a:hover .c12,
-.c22 a:focus .c12 {
+.c20 a:hover .c12,
+.c20 a:focus .c12 {
   background-color: #D7D7E0;
   color: #231B22;
 }
 
-.c22 a:hover .c15,
-.c22 a:focus .c15 {
+.c20 a:hover .c15,
+.c20 a:focus .c15 {
   color: #231B22;
 }
 
-.c22 a:hover svg,
-.c22 a:focus svg {
+.c20 a:hover svg,
+.c20 a:focus svg {
   fill: #231B22;
 }
 
-.c22 a.active {
+.c20 a.active {
   cursor: auto;
 }
 
-.c22 a.active > .c12 {
+.c20 a.active > .c12 {
   background-color: #FFEEF2;
 }
 
-.c22 a.active > .c12 .c15 {
+.c20 a.active > .c12 .c15 {
   color: #D8385E;
   font-weight: 500;
 }
 
-.c22 a.active > .c12 svg {
+.c20 a.active > .c12 svg {
   fill: #D8385E;
 }
 
-.c22 a.active > .c12 > .c18 {
+.c20 a.active > .c12 > .c17 {
   background-color: #231B22;
 }
 
-.c22 a > .c12 {
+.c20 a > .c12 {
   background-color: #FFEEF2;
 }
 
-.c22 a > .c12 .c15 {
+.c20 a > .c12 .c15 {
   color: #D8385E;
   font-weight: 500;
 }
 
-.c22 a > .c12 svg {
+.c20 a > .c12 svg {
   fill: #D8385E;
 }
 
-.c22 a > .c12 > .c18 {
+.c20 a > .c12 > .c17 {
   background-color: #231B22;
 }
 
-.c28 {
+.c26 {
   position: relative;
   z-index: 2;
 }
 
-.c29 {
+.c27 {
   bottom: 0;
   display: grid;
   grid-auto-columns: minmax(0,1fr);
@@ -432,7 +400,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   gap: 4px;
 }
 
-.c33 {
+.c31 {
   margin: 0;
   padding: 0;
   font-size: 10px;
@@ -447,7 +415,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   overflow: hidden;
 }
 
-.c30 {
+.c28 {
   -webkit-transition: background-color 300ms ease-in-out;
   transition: background-color 300ms ease-in-out;
   border-radius: 8px;
@@ -455,51 +423,51 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   cursor: pointer;
 }
 
-.c30 svg {
+.c28 svg {
   height: 20px;
   width: 20px;
   fill: #6B6B78;
 }
 
-.c30:hover,
-.c30:focus {
+.c28:hover,
+.c28:focus {
   background-color: #D7D7E0;
 }
 
-.c30:hover .c32,
-.c30:focus .c32 {
+.c28:hover .c30,
+.c28:focus .c30 {
   color: #231B22;
 }
 
-.c30:hover svg,
-.c30:focus svg {
+.c28:hover svg,
+.c28:focus svg {
   fill: #231B22;
 }
 
-.c30 a {
+.c28 a {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
 
-.c30 a.active {
+.c28 a.active {
   cursor: auto;
   background-color: #FFEEF2;
 }
 
-.c30 a.active:not(:last-child) {
+.c28 a.active:not(:last-child) {
   pointer-events: none;
 }
 
-.c30 a.active div .c32 {
+.c28 a.active div .c30 {
   color: #D8385E;
   font-weight: 500;
 }
 
-.c30 a.active div svg {
+.c28 a.active div svg {
   fill: #D8385E;
 }
 
-.c34 {
+.c32 {
   -webkit-transition: background-color 300ms ease-in-out;
   transition: background-color 300ms ease-in-out;
   border-radius: 8px;
@@ -508,49 +476,49 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   background-color: #FFEEF2;
 }
 
-.c34 svg {
+.c32 svg {
   height: 20px;
   width: 20px;
   fill: #6B6B78;
 }
 
-.c34 a {
+.c32 a {
   -webkit-text-decoration: none;
   text-decoration: none;
 }
 
-.c34 a.active {
+.c32 a.active {
   cursor: auto;
   background-color: #FFEEF2;
 }
 
-.c34 a.active:not(:last-child) {
+.c32 a.active:not(:last-child) {
   pointer-events: none;
 }
 
-.c34 a.active div .c32 {
+.c32 a.active div .c30 {
   color: #D8385E;
   font-weight: 500;
 }
 
-.c34 a.active div svg {
+.c32 a.active div svg {
   fill: #D8385E;
 }
 
-.c34:not(:last-child) {
+.c32:not(:last-child) {
   pointer-events: none;
 }
 
-.c34 div .c32 {
+.c32 div .c30 {
   color: #D8385E;
   font-weight: 500;
 }
 
-.c34 div svg {
+.c32 div svg {
   fill: #D8385E;
 }
 
-.c31 {
+.c29 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -640,7 +608,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
   gap: 4px;
 }
 
-.c23 {
+.c21 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -652,7 +620,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
 }
 
 @media (min-width:1024px) {
-  .c28 {
+  .c26 {
     display: none;
   }
 }
@@ -754,10 +722,10 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
                 Subscription
               </p>
               <div
-                class="c17 c18 c19"
+                class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-elements-selection-and-icons c17 c18"
               >
                 <p
-                  class="c20"
+                  class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
                 >
                   new
                 </p>
@@ -772,7 +740,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
             href="https://www.gympass.com"
           >
             <div
-              class="c12 c21"
+              class="c12 c19"
             >
               <p
                 class="c15 c16"
@@ -783,7 +751,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
           </a>
         </li>
         <li
-          class="c22"
+          class="c20"
         >
           <a
             href="https://www.gympass.com"
@@ -835,10 +803,10 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
       </ul>
     </nav>
     <footer
-      class="c23"
+      class="c21"
     >
       <div
-        class="c24"
+        class="c22"
         fill="transparent"
       >
         <div
@@ -858,15 +826,15 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
           />
         </div>
         <div
-          class="c25"
+          class="c23"
         >
           <p
-            class="c26"
+            class="c24"
           >
             User
           </p>
           <p
-            class="c27"
+            class="c25"
           >
             Admin, Supervisor
           </p>
@@ -875,19 +843,19 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
     </footer>
   </div>
   <nav
-    class="c28"
+    class="c26"
   >
     <ul
-      class="c29"
+      class="c27"
     >
       <li
-        class="c30"
+        class="c28"
       >
         <a
           href="https://www.gympass.com"
         >
           <div
-            class="c31"
+            class="c29"
           >
             <svg
               aria-hidden="true"
@@ -896,7 +864,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
               width="12"
             />
             <p
-              class="c32 c33"
+              class="c30 c31"
             >
               Subscription
             </p>
@@ -904,13 +872,13 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
         </a>
       </li>
       <li
-        class="c34"
+        class="c32"
       >
         <a
           href="https://www.gympass.com"
         >
           <div
-            class="c31"
+            class="c29"
           >
             <svg
               aria-hidden="true"
@@ -919,7 +887,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
               width="12"
             />
             <p
-              class="c32 c33"
+              class="c30 c31"
             >
               Billing
             </p>
@@ -927,11 +895,11 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
         </a>
       </li>
       <li
-        class="c30"
+        class="c28"
       >
         <div>
           <div
-            class="c31"
+            class="c29"
           >
             <svg
               aria-hidden="true"
@@ -940,7 +908,7 @@ exports[`<NavigationMenu /> Snapshots should match NavigationMenu 1`] = `
               width="12"
             />
             <p
-              class="c32 c33"
+              class="c30 c31"
             >
               More
             </p>

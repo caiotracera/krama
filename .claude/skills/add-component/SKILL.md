@@ -12,17 +12,18 @@ description: Add a new component to the Krama library (web, native, or both). Us
 
 ## What `yarn new` generates
 
-- `packages/yoga/src/<Name>/`: `index.js`, `index.native.js`, `<Name>.theme.js`, and `web/` and `native/` folders, each with `<Name>.jsx`, `index.js` and a snapshot test.
+- `packages/yoga/src/<Name>/` for web: `index.ts` and a `web/` folder with `<Name>.tsx`, `index.ts` and a test. The component uses Tailwind CSS and TypeScript.
+- `packages/yoga/src/<Name>/` for native: `index.native.js`, `<Name>.theme.js` and a `native/` folder with `<Name>.jsx`, `index.js` and a snapshot test. The component uses styled-components.
 - `packages/doc/content/components/components/<name>/`: an `index.mdx` plus web and native doc pages.
 - `packages/labnative/pages/<Name>.jsx`: the native playground page.
 - Export lines in `packages/yoga/src/index.ts`, `packages/yoga/src/index.native.js` and `packages/labnative/pages/index.js`.
 
 ## What stays manual
 
-1. The generated component is an empty styled stub. Implement it and its `propTypes`. The stub reads `components.<name>` from the theme, which does not exist yet and fails lint until you use or remove it.
-2. Fill `<Name>.theme.js` and register it in `packages/yoga/src/Theme/theme/componentThemes.js`. Take token values from `@kramaui/tokens`, never hardcode colors or spacing.
-3. For a web component, write its public types in `packages/yoga/src/<Name>/index.d.ts`, with the same props as `propTypes`. Reuse the helpers in `packages/yoga/src/shared/types.d.ts`. `packages/yoga/src/types.test.jsx` compares both.
-4. Write real tests beside the generated snapshot test. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
+1. Web: implement the stub. Follow `packages/yoga/src/Tag/web` and `docs/decisions/0007-tailwind-css-for-web-components.md`. Use the classes of the tokens in `packages/tokens/theme.css`, with the `krama:` prefix, and `cva` for the variants. An unknown class, such as `krama:p-4`, is ignored without an error. The stylesheet has no reset, so set the margin and padding of elements that have their own.
+2. Web: describe each prop in a comment on its type. The documentation shows it. Reuse the helpers in `packages/yoga/src/shared/types.d.ts`.
+3. Native: implement the stub and its `propTypes`. It reads `components.<name>` from the theme, which does not exist yet and fails lint until you use or remove it. Fill `<Name>.theme.js` with values from `@kramaui/tokens` and register it in `packages/yoga/src/Theme/theme/componentThemes.js`.
+4. Write real tests beside the generated ones. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
 5. Fill the doc MDX pages with props, defaults, and what is available on web and native. Look at `packages/doc/content/components/components/tag` for the shape.
 6. For a web component, add `packages/yoga/visual/examples/<Name>.jsx` and record its images, as `packages/yoga/visual/README.md` explains.
 7. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.

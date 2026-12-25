@@ -20,6 +20,10 @@ const fonts: Record<string, Font> = {
     family: 'Inter',
     weight,
   },
+  barlowCondensed: {
+    family: 'Barlow Condensed',
+    weight,
+  },
 };
 
 export default fonts;

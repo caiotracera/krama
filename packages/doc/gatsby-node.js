@@ -105,6 +105,12 @@ exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
         images: path.resolve(__dirname, 'src/images'),
       },
     },
+    module: {
+      rules: [
+        // webpack 4 does not let an .mjs file import from a CommonJS package.
+        { test: /\.mjs$/, include: /node_modules/, type: 'javascript/auto' },
+      ],
+    },
   });
 
   if (stage === 'build-html') {

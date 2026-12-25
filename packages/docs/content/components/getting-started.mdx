@@ -38,6 +38,23 @@ const App = () => (
 
 ## Web
 
+### Adding the Krama styles to your project
+
+The components are moving from styled-components to Tailwind CSS, and the ones that already moved need a stylesheet. Import it once, where your app starts. You don't need Tailwind CSS in your project.
+
+```jsx
+import '@kramaui/react/styles.css';
+```
+
+The styles are in a [CSS layer](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer), so your own CSS wins over them. That includes a reset such as `* { padding: 0 }`: put it in `@layer base { }` to keep it from changing the components.
+
+If your project uses Tailwind CSS 4, you can also add the Krama tokens to it, to get classes such as `bg-vibin` and `p-small`:
+
+```css
+@import "tailwindcss";
+@import "@kramaui/tokens/theme.css";
+```
+
 ### Adding the Krama fonts to your project
 
 Make sure to import and use `FontLoader` inside `ThemeProvider`.
