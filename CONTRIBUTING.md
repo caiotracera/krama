@@ -73,6 +73,15 @@ yarn dev:web
 
 This starts the Gatsby development server for `packages/doc` and opens it in your browser.
 
+A Next.js site in `packages/site` will replace it. It has its own dependencies:
+
+```bash
+yarn install:site
+yarn dev:site
+```
+
+Then open <http://localhost:3000/krama>.
+
 ## Verification and pull requests
 
 1. Create a descriptive branch from `main` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).

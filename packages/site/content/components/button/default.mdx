@@ -1,0 +1,133 @@
+---
+title: Button
+description: Buttons make common actions more obvious and help users more easily perform them. Buttons use labels and sometimes icons to communicate the action that will occur when the user touches them.
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<Button />` component implements all our design guidelines such as default spacings, borders and color palette tokens.
+You can use all different compounds like `<Button.Outline />` and `<Button.Text />` combining with their props such as `small` or `inverted` so the button become the desired variation.
+
+### Usage
+
+#### Small
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button small>Find an activity</Button>
+</Box>
+```
+
+#### Primary
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button>Find an activity</Button>
+</Box>
+```
+
+#### Full
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button full>Find an activity</Button>
+</Box>
+```
+
+#### As an anchor
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button href="https://example.com" target="blank">
+    Find an activity (external link)
+  </Button>
+</Box>
+```
+
+#### With icon
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button icon={Booking}>Find an activity</Button>
+  <Button icon={Booking} inverted>Find an activity</Button>
+</Box>
+```
+
+#### With Loading
+
+```jsx live noInline
+render(() => {
+  const [loading, setLoading] = useState(true);
+  const onChange = () => setLoading(!loading);
+
+  return (
+    <Box display="flex" flexDirection="column" justifyContent="center" alignItems="start" width="auto" gap="medium">
+      <Box>
+        <Text>Loading</Text>
+        <Checkbox.Switch checked={loading} onChange={onChange} />
+      </Box>
+
+      <Box display="flex" gap="medium">
+        <Button isLoading={loading}>Find an activity</Button>
+        <Button icon={Booking} isLoading={loading}>Find an activity</Button>
+      </Box>
+    </Box>
+  );
+});
+```
+
+#### Inverted
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%" bg="stamina" padding="medium">
+  <Button inverted>Find an activity</Button>
+</Box>
+```
+
+#### Disabled
+
+```jsx live
+<Box display="flex" justifyContent="space-evenly" width="100%">
+  <Button disabled>Find an activity</Button>
+</Box>
+```
+
+### Props
+
+<PropsTable component="Button" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Button />` component implements all our design guidelines such as default spacings, borders and color palette tokens.
+You can use all different compounds like `<Button.Outline />` and `<Button.Text />` combining with their props such as `small` or `inverted` so the button become the desired variation.
+
+### Usage
+
+#### Default
+
+```jsx
+<Button>Find an activity</Button>
+```
+
+#### With icon
+
+```jsx
+<Button icon={Booking}>Find an activity</Button>
+```
+
+### Props
+
+<PropsTable component="Button" platform="native" />
+
+</Platform>
+</Platforms>

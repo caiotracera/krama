@@ -10,17 +10,18 @@ Krama is a Web-first revival of the MIT-licensed Yoga design system by Gympass, 
 
 ## Packages
 
-| Package                                            | What it is                                   |
-| -------------------------------------------------- | -------------------------------------------- |
-| [`@kramaui/react`](packages/yoga)                  | Component library for React and React Native |
-| [`@kramaui/tokens`](packages/tokens)               | Design tokens: colors, spacing, fonts        |
-| [`@kramaui/system`](packages/system)               | Style props built on the tokens              |
-| [`@kramaui/icons`](packages/icons)                 | Icons                                        |
-| [`@kramaui/illustrations`](packages/illustrations) | Illustrations                                |
-| [`@kramaui/helpers`](packages/helpers)             | Media query and matcher helpers              |
-| [`@kramaui/common`](packages/common)               | Small utilities shared by the other packages |
-| [`@kramaui/doc`](packages/doc)                     | Documentation site (private)                 |
-| [`@kramaui/labnative`](packages/labnative)         | React Native playground app (private)        |
+| Package                                            | What it is                                    |
+| -------------------------------------------------- | --------------------------------------------- |
+| [`@kramaui/react`](packages/yoga)                  | Component library for React and React Native  |
+| [`@kramaui/tokens`](packages/tokens)               | Design tokens: colors, spacing, fonts         |
+| [`@kramaui/system`](packages/system)               | Style props built on the tokens               |
+| [`@kramaui/icons`](packages/icons)                 | Icons                                         |
+| [`@kramaui/illustrations`](packages/illustrations) | Illustrations                                 |
+| [`@kramaui/helpers`](packages/helpers)             | Media query and matcher helpers               |
+| [`@kramaui/common`](packages/common)               | Small utilities shared by the other packages  |
+| [`@kramaui/doc`](packages/doc)                     | Documentation site (private)                  |
+| [`@kramaui/site`](packages/site)                   | New documentation site, in progress (private) |
+| [`@kramaui/labnative`](packages/labnative)         | React Native playground app (private)         |
 
 ## Web-first roadmap
 
@@ -41,6 +42,7 @@ Common root commands:
 | ---------------------- | ---------------------------------------------------------------------------------- |
 | `yarn verify`          | Run lint, typecheck, and the tests related to your changes. Run it before a PR     |
 | `yarn dev:web`         | Start the local documentation site (`packages/doc`)                                |
+| `yarn dev:site`        | Start the new documentation site (`packages/site`). Needs `yarn install:site`      |
 | `yarn new MyComponent` | Scaffold a new component                                                           |
 | `yarn lint:all`        | Lint and check the format of the repo with Biome                                   |
 | `yarn typecheck`       | Run `tsc --noEmit`                                                                 |

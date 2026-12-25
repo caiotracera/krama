@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+
+/* The v3 theme of the library uses Inter, so the examples share this file. */
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2")
+    format("woff2");
+}
+
+/* The --krama-* variables are the design tokens, set in layout.tsx. The dark
+   colors that are not below come from Fumadocs. */
+@theme {
+  --color-fd-background: var(--krama-white);
+  --color-fd-foreground: var(--krama-staminaNew);
+  --color-fd-card: var(--krama-clearNew);
+  --color-fd-card-foreground: var(--krama-staminaNew);
+  --color-fd-popover: var(--krama-white);
+  --color-fd-popover-foreground: var(--krama-staminaNew);
+  --color-fd-muted: var(--krama-clearNew);
+  --color-fd-muted-foreground: var(--krama-deepNew);
+  --color-fd-secondary: var(--krama-lightest);
+  --color-fd-secondary-foreground: var(--krama-staminaNew);
+  --color-fd-accent: var(--krama-peaceNew);
+  --color-fd-accent-foreground: var(--krama-deepPurpleNew);
+  --color-fd-border: var(--krama-lightNew);
+  --color-fd-primary: var(--krama-vibin);
+  --color-fd-primary-foreground: var(--krama-white);
+  --color-fd-ring: var(--krama-vibin);
+}
+
+.dark {
+  --color-fd-primary: var(--krama-peace);
+  --color-fd-primary-foreground: var(--krama-deepPurpleNew);
+  --color-fd-ring: var(--krama-peace);
+}
+
+/* More specific than the `body` rule that ThemeProvider adds to the page. */
+html > body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  font-family: Inter, sans-serif;
+}
+
+.krama-logo {
+  height: 1.75rem;
+  width: auto;
+  color: var(--krama-deepPurpleNew);
+}
+
+.dark .krama-logo {
+  color: var(--krama-peaceNew);
+}
+
+/* The tab already shows the name. The heading is for the table of contents,
+   the search and the markdown copy. */
+.platform-panel > h2:first-child {
+  @apply sr-only;
+}
+
+/* The library has to look as it does in an app without the CSS of this site, so
+   undo the Tailwind reset inside the examples. The styles of the library are
+   not in a layer and win over this rule. SVG attributes would not. */
+@layer utilities {
+  .example-preview {
+    font-size: 1rem;
+    line-height: normal;
+  }
+
+  .example-preview :where(*:not(svg, svg *)) {
+    all: revert;
+  }
+
+  .example-preview :where(svg) {
+    display: inline;
+    vertical-align: baseline;
+  }
+
+  /* The Gatsby site sets this too. */
+  .example-preview :where(*) {
+    box-sizing: border-box;
+  }
+}

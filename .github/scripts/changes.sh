@@ -26,5 +26,5 @@ native='^jest/|^packages/labnative/(package\.json|yarn\.lock)$'
 
 echo "code=$(matches . "$files")"
 echo "packages=$(matches "$config|$libraries" "$built")"
-echo "docs=$(matches "$config|$libraries|^packages/doc/" "$built")"
+echo "docs=$(matches "$config|$libraries|^packages/(doc|site)/" "$built")"
 echo "native=$(matches "$config|$libraries|$native" "$not_web")"

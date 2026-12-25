@@ -37,6 +37,7 @@
     "**/node_modules",
     "**/dist",
     "packages/labnative",
+    "packages/site",
     "packages/*/src/**/native/**/*.test.*"
   ]
 }
