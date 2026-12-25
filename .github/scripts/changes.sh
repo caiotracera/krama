@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Prints which CI jobs the changed files need, as key=value lines.
+# Usage: changes.sh [base]. The base defaults to the first parent of HEAD,
+# which is the target branch in a pull request's merge commit.
+set -euo pipefail
+
+if [ "${GITHUB_EVENT_NAME:-pull_request}" != pull_request ]; then
+  printf '%s=true\n' code packages docs
+  exit
+fi
+
+# Markdown is never built or linted (doc pages are .mdx).
+files=$(git diff --name-only --no-renames "${1:-HEAD^1}" HEAD | grep -vE '\.md$|^LICENSE$|^\.github/ISSUE_TEMPLATE/' || true)
+
+# Files that end up in a build: tests and snapshots do not.
+built=$(grep -vE '\.test\.[jt]sx?$|/__snapshots__/' <<< "$files" || true)
+
+matches() { grep -qE "$1" <<< "$2" && echo true || echo false; }
+
+config='^(package\.json|yarn\.lock|lerna\.json|nx\.json|tsconfig\.json|babel\.config\.js|\.nvmrc)$|^plugins/|^scripts/generate-d-ts\.js$|^\.github/(workflows|actions|scripts)/'
+libraries='^packages/(common|helpers|icons|illustrations|system|tokens|yoga)/'
+
+echo "code=$(matches . "$files")"
+echo "packages=$(matches "$config|$libraries" "$built")"
+echo "docs=$(matches "$config|$libraries|^packages/doc/" "$built")"

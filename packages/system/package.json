@@ -26,6 +26,7 @@
     "url": "https://github.com/caiotracera/yoga/issues"
   },
   "dependencies": {
+    "@kramaui/tokens": "^3.9.0",
     "lodash.get": "^4.4.2"
   },
   "devDependencies": {

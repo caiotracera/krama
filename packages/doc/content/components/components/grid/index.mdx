@@ -181,3 +181,29 @@ use it with the `-start` sufix: `md-start`.
 ```
 
 You can mix the breakpoint props to hide in one, several or all of them.
+
+## Props
+
+The breakpoint props are `xxs`, `xs`, `sm`, `md`, `lg`, `xl`, `xxl` and `xxxl`.
+`Row` has no props of its own.
+
+### Container
+
+| Prop    | Type   | Default     | Required | Description                              |
+| ------- | ------ | ----------- | -------- | ---------------------------------------- |
+| `fluid` | `bool` | `undefined` | no       | Fills the full width, without the margins |
+
+### Col
+
+| Prop                 | Type       | Default     | Required | Description                                  |
+| -------------------- | ---------- | ----------- | -------- | -------------------------------------------- |
+| `<breakpoint>`       | `number`   | `undefined` | no       | How many of the 12 columns it spans          |
+| `<breakpoint>-start` | `number`   | `undefined` | no       | The column where it starts                   |
+| `hide`               | `string[]` | `undefined` | no       | The breakpoints where the column is not shown |
+
+### Hide
+
+| Prop                 | Type   | Default     | Required | Description                                    |
+| -------------------- | ------ | ----------- | -------- | ---------------------------------------------- |
+| `<breakpoint>`       | `bool` | `undefined` | no       | Hides the content only in that breakpoint      |
+| `<breakpoint>-start` | `bool` | `undefined` | no       | Hides the content from that breakpoint upwards |

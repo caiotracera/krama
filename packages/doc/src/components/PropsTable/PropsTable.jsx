@@ -127,13 +127,13 @@ const PropsTable = ({ component, platform = '' }) => {
     allComponentMetadata: { edges },
   } = MetaDataQuery();
 
-  const { data } = edges.filter(
+  const metadata = edges.find(
     ({ node }) =>
       node.parent.absolutePath.includes(platform) &&
       node.displayName === component,
-  )[0];
+  );
 
-  return <Table properties={data?.node?.props} />;
+  return <Table properties={metadata?.node.props} />;
 };
 
 PropsTable.propTypes = {

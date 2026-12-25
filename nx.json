@@ -27,6 +27,12 @@
       "!{projectRoot}/**/*.test.*",
       "!{projectRoot}/**/*.md"
     ],
-    "sharedGlobals": []
+    "sharedGlobals": [
+      "{workspaceRoot}/.nvmrc",
+      "{workspaceRoot}/babel.config.js",
+      "{workspaceRoot}/tsconfig.json",
+      "{workspaceRoot}/plugins/**/*",
+      "{workspaceRoot}/scripts/generate-d-ts.js"
+    ]
   }
 }

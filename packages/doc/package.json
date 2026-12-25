@@ -48,11 +48,13 @@
   "devDependencies": {
     "@pmmmwh/react-refresh-webpack-plugin": "^0.2.0",
     "babel-preset-gatsby": "^0.3.1",
-    "gatsby-plugin-remove-trailing-slashes": "^2.1.7"
+    "gatsby-plugin-remove-trailing-slashes": "^2.1.7",
+    "gray-matter": "^4.0.2"
   },
   "scripts": {
     "prebuild": "gatsby clean",
-    "build": "NODE_OPTIONS=--openssl-legacy-provider gatsby build --prefix-paths",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider gatsby build --prefix-paths && yarn build:llms",
+    "build:llms": "node scripts/generate-llms.js",
     "dev": "NODE_OPTIONS=--openssl-legacy-provider gatsby develop -o",
     "serve": "gatsby serve"
   }
