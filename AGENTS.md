@@ -7,7 +7,7 @@ Krama is a React and React Native design system, a Yarn v1 + Lerna + Nx monorepo
 All packages live in `packages/` and are published under the `@kramaui/*` names.
 
 - `yoga` (`@kramaui/react`): the component library. Depends on `common`, `helpers`, `illustrations`, `system`, `tokens`.
-- `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Components read them through the theme in `packages/yoga/src/Theme`.
+- `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Web components that moved to Tailwind CSS read them from `theme.css`, the others through the theme in `packages/yoga/src/Theme`. Change a value in both places: a test compares them.
 - `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
 - `docs` (`@kramaui/docs`): the documentation site, in Next.js and Fumadocs. Content is MDX in `packages/docs/content`. Like `labnative`, it is not a workspace: it has its own `yarn.lock`. See `packages/docs/AGENTS.md`.
@@ -62,9 +62,10 @@ CI runs the same lint and typecheck, the full Web test suite, the native tests w
 
 ## Conventions the linter does not enforce
 
-- Web/native split. A component folder has `index.js` (web) and `index.native.js` (native) entry points, plus `web/` and `native/` folders with the implementation and a test each. Never import across the split.
-- Each component has a `<Name>.theme.js` beside its folder entry and must be registered in `packages/yoga/src/Theme/theme/componentThemes.js`.
-- The public types of a web component are written by hand in `index.d.ts`, beside its `index.js`, because TypeScript cannot infer them from `propTypes`. Change both together: `packages/yoga/src/types.test.jsx` compares them. Usage examples are in `packages/yoga/type-tests`.
+- Web/native split. A component folder has `index.ts` or `index.js` (web) and `index.native.js` (native) entry points, plus `web/` and `native/` folders with the implementation and a test each. Never import across the split.
+- Web components are moving from styled-components to Tailwind CSS and TypeScript. Follow `packages/yoga/src/Tag/web`, and read `docs/decisions/0007-tailwind-css-for-web-components.md` first. Classes have a prefix (`krama:p-small`), only tokens are available, and `packages/yoga/styles.css` is the source of the published stylesheet.
+- Each native component, and each web component that has not moved, has a `<Name>.theme.js` beside its folder entry and must be registered in `packages/yoga/src/Theme/theme/componentThemes.js`.
+- The public types of a web component in JavaScript are written by hand in `index.d.ts`, beside its `index.js`, because TypeScript cannot infer them from `propTypes`. Change both together: `packages/yoga/src/types.test.jsx` compares them. Usage examples are in `packages/yoga/type-tests`.
 - Components are exported from `packages/yoga/src/index.ts` (web) and `index.native.js` (native).
 - Tests use Testing Library and snapshots. Update snapshots only when the visual change is intended.
 - `packages/yoga/visual` has an example, images and the known axe problems of each web component. If you change how a component looks or add one, follow its `README.md` to update them, and commit only the images that you meant to change.

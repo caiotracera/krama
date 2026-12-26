@@ -1,14 +1,22 @@
-const { componentIndex, component } = require('./component');
 const doc = require('./doc');
+const {
+  componentIndex,
+  webIndex,
+  webComponent,
+  nativeComponent,
+} = require('./component');
 const labNative = require('./labnative');
-const test = require('./test');
+const { webTest, nativeTest } = require('./test');
 const theme = require('./theme');
 
 module.exports = {
   doc,
   labNative,
-  test,
+  webTest,
+  nativeTest,
   componentIndex,
-  component,
+  webIndex,
+  webComponent,
+  nativeComponent,
   theme,
 };

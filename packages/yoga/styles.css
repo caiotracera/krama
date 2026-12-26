@@ -1,0 +1,18 @@
+/*
+ * The styles of the Web components. The build compiles this file with Tailwind
+ * CSS into dist/styles.css, so a project does not need Tailwind CSS to use it.
+ * The reasons are in docs/decisions/0007-tailwind-css-for-web-components.md.
+ */
+
+/* The order that Tailwind CSS uses. Repeated here so that the order in which a
+   project imports its styles and these does not matter. */
+@layer theme, base, components, utilities;
+
+@import "@kramaui/tokens/theme.css" layer(theme) theme(static) prefix(krama);
+
+/* No reset: it would change the rest of the page. In `components`, a project
+   that uses Tailwind CSS can override a component with its own classes. */
+@import "tailwindcss/utilities.css" layer(components.krama) source(none);
+
+@source "./src/**/web/**/*.{ts,tsx}";
+@source not "./src/**/*.test.tsx";

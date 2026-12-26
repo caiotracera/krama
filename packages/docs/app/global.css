@@ -63,9 +63,10 @@ html > body {
 }
 
 /* The library has to look as it does in an app without the CSS of this site, so
-   undo the Tailwind reset inside the examples. The styles of the library are
-   not in a layer and win over this rule. SVG attributes would not. */
-@layer utilities {
+   undo the Tailwind reset inside the examples. In `base`, this rule loses to the
+   styles of the library, both the ones in a layer and the ones in none. SVG
+   attributes would not win over it. */
+@layer base {
   .example-preview {
     font-size: 1rem;
     line-height: normal;

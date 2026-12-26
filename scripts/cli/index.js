@@ -38,7 +38,10 @@ const cli = ({ name, web, native }) => {
     editIndexFiles(name, paths);
   }
 
-  createComponentTheme(name, paths);
+  // Web components take their values from the tokens in CSS.
+  if (native || !web) {
+    createComponentTheme(name, paths);
+  }
 };
 
 const init = () =>
