@@ -1,0 +1,397 @@
+---
+title: Banner
+description: A component that displays a prominent message. It can have related action buttons on it or not
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+#### Banner default
+
+```jsx live
+<Box
+  display="flex"
+  flexDirection="column"
+  flex={1}
+  justifyContent="space-between"
+>
+  <Banner
+    margin="small"
+    variant='success'
+    message='Success Banner'
+  />
+  <Banner
+    margin="small"
+    variant='informative'
+    message='Informative Banner' 
+  />
+  <Banner
+    margin="small"
+    variant='attention'
+    message='Attention Banner' 
+  />
+</Box>
+```
+
+#### Banner with icon
+
+```jsx live
+<Box
+  display="flex"
+  flexDirection="column"
+  flex={1}
+  justifyContent="space-between"
+>
+  <Banner
+    icon={CheckedFull}
+    margin="small"
+    variant='success'
+    message='Success Banner'
+  />
+  <Banner
+    icon={AlertCircle}
+    margin="small"
+    variant='informative'
+    message='Informative Banner' 
+  />
+  <Banner
+    icon={AlertTriangle}
+    margin="small"
+    variant='attention'
+    message='Attention Banner' 
+  />
+</Box>
+```
+
+#### Banner with action button
+
+```jsx live noInline
+render(() => {
+  const successBannerProps = {
+    variant: 'success',
+    message: 'Success Banner',
+  };
+
+  const informativeBannerProps = {
+    variant: 'informative',
+    message: 'Informative Banner',
+  };
+
+  const attentionBannerProps = {
+    variant: 'attention',
+    message: 'Attention Banner',
+  };
+
+  const handleOnAction = (message) => {
+    alert(`This is your custom action ${message}`);
+  };
+
+  return (
+    <Box
+      display="flex"
+      flexDirection="column"
+      flex={1}
+      justifyContent="space-between"
+    >
+
+      <Banner
+        margin="small"
+        variant={successBannerProps.variant}
+        message={successBannerProps.message}
+        primaryButton={{
+          label: 'Custom Action',
+          action: () => handleOnAction(successBannerProps.message),
+        }}
+      />
+
+      <Banner
+        margin="small"
+        variant={informativeBannerProps.variant}
+        message={informativeBannerProps.message}
+        primaryButton={{
+          label: 'Custom Action',
+          action: () => handleOnAction(informativeBannerProps.message),
+        }}
+      />
+
+      <Banner
+        margin="small"
+        variant={attentionBannerProps.variant}
+        message={attentionBannerProps.message}
+        primaryButton={{
+          label: 'Custom Action',
+          action: () => handleOnAction(attentionBannerProps.message),
+        }}
+      />
+    </Box>
+  );
+});
+```
+
+#### Banner with two buttons
+
+```jsx live noInline
+render(() => {
+  const successBannerProps = {
+    variant: 'success',
+    message: 'Success Banner',
+  };
+
+  const informativeBannerProps = {
+    variant: 'informative',
+    message: 'Informative Banner',
+  };
+
+  const attentionBannerProps = {
+    variant: 'attention',
+    message: 'Attention Banner',
+  };
+
+  const handleOnAction = (message) => {
+    alert(`This is your custom action ${message}`);
+  };
+
+  return (
+    <Box
+      display="flex"
+      flexDirection="column"
+      flex={1}
+      justifyContent="space-between"
+    >
+
+      <Banner
+        margin="small"
+        variant={successBannerProps.variant}
+        message={successBannerProps.message}
+        primaryButton={{
+          label: 'Primary Action',
+          action: () => handleOnAction(successBannerProps.message),
+        }}
+        secondaryButton={{
+          label: 'Secondary Action',
+          action: () => handleOnAction(successBannerProps.message),
+        }}
+      />
+
+      <Banner
+        margin="small"
+        variant={informativeBannerProps.variant}
+        message={informativeBannerProps.message}
+        primaryButton={{
+          label: 'Primary Action',
+          action: () => handleOnAction(informativeBannerProps.message),
+        }}
+        secondaryButton={{
+          label: 'Secondary Action',
+          action: () => handleOnAction(informativeBannerProps.message),
+        }}
+      />
+
+      <Banner
+        margin="small"
+        variant={attentionBannerProps.variant}
+        message={attentionBannerProps.message}
+        primaryButton={{
+          label: 'Primary Action',
+          action: () => handleOnAction(attentionBannerProps.message),
+        }}
+        secondaryButton={{
+          label: 'Secondary Action',
+          action: () => handleOnAction(attentionBannerProps.message),
+        }}
+      />
+    </Box>
+  );
+});
+```
+
+### Props
+
+The Banner component also has support for margins and paddings props as you can see in [our system](/system/spacing)
+
+<PropsTable component="Banner" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Usage
+
+```jsx
+<ScrollView style={{
+  marginBottom, '50px',
+  padding: '10px',
+  width: '100%',
+}}>
+  <View style={{
+    flex: '1',
+    padding: '20px',
+    marginBottom: '10px',
+    alignItems: 'center',
+    flexDirection: 'column',
+  }}>
+    <Text style={{
+      marginTop: '20px',
+      marginBottom: '10px',
+      fontSize: '20px',
+      textAlign: 'center',
+    }}>
+      Banner default
+    </Text>
+
+    <Banner m="xsmall" variant="success" message="Success banner" />
+    <Banner m="xsmall" variant="informative" message="Informative banner" />
+    <Banner m="xsmall" variant="attention" message="Attention banner" />
+  </View>
+
+  <View style={{
+    flex: '1',
+    padding: '20px',
+    marginBottom: '10px',
+    alignItems: 'center',
+    flexDirection: 'column',
+  }}>
+    <Text style={{
+      marginTop: '20px',
+      marginBottom: '10px',
+      fontSize: '20px',
+      textAlign: 'center',
+    }}>
+      Banner with icon
+    </Text>
+
+    <Banner
+      m="xsmall"
+      icon={CheckedFull}
+      variant="success"
+      message="Success banner"
+    />
+    <Banner
+      m="xsmall"
+      icon={AlertCircle}
+      variant="informative"
+      message="Informative banner"
+    />
+    <Banner
+      m="xsmall"
+      icon={AlertTriangle}
+      variant="attention"
+      message="Attention banner"
+    />
+  </View>
+
+  <View style={{
+    flex: '1',
+    padding: '20px',
+    marginBottom: '10px',
+    alignItems: 'center',
+    flexDirection: 'column',
+  }}>
+    <Text style={{
+      marginTop: '20px',
+      marginBottom: '10px',
+      fontSize: '20px',
+      textAlign: 'center',
+    }}>
+      Banner with action button
+    </Text>
+    <Banner
+      m="xsmall"
+      variant="success"
+      message="Success Banner"
+      primaryButton={{
+        label: 'Custom Action',
+        action: () => {},
+      }}
+    />
+    <Banner
+      m="xsmall"
+      variant="informative"
+      message="Informative banner"
+      primaryButton={{
+        label: 'Custom Action',
+        action: () => {},
+      }}
+    />
+    <Banner
+      m="xsmall"
+      variant="attention"
+      message="Attention banner"
+      primaryButton={{
+        label: 'Custom Action',
+        action: () => {},
+      }}
+    />
+  </View>
+
+  <View style={{
+    flex: '1',
+    padding: '20px',
+    marginBottom: '10px',
+    alignItems: 'center',
+    flexDirection: 'column',
+  }}>
+    <Text style={{
+      marginTop: '20px',
+      marginBottom: '10px',
+      fontSize: '20px',
+      textAlign: 'center',
+    }}>
+      Banner with two action buttons
+    </Text>
+    <Banner
+      m="xsmall"
+      variant="success"
+      message="Success Banner"
+      primaryButton={{
+        label: 'Primary Action',
+        action: () => {},
+      }}
+      secondaryButton={{
+        label: 'Secondary Action',
+        action: () => {},
+      }}
+    />
+    <Banner
+      m="xsmall"
+      variant="informative"
+      message="Informative banner"
+      primaryButton={{
+        label: 'Primary Action',
+        action: () => {},
+      }}
+      secondaryButton={{
+        label: 'Secondary Action',
+        action: () => {},
+      }}
+    />
+    <Banner
+      m="xsmall"
+      variant="attention"
+      message="Attention banner"
+      primaryButton={{
+        label: 'Primary Action',
+        action: () => {},
+      }}
+      secondaryButton={{
+        label: 'Secondary Action',
+        action: () => {},
+      }}
+    />
+  </View>
+</ScrollView>
+```
+
+### Props
+
+The Banner component also has support for margins props as you can see in [our system](/system/spacing)
+
+<PropsTable component="Banner" platform="native" />
+
+</Platform>
+</Platforms>

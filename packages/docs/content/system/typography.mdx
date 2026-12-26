@@ -1,0 +1,35 @@
+---
+title: Typography
+description: The style props for text
+---
+
+```jsx live noInline
+const Typography = styled.div`
+  ${typography}
+`;
+
+render(() => {
+  return (
+    <Typography
+      c="deepPurple"
+      lineHeight="huge"
+      fw="light"
+      fs="huge"
+      ta="center"
+    >
+      Making wellbeing universal
+    </Typography>
+  );
+});
+```
+
+The `typography` module has all the props listed below
+
+| Module          | Prop                  | CSS Property     |
+| --------------- | --------------------- | ---------------- |
+| `color`         | `color`, `c`          | `color`          |
+| `fontSize`      | `fontSize`, `fs`      | `font-size`      |
+| `fontWeight`    | `fontWeight`, `fw`    | `font-weight`    |
+| `lineHeight`    | `lineHeight`, `lh`    | `line-height`    |
+| `textAlign`     | `textAlign`, `ta`     | `text-align`     |
+| `textTransform` | `textTransform`, `tt` | `text-transform` |

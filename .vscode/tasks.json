@@ -39,7 +39,7 @@
         { "label": "Helpers", "value": "build:helpers" },
         { "label": "Common", "value": "build:common" },
         { "label": "Tokens", "value": "build:tokens" },
-        { "label": "Doc", "value": "build:doc" },
+        { "label": "Docs", "value": "build:docs" },
         { "label": "Packages", "value": "build:packages" },
         { "label": "System", "value": "build:system" }
       ]

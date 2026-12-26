@@ -1,0 +1,19 @@
+{
+  "title": "Theming",
+  "pages": [
+    "theme",
+    "themeProvider",
+    "themereader",
+    "themeGenerator",
+    "borders",
+    "breakpoints",
+    "colors",
+    "elevations",
+    "font-sizes",
+    "font-weights",
+    "fonts",
+    "line-heights",
+    "shapes",
+    "spacing"
+  ]
+}

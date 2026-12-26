@@ -1,0 +1,56 @@
+---
+title: Input.Email
+description: Lets users enter and edit emails
+---
+
+Input.Email let users enter and edit emails.
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+
+  return (
+    <Input.Email
+      label="E-mail"
+      helper="Insert a valid e-mail address"
+      value={value}
+      onChange={e => setValue(e.target.value)}
+      onClean={cleaned => setValue(cleaned)}
+    />
+  );
+});
+```
+
+### Props
+
+<PropsTable component="Input" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Input extends from
+[TextInput](https://facebook.github.io/react-native/docs/textinput) component.
+
+### Usage
+
+```jsx
+<Input.Email label="E-mail" helper="Insert a valid e-mail address" />
+```
+
+### Props
+
+<PropsTable component="Input" platform="native" />
+
+</Platform>
+</Platforms>

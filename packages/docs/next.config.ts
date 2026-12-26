@@ -7,6 +7,9 @@ const config: NextConfig = {
   // Writes <page>/index.html, which every static host serves.
   trailingSlash: true,
   reactStrictMode: true,
+  // lib/theme.js loads it on the server, where Next.js would give it a React
+  // without createContext.
+  serverExternalPackages: ['styled-components'],
   turbopack: {
     // The live examples import the library from its source, in ../.
     root: path.resolve(import.meta.dirname, '../..'),

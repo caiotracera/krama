@@ -1,0 +1,52 @@
+---
+title: Checkbox.Switch
+description: Checkbox with switch looks and behavior, also known as toggle
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<Checkbox.Switch />` component implements all our design guidelines such as default spacings, borders and color palette tokens.
+Switches are best used for communicating activation (e.g., on/off states), while checkboxes are best used for communicating selection (e.g., multiple table rows). Switches, unlike checkboxes, can't have an error state.
+
+### Usage
+
+```jsx live noInline
+render(() => {
+  const [checked, toggleChecked] = useState(false);
+  const onChange = () => toggleChecked(!checked);
+
+  return <Checkbox.Switch checked={checked} onChange={onChange} />;
+});
+```
+
+### Props
+
+<PropsTable component="Checkbox.Switch" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Checkbox.Switch />` component implements all our design guidelines such as default spacings, borders and color palette tokens.
+Switches are best used for communicating activation (e.g., on/off states), while checkboxes are best used for communicating selection (e.g., multiple table rows). Switches, unlike checkboxes, can't have an error state.
+
+### Usage
+
+```jsx
+<Checkbox.Switch checked disabled />
+```
+
+### Props
+
+<PropsTable component="Checkbox.Switch" platform="native" />
+
+</Platform>
+</Platforms>
