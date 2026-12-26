@@ -3,6 +3,8 @@ import path from 'node:path';
 import {
   builtinResolvers,
   type Documentation,
+  makeFsImporter,
+  type PropDescriptor,
   type PropTypeDescriptor,
   parse,
 } from 'react-docgen';
@@ -51,10 +53,16 @@ const typeName = (type?: PropTypeDescriptor): string => {
   }
 };
 
+/** The type of a prop in a TypeScript component, as it is in the source. */
+const tsTypeName = (type: PropDescriptor['tsType']) =>
+  type && oneLine('raw' in type ? type.raw : type.name).replace(/^React\./, '');
+
 const parseFile = (file: string): Documentation[] => {
   try {
     return parse(fs.readFileSync(file, 'utf8'), {
       filename: file,
+      // Follows the types that a component imports.
+      importer: makeFsImporter(),
       resolver: new builtinResolvers.FindAllDefinitionsResolver(),
       babelOptions: { babelrc: false, configFile: false },
     });
@@ -69,8 +77,8 @@ const parseFile = (file: string): Documentation[] => {
 };
 
 /**
- * Reads the props of a component, such as `Button.Icon`, from its `propTypes`
- * and prop comments. Throws when the component does not exist, so that a page
+ * Reads the props of a component, such as `Button.Icon`, from its `propTypes`,
+ * or its TypeScript types, and prop comments. Throws when the component does not exist, so that a page
  * never shows an empty table by mistake.
  */
 export const getComponentProps = (
@@ -97,7 +105,7 @@ export const getComponentProps = (
           file,
           props: Object.entries(match.props ?? {}).map(([name, prop]) => ({
             name,
-            type: typeName(prop.type),
+            type: tsTypeName(prop.tsType) || typeName(prop.type),
             defaultValue: oneLine(String(prop.defaultValue?.value ?? '')),
             required: Boolean(prop.required),
             description: oneLine(prop.description),

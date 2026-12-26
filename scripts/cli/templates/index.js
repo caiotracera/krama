@@ -1,7 +1,12 @@
 const { indexMdx, webMdx, nativeMdx } = require('./doc');
-const { componentIndex, component } = require('./component');
+const {
+  componentIndex,
+  webIndex,
+  webComponent,
+  nativeComponent,
+} = require('./component');
 const labNative = require('./labnative');
-const test = require('./test');
+const { webTest, nativeTest } = require('./test');
 const theme = require('./theme');
 
 module.exports = {
@@ -9,8 +14,11 @@ module.exports = {
   webMdx,
   nativeMdx,
   labNative,
-  test,
+  webTest,
+  nativeTest,
   componentIndex,
-  component,
+  webIndex,
+  webComponent,
+  nativeComponent,
   theme,
 };

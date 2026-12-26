@@ -1,7 +1,7 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] = `
-.c15 {
+.c13 {
   width: 100%;
   display: -webkit-box;
   display: -webkit-flex;
@@ -13,12 +13,12 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   align-items: flex-start;
 }
 
-.c17 {
+.c15 {
   width: 16px;
   height: 16px;
 }
 
-.c21 {
+.c19 {
   box-sizing: border-box;
   text-align: center;
   outline: none;
@@ -57,7 +57,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   text-decoration: none;
 }
 
-.c21 svg {
+.c19 svg {
   width: 24px;
   height: 24px;
   fill: #FFFFFF;
@@ -66,21 +66,21 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   transition: fill 0.2s;
 }
 
-.c21:not([disabled]):hover,
-.c21:not([disabled]):focus {
+.c19:not([disabled]):hover,
+.c19:not([disabled]):focus {
   box-shadow: 0 4px 8px rgba(216,56,94,0.45);
 }
 
-.c21:active {
+.c19:active {
   background-color: rgba(216,56,94,0.75);
   color: #FFFFFF;
 }
 
-.c21:active svg {
+.c19:active svg {
   fill: #FFFFFF;
 }
 
-.c9 {
+.c7 {
   margin: 0;
   padding: 0;
   font-size: 24px;
@@ -90,11 +90,11 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   font-weight: 500;
 }
 
-.c20 {
+.c18 {
   margin-top: 24px;
 }
 
-.c6 {
+.c4 {
   margin: 0;
   padding: 0;
   font-size: 12px;
@@ -108,7 +108,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   font-weight: 500;
 }
 
-.c11 {
+.c9 {
   width: 100%;
   border-width: 0px;
   border-left-width: 0px;
@@ -117,13 +117,13 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   border-style: solid;
 }
 
-.c5 {
+.c3 {
   -webkit-flex: 1;
   -ms-flex: 1;
   flex: 1;
 }
 
-.c7 {
+.c5 {
   margin: 0;
   padding: 0;
   font-size: 16px;
@@ -136,7 +136,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   line-height: 24px;
 }
 
-.c8 {
+.c6 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -144,7 +144,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   margin-bottom: 24px;
 }
 
-.c10 {
+.c8 {
   margin: 0;
   padding: 0;
   font-size: 16px;
@@ -196,43 +196,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   opacity: 0.8;
 }
 
-.c4 {
-  margin: 0;
-  padding: 0;
-  font-size: 12px;
-  line-height: 16px;
-  color: #231B22;
-  font-family: Rubik;
-  font-weight: 500;
-  color: #231B22;
-}
-
 .c2 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
-  justify-content: center;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
-  border-style: solid;
-  padding: 0 4px 0 4px;
-  color: #5340C9;
-  border-radius: 4px;
-  border-width: 1px;
-  border-color: #5340C9;
-  background-color: #E0DFFF;
-  color: #231B22;
-  border-radius: 4px;
-  border-color: #E0DFFF;
-}
-
-.c3 {
   position: absolute;
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -250,13 +214,13 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   left: 24px;
 }
 
-.c12 {
+.c10 {
   margin: 24px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.c16 {
+.c14 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -269,11 +233,11 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   min-height: 20px;
 }
 
-.c13:not(:last-child) {
+.c11:not(:last-child) {
   margin-bottom: 16px;
 }
 
-.c14 {
+.c12 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -284,13 +248,13 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   width: 100%;
 }
 
-.c14 svg {
+.c12 svg {
   -webkit-flex-shrink: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
 }
 
-.c18 {
+.c16 {
   margin: 0;
   padding: 0;
   font-size: 14px;
@@ -307,7 +271,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
   text-overflow: ellipsis;
 }
 
-.c19 {
+.c17 {
   display: block;
   padding: 0;
   margin-top: 12px;
@@ -340,81 +304,81 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
       class="c1"
     />
     <div
-      class="c2 c3"
+      class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxxsmall krama:py-zero krama:border-feedback-informative-light krama:bg-feedback-informative-light c2"
     >
       <p
-        class="c4"
+        class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
       >
         Recommended Plan
       </p>
     </div>
     <div
-      class="c5"
+      class="c3"
     >
       <p
-        class="c6"
+        class="c4"
       >
         plan
       </p>
       <p
-        class="c7"
+        class="c5"
       >
         Basic
       </p>
       <div
-        class="c8"
+        class="c6"
       >
         <sup
-          class="c9"
+          class="c7"
         >
           $
         </sup>
         <strong
-          class="c9"
+          class="c7"
         >
           99.90
         </strong>
         <sub
-          class="c10"
+          class="c8"
         >
           /month
         </sub>
       </div>
       <hr
-        class="c11"
+        class="c9"
       />
       <p
-        class="c6"
+        class="c4"
       >
         Get access to
       </p>
       <ul
-        class="c12"
+        class="c10"
       >
         <li
-          class="c13"
+          class="c11"
         >
           <div
-            class="c14"
+            class="c12"
           >
             <div
-              class="c15"
+              class="c13"
               display="flex"
               width="100%"
             >
               <div
-                class="c16"
+                class="c14"
               >
                 <svg
                   aria-hidden="true"
-                  class="c17"
+                  class="c15"
                   height="16"
                   stroke="#9898A6"
                   width="16"
                 />
               </div>
               <span
-                class="c18"
+                class="c16"
               >
                 gyms and studios
               </span>
@@ -422,18 +386,18 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
           </div>
         </li>
         <li
-          class="c13"
+          class="c11"
         >
           <div
-            class="c14"
+            class="c12"
           >
             <div
-              class="c15"
+              class="c13"
               display="flex"
               width="100%"
             >
               <div
-                class="c16"
+                class="c14"
               >
                 <svg
                   fill="#231B22"
@@ -442,14 +406,14 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
                 />
               </div>
               <span
-                class="c18"
+                class="c16"
               >
                 list item
               </span>
             </div>
           </div>
           <a
-            class="c19"
+            class="c17"
           >
             button
           </a>
@@ -457,10 +421,10 @@ exports[`<PlanCard /> Snapshots should match snapshot with default PlanCard 1`] 
       </ul>
     </div>
     <footer
-      class="c20"
+      class="c18"
     >
       <button
-        class="c21"
+        class="c19"
       >
         Select this plan
       </button>
@@ -795,7 +759,7 @@ exports[`<PlanCard /> Snapshots should match snapshot with variant 1`] = `
 `;
 
 exports[`<PlanCard /> Snapshots should render list item content as button 1`] = `
-.c15 {
+.c13 {
   width: 100%;
   display: -webkit-box;
   display: -webkit-flex;
@@ -807,12 +771,12 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   align-items: flex-start;
 }
 
-.c17 {
+.c15 {
   width: 16px;
   height: 16px;
 }
 
-.c21 {
+.c19 {
   box-sizing: border-box;
   text-align: center;
   outline: none;
@@ -851,7 +815,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   text-decoration: none;
 }
 
-.c21 svg {
+.c19 svg {
   width: 24px;
   height: 24px;
   fill: #FFFFFF;
@@ -860,21 +824,21 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   transition: fill 0.2s;
 }
 
-.c21:not([disabled]):hover,
-.c21:not([disabled]):focus {
+.c19:not([disabled]):hover,
+.c19:not([disabled]):focus {
   box-shadow: 0 4px 8px rgba(216,56,94,0.45);
 }
 
-.c21:active {
+.c19:active {
   background-color: rgba(216,56,94,0.75);
   color: #FFFFFF;
 }
 
-.c21:active svg {
+.c19:active svg {
   fill: #FFFFFF;
 }
 
-.c9 {
+.c7 {
   margin: 0;
   padding: 0;
   font-size: 24px;
@@ -884,11 +848,11 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   font-weight: 500;
 }
 
-.c20 {
+.c18 {
   margin-top: 24px;
 }
 
-.c6 {
+.c4 {
   margin: 0;
   padding: 0;
   font-size: 12px;
@@ -902,7 +866,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   font-weight: 500;
 }
 
-.c11 {
+.c9 {
   width: 100%;
   border-width: 0px;
   border-left-width: 0px;
@@ -911,13 +875,13 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   border-style: solid;
 }
 
-.c5 {
+.c3 {
   -webkit-flex: 1;
   -ms-flex: 1;
   flex: 1;
 }
 
-.c7 {
+.c5 {
   margin: 0;
   padding: 0;
   font-size: 16px;
@@ -930,7 +894,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   line-height: 24px;
 }
 
-.c8 {
+.c6 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -938,7 +902,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   margin-bottom: 24px;
 }
 
-.c10 {
+.c8 {
   margin: 0;
   padding: 0;
   font-size: 16px;
@@ -990,43 +954,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   opacity: 0.8;
 }
 
-.c4 {
-  margin: 0;
-  padding: 0;
-  font-size: 12px;
-  line-height: 16px;
-  color: #231B22;
-  font-family: Rubik;
-  font-weight: 500;
-  color: #231B22;
-}
-
 .c2 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
-  display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
-  justify-content: center;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
-  align-items: center;
-  border-style: solid;
-  padding: 0 4px 0 4px;
-  color: #5340C9;
-  border-radius: 4px;
-  border-width: 1px;
-  border-color: #5340C9;
-  background-color: #E0DFFF;
-  color: #231B22;
-  border-radius: 4px;
-  border-color: #E0DFFF;
-}
-
-.c3 {
   position: absolute;
   display: -webkit-inline-box;
   display: -webkit-inline-flex;
@@ -1044,13 +972,13 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   left: 24px;
 }
 
-.c12 {
+.c10 {
   margin: 24px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.c16 {
+.c14 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -1063,11 +991,11 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   min-height: 20px;
 }
 
-.c13:not(:last-child) {
+.c11:not(:last-child) {
   margin-bottom: 16px;
 }
 
-.c14 {
+.c12 {
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -1083,13 +1011,13 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   text-align: start;
 }
 
-.c14 svg {
+.c12 svg {
   -webkit-flex-shrink: 0;
   -ms-flex-negative: 0;
   flex-shrink: 0;
 }
 
-.c18 {
+.c16 {
   margin: 0;
   padding: 0;
   font-size: 14px;
@@ -1106,7 +1034,7 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
   text-overflow: ellipsis;
 }
 
-.c19 {
+.c17 {
   display: block;
   padding: 0;
   margin-top: 12px;
@@ -1139,82 +1067,82 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
       class="c1"
     />
     <div
-      class="c2 c3"
+      class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxxsmall krama:py-zero krama:border-feedback-informative-light krama:bg-feedback-informative-light c2"
     >
       <p
-        class="c4"
+        class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
       >
         Recommended Plan
       </p>
     </div>
     <div
-      class="c5"
+      class="c3"
     >
       <p
-        class="c6"
+        class="c4"
       >
         plan
       </p>
       <p
-        class="c7"
+        class="c5"
       >
         Basic
       </p>
       <div
-        class="c8"
+        class="c6"
       >
         <sup
-          class="c9"
+          class="c7"
         >
           $
         </sup>
         <strong
-          class="c9"
+          class="c7"
         >
           99.90
         </strong>
         <sub
-          class="c10"
+          class="c8"
         >
           /month
         </sub>
       </div>
       <hr
-        class="c11"
+        class="c9"
       />
       <p
-        class="c6"
+        class="c4"
       >
         Get access to
       </p>
       <ul
-        class="c12"
+        class="c10"
       >
         <li
-          class="c13"
+          class="c11"
         >
           <button
-            class="c14"
+            class="c12"
             type="button"
           >
             <div
-              class="c15"
+              class="c13"
               display="flex"
               width="100%"
             >
               <div
-                class="c16"
+                class="c14"
               >
                 <svg
                   aria-hidden="true"
-                  class="c17"
+                  class="c15"
                   height="16"
                   stroke="#9898A6"
                   width="16"
                 />
               </div>
               <span
-                class="c18"
+                class="c16"
               >
                 gyms and studios
               </span>
@@ -1222,19 +1150,19 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
           </button>
         </li>
         <li
-          class="c13"
+          class="c11"
         >
           <button
-            class="c14"
+            class="c12"
             type="button"
           >
             <div
-              class="c15"
+              class="c13"
               display="flex"
               width="100%"
             >
               <div
-                class="c16"
+                class="c14"
               >
                 <svg
                   fill="#231B22"
@@ -1243,14 +1171,14 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
                 />
               </div>
               <span
-                class="c18"
+                class="c16"
               >
                 list item
               </span>
             </div>
           </button>
           <a
-            class="c19"
+            class="c17"
           >
             button
           </a>
@@ -1258,10 +1186,10 @@ exports[`<PlanCard /> Snapshots should render list item content as button 1`] = 
       </ul>
     </div>
     <footer
-      class="c20"
+      class="c18"
     >
       <button
-        class="c21"
+        class="c19"
       >
         Select this plan
       </button>

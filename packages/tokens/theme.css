@@ -1,0 +1,182 @@
+/*
+ * The tokens of the v3 theme as Tailwind CSS theme variables. In a project that
+ * uses Tailwind CSS, import this file to get classes such as `bg-vibin`,
+ * `p-small` and `text-body1`. The stylesheet of @kramaui/react has the same
+ * variables with a prefix, such as `--krama-color-vibin`.
+ *
+ * packages/yoga/src/Theme/cssVariables.test.js compares this file with the
+ * JavaScript tokens. Change both together.
+ */
+@theme {
+  /* Colors */
+  --color-vibin: #d8385e;
+  --color-hope: #0c8046;
+  --color-energy: #ffc24c;
+  --color-relax: #a880ff;
+  --color-peace: #ffebf1;
+  --color-branding-verve: #ff874c;
+  --color-verve: #ca4808;
+  --color-uplift: #d8385e;
+  --color-deep-purple: #590931;
+  --color-yoga: #ffeef2;
+  --color-success: #e3efc3;
+  --color-neutral: #f0e0ff;
+  --color-attention: #fcd6c3;
+  --color-stamina: #1d1d1f;
+  --color-deep: #57544d;
+  --color-medium: #a6a298;
+  --color-light: #e1ded7;
+  --color-clear: #faf9f5;
+  --color-white: #ffffff;
+  --color-neon: #dcff79;
+  --color-sand: #fbf8ec;
+  --color-lightest: #efede7;
+  --color-steady: #8f8f8f;
+  --color-inactive: #ae0000;
+  --color-primary: #d8385e;
+  --color-secondary: #1d1d1f;
+
+  /* Colors by use */
+  --color-feedback-success-light: #e3efc3;
+  --color-feedback-success-dark: #0c8046;
+  --color-feedback-informative-light: #f0e0ff;
+  --color-feedback-informative-dark: #a880ff;
+  --color-feedback-attention-light: #fcd6c3;
+  --color-feedback-attention-dark: #ca4808;
+  --color-feedback-neutral-light: #e1ded7;
+  --color-feedback-neutral-dark: #a6a298;
+  --color-text-primary: #1d1d1f;
+  --color-text-secondary: #57544d;
+  --color-text-disabled: #8f8f8f;
+  --color-elements-selection-and-icons: #a6a298;
+  --color-elements-line-and-borders: #e1ded7;
+  --color-elements-background-and-disabled: #faf9f5;
+
+  /* Spacing */
+  --spacing-zero: 0px;
+  --spacing-xxxsmall: 4px;
+  --spacing-xxsmall: 8px;
+  --spacing-xsmall: 12px;
+  --spacing-small: 16px;
+  --spacing-medium: 20px;
+  --spacing-large: 24px;
+  --spacing-xlarge: 32px;
+  --spacing-xxlarge: 40px;
+  --spacing-xxxlarge: 56px;
+  --spacing-huge: 72px;
+  --spacing-xhuge: 80px;
+
+  /* Radii */
+  --radius-sharp: 0px;
+  --radius-xsmall: 4px;
+  --radius-small: 8px;
+  --radius-regular: 16px;
+  --radius-circle: 9999px;
+
+  /* Elevations */
+  --shadow-zero: 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-small:
+    0 2px 4px -1px rgba(152, 152, 166, 0.2),
+    0 4px 5px 0px rgba(152, 152, 166, 0.14),
+    0 1px 10px 0px rgba(152, 152, 166, 0.12);
+  --shadow-medium:
+    0 5px 5px -3px rgba(152, 152, 166, 0.2),
+    0 8px 10px 1px rgba(152, 152, 166, 0.14),
+    0 3px 14px 2px rgba(152, 152, 166, 0.12);
+  --shadow-large:
+    0 7px 8px -4px rgba(152, 152, 166, 0.2),
+    0 12px 17px 2px rgba(152, 152, 166, 0.14),
+    0 5px 22px 4px rgba(152, 152, 166, 0.12);
+
+  /* Transition. The 200 ms of the JavaScript tokens is only for native */
+  --transition-duration-default: 500ms;
+  --ease-default: cubic-bezier(0, 0.75, 0.1, 1);
+
+  /* Fonts */
+  --font-base: "Inter";
+  --font-display: "Barlow Condensed";
+
+  /* Font weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+
+  /* Font sizes, `text-size-*` because `text-medium` is a color */
+  --text-size-xxsmall: 10px;
+  --text-size-xsmall: 12px;
+  --text-size-small: 14px;
+  --text-size-medium: 16px;
+  --text-size-large: 20px;
+  --text-size-xlarge: 24px;
+  --text-size-xxlarge: 32px;
+  --text-size-xxxlarge: 40px;
+  --text-size-huge: 48px;
+  --text-size-xhuge: 60px;
+
+  /* Line heights */
+  --leading-xxsmall: 12px;
+  --leading-xsmall: 16px;
+  --leading-small: 20px;
+  --leading-medium: 24px;
+  --leading-large: 28px;
+  --leading-xlarge: 32px;
+  --leading-xxlarge: 40px;
+  --leading-xxxlarge: 48px;
+  --leading-huge: 56px;
+  --leading-xhuge: 60px;
+
+  /* Text styles. The display ones also need `font-display`, and the section
+     title needs `uppercase` */
+  --text-display1: 60px;
+  --text-display1--line-height: 60px;
+  --text-display1--font-weight: 700;
+  --text-display2: 40px;
+  --text-display2--line-height: 40px;
+  --text-display2--font-weight: 700;
+  --text-display3: 32px;
+  --text-display3--line-height: 32px;
+  --text-display3--font-weight: 700;
+  --text-display4: 24px;
+  --text-display4--line-height: 24px;
+  --text-display4--font-weight: 700;
+  --text-display-number: 40px;
+  --text-display-number--line-height: 40px;
+  --text-display-number--font-weight: 700;
+  --text-h1: 48px;
+  --text-h1--line-height: 56px;
+  --text-h1--font-weight: 500;
+  --text-h2: 40px;
+  --text-h2--line-height: 48px;
+  --text-h2--font-weight: 500;
+  --text-h3: 32px;
+  --text-h3--line-height: 40px;
+  --text-h3--font-weight: 500;
+  --text-h4: 24px;
+  --text-h4--line-height: 32px;
+  --text-h4--font-weight: 500;
+  --text-h5: 20px;
+  --text-h5--line-height: 28px;
+  --text-h5--font-weight: 500;
+  --text-body1: 16px;
+  --text-body1--line-height: 24px;
+  --text-body1--font-weight: 500;
+  --text-body2: 14px;
+  --text-body2--line-height: 20px;
+  --text-body2--font-weight: 500;
+  --text-caption: 12px;
+  --text-caption--line-height: 16px;
+  --text-caption--font-weight: 400;
+  --text-overline: 12px;
+  --text-overline--line-height: 16px;
+  --text-overline--font-weight: 700;
+  --text-section-title: 12px;
+  --text-section-title--line-height: 16px;
+  --text-section-title--font-weight: 500;
+  --text-section-title--letter-spacing: 1px;
+  --text-smallest-exception: 10px;
+  --text-smallest-exception--line-height: 12px;
+  --text-smallest-exception--font-weight: 400;
+}

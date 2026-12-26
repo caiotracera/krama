@@ -50,6 +50,10 @@
       "css": { "parser": { "tailwindDirectives": true } }
     },
     {
+      "includes": ["packages/tokens/theme.css", "packages/yoga/styles.css"],
+      "css": { "parser": { "tailwindDirectives": true } }
+    },
+    {
       "includes": ["packages/*/src/**", "!packages/doc/**", "!**/*.test.*"],
       "linter": {
         "rules": {

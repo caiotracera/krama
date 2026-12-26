@@ -1,0 +1,87 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`<Tag /> should match snapshot 1`] = `
+<div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-elements-selection-and-icons"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      default
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-feedback-success-dark"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      success
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxxsmall krama:py-zero krama:border-elements-selection-and-icons"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      small
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-elements-selection-and-icons"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary krama:line-clamp-1"
+    >
+      ellipsis
+    </p>
+  </div>
+</div>
+`;
+
+exports[`<Tag /> should match snapshot with informative type 1`] = `
+<div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-feedback-neutral-light krama:bg-feedback-neutral-light"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      default
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-feedback-success-light krama:bg-feedback-success-light"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      success
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxxsmall krama:py-zero krama:border-feedback-neutral-light krama:bg-feedback-neutral-light"
+  >
+    <svg
+      aria-hidden="true"
+      class="krama:mr-xxxsmall krama:fill-text-primary krama:size-xsmall"
+    />
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary"
+    >
+      small with icon
+    </p>
+  </div>
+  <div
+    class="krama:inline-flex krama:items-center krama:justify-center krama:rounded-xsmall krama:border krama:px-xxsmall krama:py-xxxsmall krama:border-feedback-neutral-light krama:bg-feedback-neutral-light"
+  >
+    <p
+      class="krama:m-zero krama:p-zero krama:font-base krama:text-overline krama:text-text-primary krama:line-clamp-1"
+    >
+      ellipsis
+    </p>
+  </div>
+</div>
+`;

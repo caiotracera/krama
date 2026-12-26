@@ -1,6 +1,6 @@
 # 0002: Keep styled-components v4 until the Tailwind CSS migration
 
-Status: accepted
+Status: superseded by [0007](0007-tailwind-css-for-web-components.md)
 
 ## Context
 

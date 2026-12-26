@@ -138,7 +138,9 @@ export const Valid = () => {
         <Stepper.Step label="First">First</Stepper.Step>
         <Stepper.Step label="Second">Second</Stepper.Step>
       </Stepper>
-      <Tag.Informative icon={Doc}>New</Tag.Informative>
+      <Tag.Informative icon={Doc} className="tag">
+        New
+      </Tag.Informative>
     </ThemeProvider>
   );
 };
@@ -169,6 +171,8 @@ export const Invalid = () => {
       <Button as={Link}>Text</Button>
       {/* @ts-expect-error -- unknown variant */}
       <Tag variant="great">Text</Tag>
+      {/* @ts-expect-error -- only layout components have style props */}
+      <Tag mt="small">Text</Tag>
       {/* @ts-expect-error -- fluid is a boolean */}
       <Container fluid="yes" />
       {/* @ts-expect-error -- message is required */}

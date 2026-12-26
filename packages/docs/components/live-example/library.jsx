@@ -5,6 +5,7 @@ import * as Helpers from '@kramaui/helpers';
 import * as Icons from '@kramaui/icons';
 import * as Illustrations from '@kramaui/illustrations';
 import * as Components from '@kramaui/react';
+import '@kramaui/react/styles.css';
 import * as System from '@kramaui/system';
 import { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
