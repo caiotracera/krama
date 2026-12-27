@@ -52,7 +52,7 @@ yarn build:docs                              # typecheck and build the docs site
 yarn check:docs                              # open every built page: links and live examples
 ```
 
-`yarn test` builds the workspace packages first (`pretest`), so the first run is slow. Run a path or a small set tied to your change, never the whole suite locally. CI runs the full suite.
+`yarn test` needs no build, because the packages resolve to `src`. Run a path or a small set tied to your change, never the whole suite locally. CI runs the full suite.
 
 ## Definition of done
 
