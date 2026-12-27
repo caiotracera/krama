@@ -2,8 +2,6 @@
 logs
 *.log
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 .vscode
 
 # Runtime data
@@ -55,9 +53,6 @@ typings/
 # Output of 'npm pack'
 *.tgz
 
-# Yarn Integrity file
-.yarn-integrity
-
 # dotenv environment variables file
 .env
 
@@ -80,5 +75,5 @@ build
 # Claude Code local settings
 .claude/settings.local.json
 
-# Output of yarn test:visual
+# Output of pnpm test:visual
 packages/yoga/visual/.output

@@ -3,19 +3,19 @@
   "tasks": [
     {
       "label": "Development",
-      "command": "yarn",
+      "command": "pnpm",
       "args": ["${input:platform}"]
     },
     {
       "group": "build",
       "label": "Build",
-      "command": "yarn",
+      "command": "pnpm",
       "args": ["${input:build}"]
     },
     {
       "group": "test",
       "label": "Test",
-      "command": "yarn",
+      "command": "pnpm",
       "args": ["${input:test}"]
     }
   ],

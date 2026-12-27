@@ -43,21 +43,21 @@ jobs:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
       - name: Run linter
-        run: yarn lint:all
+        run: pnpm lint:all
       - name: Run typecheck
         if: ${{ !cancelled() }}
-        run: yarn typecheck
+        run: pnpm typecheck
       - name: Run tests
         if: ${{ !cancelled() }}
-        run: yarn test:coverage
+        run: pnpm test:coverage
       # Installed after the steps above, so they prove that Web work does not
       # need the native dependencies.
       - name: Install native dependencies
         if: ${{ !cancelled() && needs.changes.outputs.native == 'true' }}
-        run: yarn install:native
+        run: pnpm install:native
       - name: Run native tests
         if: ${{ !cancelled() && needs.changes.outputs.native == 'true' }}
-        run: yarn test:native --ci
+        run: pnpm test:native --ci
 
   visual:
     needs: changes
@@ -68,7 +68,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
       - name: Compare the Web components with the saved images
-        run: yarn test:visual
+        run: pnpm test:visual
       - name: Upload the report with the differences
         if: ${{ failure() }}
         uses: actions/upload-artifact@v7
@@ -106,12 +106,12 @@ jobs:
             fi
           done
       - name: Build packages
-        run: yarn build:packages
+        run: pnpm build:packages
       - name: Typecheck the published types
-        run: yarn typecheck:dist
+        run: pnpm typecheck:dist
       - name: Audit the runtime dependencies of the published packages
         if: ${{ !cancelled() }}
-        run: yarn audit:packages
+        run: pnpm audit:packages
 
   build_docs:
     needs: changes
@@ -122,11 +122,11 @@ jobs:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
       - name: Install the dependencies of the docs site
-        run: yarn install:docs
+        run: pnpm install:docs
       - name: Build and typecheck the docs site
-        run: yarn build:docs
+        run: pnpm build:docs
         env:
           NEXT_TELEMETRY_DISABLED: 1
       # The runner has Google Chrome, which this needs.
       - name: Check the links and the live examples of every page
-        run: yarn check:docs
+        run: pnpm check:docs

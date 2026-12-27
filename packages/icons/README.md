@@ -15,7 +15,7 @@
 ## Instalation
 
 ```
-yarn add @kramaui/icons
+pnpm add @kramaui/icons
 ```
 
 `@kramaui/icons` is a pacakge containing all icons used in `@kramaui/react` package.

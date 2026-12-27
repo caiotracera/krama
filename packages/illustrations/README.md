@@ -3,7 +3,7 @@
 ## Instalation
 
 ```sh
-yarn add @kramaui/illustrations
+pnpm add @kramaui/illustrations
 ```
 
 `@kramaui/illustrations` is a package containing all illustrations used in `@kramaui/react` package.

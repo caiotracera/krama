@@ -1,6 +1,6 @@
 /**
  * How a TypeScript project uses the components. It is only type-checked: by
- * `yarn typecheck` against the source, and by `yarn typecheck:dist` against
+ * `pnpm typecheck` against the source, and by `pnpm typecheck:dist` against
  * the types that npm gets. `src/types.test.jsx` compares each prop.
  */
 import React, { useRef, type ComponentProps } from 'react';

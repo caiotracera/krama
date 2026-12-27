@@ -1,0 +1,23 @@
+packages:
+  - packages/common
+  - packages/helpers
+  - packages/icons
+  - packages/illustrations
+  - packages/system
+  - packages/tokens
+  - packages/yoga
+overrides:
+  semver: ^7.7.0
+autoInstallPeers: false
+linkWorkspacePackages: true
+# Nx 22 cannot read the lockfile that pnpm writes when it manages its own
+# version. Corepack does that instead.
+pmOnFail: ignore
+# Install scripts that were reviewed. None is needed.
+allowBuilds:
+  "@parcel/watcher": false
+  core-js: false
+  esbuild: false
+  lefthook: false
+  nx: false
+  styled-components: false

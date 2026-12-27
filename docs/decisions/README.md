@@ -11,5 +11,6 @@ Short notes on choices that look odd without their context. Read the relevant on
 | [0005](0005-biome-for-lint-and-format.md)                  | Lint and format with Biome instead of ESLint and Prettier |
 | [0006](0006-nextjs-and-fumadocs-for-the-docs.md)           | Build the documentation site with Next.js and Fumadocs    |
 | [0007](0007-tailwind-css-for-web-components.md)            | Style the Web components with Tailwind CSS                |
+| [0008](0008-pnpm-instead-of-yarn-v1.md)                    | Replace Yarn v1 with pnpm                                 |
 
 To add one, copy the headings of an existing record (Status, Context, Decision, Consequences), use the next number, and add a row here. When a decision changes, write a new record and mark the old one as superseded instead of rewriting it.

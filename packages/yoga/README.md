@@ -19,7 +19,7 @@ Krama follows design guidelines specification, we developed a React and React Na
 In order to install our design-system just run:
 
 ```sh
-yarn add @kramaui/react
+pnpm add @kramaui/react
 
 // or
 

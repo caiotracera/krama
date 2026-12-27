@@ -27,6 +27,8 @@ module.exports = (async () => {
       `${reactNativeLib}/packages/system`,
     ],
     resolver: {
+      // pnpm links the workspace packages with symlinks.
+      unstable_enableSymlinks: true,
       // Native-only dependencies of packages/yoga are installed here.
       nodeModulesPaths: [path.resolve(__dirname, 'node_modules')],
       extraNodeModules: {

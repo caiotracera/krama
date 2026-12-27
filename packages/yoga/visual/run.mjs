@@ -2,7 +2,7 @@
  * Compares the Web components with the saved images, and axe with the saved
  * problems. Fonts and antialiasing depend on the machine, so the browser always
  * runs in the Docker image of the installed Playwright version.
- * Usage: yarn test:visual [Playwright options], see README.md.
+ * Usage: pnpm test:visual [Playwright options], see README.md.
  */
 import { spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';

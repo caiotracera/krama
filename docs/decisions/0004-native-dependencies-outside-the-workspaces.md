@@ -1,6 +1,6 @@
 # 0004: Keep the native dependencies outside the workspaces
 
-Status: accepted
+Status: accepted. The Yarn settings, and how Metro finds `@kramaui/react`, are superseded by [0008](0008-pnpm-instead-of-yarn-v1.md).
 
 ## Context
 

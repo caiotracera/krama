@@ -1,6 +1,6 @@
 # 0006: Build the documentation site with Next.js and Fumadocs
 
-Status: accepted
+Status: accepted. The Yarn settings and the note on moving into the workspaces are superseded by [0008](0008-pnpm-instead-of-yarn-v1.md).
 
 ## Context
 

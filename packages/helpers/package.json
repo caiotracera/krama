@@ -13,11 +13,13 @@
   "license": "MIT",
   "publishConfig": {
     "access": "public",
-    "directory": "dist"
+    "directory": "dist",
+    "linkDirectory": false
   },
   "main": "src/index.ts",
   "types": "src/index.ts",
   "devDependencies": {
+    "@types/styled-components": "^5.1.34",
     "styled-components": "^4.4.0"
   },
   "peerDependencies": {
@@ -28,7 +30,7 @@
     "url": "git+https://github.com/caiotracera/krama.git"
   },
   "scripts": {
-    "build": "yarn build:types && yarn build:cjs && yarn build:esm",
+    "build": "pnpm build:types && pnpm build:cjs && pnpm build:esm",
     "build:cjs": "tsup src !src/types.ts !src/**/*.test.ts --outDir dist/cjs --format=cjs",
     "build:esm": "tsup src !src/types.ts !src/**/*.test.ts --format=esm --legacy-output",
     "build:types": "tsup --outDir dist/typings --dts-only",

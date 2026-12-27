@@ -11,7 +11,7 @@ const pkg = fs.readJsonSync(path.resolve('package.json'));
 // `npm pack` run from the package folder would ship the source.
 if (['pack', 'publish'].includes(process.env.npm_command)) {
   throw new Error(
-    `${pkg.name} is published from dist. Use "yarn pack:packages" or "lerna publish".`,
+    `${pkg.name} is published from dist. Use "pnpm pack:packages" or "lerna publish".`,
   );
 }
 
@@ -31,8 +31,8 @@ Object.values(entries).forEach(file => {
   }
 });
 
-// `directory` is relative to the source folder and has no meaning inside dist.
-const { directory, ...publishConfig } = pkg.publishConfig;
+// These are about the source folder and have no meaning inside dist.
+const { directory, linkDirectory, ...publishConfig } = pkg.publishConfig;
 const { scripts, tsup, devDependencies, ...manifest } = pkg;
 
 fs.writeJsonSync(

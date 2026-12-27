@@ -14,6 +14,12 @@
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.0.0",
+    "@kramaui/helpers": "link:../helpers",
+    "@kramaui/icons": "link:../icons",
+    "@kramaui/illustrations": "link:../illustrations",
+    "@kramaui/react": "link:../yoga",
+    "@kramaui/system": "link:../system",
+    "@kramaui/tokens": "link:../tokens",
     "@svgr/webpack": "^8.1.0",
     "@tailwindcss/postcss": "^4.3.5",
     "fumadocs-core": "17.0.6",
@@ -24,6 +30,7 @@
     "react-docgen": "^8.0.5",
     "react-dom": "19.3.1",
     "react-live": "^5.0.1",
+    "styled-components": "link:../yoga/node_modules/styled-components",
     "tailwindcss": "^4.3.5",
     "unist-util-visit": "^5.2.0"
   },
