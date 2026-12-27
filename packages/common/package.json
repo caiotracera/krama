@@ -6,12 +6,13 @@
   "license": "MIT",
   "publishConfig": {
     "access": "public",
-    "directory": "dist"
+    "directory": "dist",
+    "linkDirectory": false
   },
   "main": "src/index.ts",
   "types": "src/index.ts",
   "scripts": {
-    "build": "yarn build:types && yarn build:cjs && yarn build:esm",
+    "build": "pnpm build:types && pnpm build:cjs && pnpm build:esm",
     "build:types": "tsup --outDir dist/typings --dts-only",
     "build:cjs": "tsup --outDir dist/cjs --format=cjs",
     "build:esm": "tsup --format=esm --legacy-output",

@@ -4,7 +4,7 @@ const { nativeInstalled } = require('./labnative');
 // does not install.
 if (!nativeInstalled) {
   console.warn(
-    'Skipping the native tests. To include them, run "yarn install:native".',
+    'Skipping the native tests. To include them, run "pnpm install:native".',
   );
 }
 

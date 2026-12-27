@@ -1,6 +1,6 @@
 // Fails when a published package has a runtime dependency with a high or
 // critical advisory. It resolves the version ranges from the npm registry, as a
-// project that installs the packages does, instead of reading yarn.lock.
+// project that installs the packages does, instead of reading pnpm-lock.yaml.
 const { execFileSync, spawnSync } = require('node:child_process');
 const os = require('node:os');
 const path = require('node:path');

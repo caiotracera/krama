@@ -2,10 +2,10 @@
 
 Adds to the root `AGENTS.md`. The site is Next.js with Fumadocs, exported as static files to `out/`. The reasons are in `docs/decisions/0006-nextjs-and-fumadocs-for-the-docs.md`. Fumadocs changes often, so check <https://fumadocs.dev/llms.txt> instead of relying on memory.
 
-- It is not a workspace. Run the root install, then `yarn install:docs`. The `@kramaui/*` packages and `styled-components` come from the root `node_modules`, so do not add them to this `package.json`.
+- It is not a workspace. Run the root install, then `pnpm install:docs`. `package.json` links the `@kramaui/*` packages, and `styled-components` to the copy that `packages/yoga` uses, so that there is only one.
 - A page is an `.mdx` file in `content/` with a `title` and a `description`, listed in the `meta.json` of its folder. The file path is the address, so when you move a page, add a redirect to `vercel.json`, with a slash at the end of both addresses.
 - Import the library only in `components/live-example/library.jsx`. Another import would load it on the server, where it fails, or typecheck its source.
-- Check a change with `yarn build:docs`, then `yarn check:docs`. The second one opens every built page in Google Chrome (or in `CHROME_PATH`) and fails on an example that throws, a console error, an empty table or a broken internal link. Add addresses to check only those: `yarn check:docs /components/tag`.
+- Check a change with `pnpm build:docs`, then `pnpm check:docs`. The second one opens every built page in Google Chrome (or in `CHROME_PATH`) and fails on an example that throws, a console error, an empty table or a broken internal link. Add addresses to check only those: `pnpm check:docs /components/tag`.
 - Vercel deploys the site, as set in `vercel.json`: `main` to production, and a preview for each pull request that changes what `.github/scripts/changes.sh` counts as `docs`.
 
 ## In a page

@@ -63,8 +63,8 @@ const buildPage = async outdir => {
     logLevel: 'warning',
   });
   execFileSync(
-    'yarn',
-    ['-s', 'tailwindcss', '-i', 'styles.css', '-o', `${outdir}/styles.css`],
+    'pnpm',
+    ['exec', 'tailwindcss', '-i', 'styles.css', '-o', `${outdir}/styles.css`],
     { cwd: path.join(folder, '..'), stdio: ['ignore', 'ignore', 'inherit'] },
   );
   await copyFile(

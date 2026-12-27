@@ -17,12 +17,12 @@ built=$(grep -vE '\.test\.[jt]sx?$|/__snapshots__/|^packages/yoga/visual/' <<< "
 
 matches() { grep -qE "$1" <<< "$2" && echo true || echo false; }
 
-config='^(package\.json|yarn\.lock|lerna\.json|nx\.json|tsconfig\.json|babel\.config\.js|\.nvmrc)$|^plugins/|^scripts/(audit-packages|generate-d-ts)\.js$|^\.github/(workflows|actions|scripts)/'
+config='^(package\.json|pnpm-lock\.yaml|pnpm-workspace\.yaml|lerna\.json|nx\.json|tsconfig\.json|babel\.config\.js|\.nvmrc)$|^plugins/|^scripts/(audit-packages|generate-d-ts)\.js$|^\.github/(workflows|actions|scripts)/'
 libraries='^packages/(common|helpers|icons|illustrations|system|tokens|yoga)/'
 
 # The native tests cover all library code except the web implementations.
 not_web=$(grep -vE '^packages/yoga/(src/(.+/)?web|visual)/' <<< "$files" || true)
-native='^jest/|^packages/labnative/(package\.json|yarn\.lock)$'
+native='^jest/|^packages/labnative/(package\.json|pnpm-lock\.yaml|pnpm-workspace\.yaml)$'
 
 # The visual tests cover all library code except the native implementations.
 not_native=$(grep -vE '\.test\.[jt]sx?$|/__snapshots__/|/native/|\.native\.[jt]sx?$' <<< "$files" || true)

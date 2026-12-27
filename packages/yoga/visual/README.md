@@ -9,8 +9,8 @@ The baseline was recorded from the styled-components version. While components m
 You need Docker. The browser always runs in the Playwright image, because fonts and antialiasing depend on the machine. The first run downloads about 1 GB.
 
 ```bash
-yarn test:visual                       # every component
-yarn test:visual -g "(Tag|Button)$"    # some components
+pnpm test:visual                       # every component
+pnpm test:visual -g "(Tag|Button)$"    # some components
 ```
 
 When something fails, open `packages/yoga/visual/.output/report/index.html`. It shows the expected image, the new one and the difference, and lists the axe problems with the elements that have them. In CI, download the `visual-report` artifact of the run.
@@ -18,7 +18,7 @@ When something fails, open `packages/yoga/visual/.output/report/index.html`. It 
 ## Update the baseline on purpose
 
 ```bash
-yarn test:visual --update-snapshots=changed -g "Tag$"
+pnpm test:visual --update-snapshots=changed -g "Tag$"
 ```
 
 Then look at every changed image in `git diff` before you commit, and explain the change in the pull request. The command accepts whatever it finds, new accessibility problems too: check that no count in `accessibility.json` goes up. When you fix a problem, the test also fails until you update the file, so the list never gets out of date.

@@ -14,4 +14,4 @@
 
 <!-- What you ran and the result. Add screenshots for visual changes. Say what you did not test. -->
 
-- [ ] `yarn verify` exits 0
+- [ ] `pnpm verify` exits 0

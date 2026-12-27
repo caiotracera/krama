@@ -2,7 +2,7 @@ const { nativeInstalled } = require('./labnative');
 
 if (!nativeInstalled) {
   throw new Error(
-    'The native tests need the packages/labnative dependencies. Run "yarn install:native" first.',
+    'The native tests need the packages/labnative dependencies. Run "pnpm install:native" first.',
   );
 }
 
@@ -19,6 +19,8 @@ module.exports = {
   setupFilesAfterEnv: ['<rootDir>/jest/setup/native.js'],
   moduleDirectories: [
     '<rootDir>/node_modules',
+    // Before labnative, which has old published copies of the icons.
+    '<rootDir>/packages/yoga/node_modules',
     '<rootDir>/packages/labnative/node_modules',
   ],
   moduleNameMapper: {

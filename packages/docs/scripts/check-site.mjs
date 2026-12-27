@@ -3,7 +3,7 @@
  * does not catch: a live example that throws, any other error in the console,
  * an empty table, and a broken internal link.
  *
- * Usage: node scripts/check-site.mjs [address...], after `yarn build`.
+ * Usage: node scripts/check-site.mjs [address...], after `pnpm build`.
  * It needs Google Chrome, or CHROME_PATH with the path of another Chromium.
  */
 import fs from 'node:fs';

@@ -31,32 +31,32 @@ nvm use
 node -v
 ```
 
-### 3. Yarn and dependencies
+### 3. pnpm and dependencies
 
-The root [`package.json`](package.json) declares `packageManager` so Corepack resolves Yarn `1.22.x` automatically. Enable Corepack, verify Yarn resolves, and install dependencies with lifecycle scripts disabled:
+The root [`package.json`](package.json) declares `packageManager` so Corepack resolves the pinned pnpm version automatically. Enable Corepack, verify pnpm resolves, and install dependencies:
 
 ```bash
 corepack enable
-yarn -v
-yarn --ignore-scripts
+pnpm -v
+pnpm install
 ```
 
-> If you manage Node.js with `asdf`, run `asdf reshim nodejs` after `corepack enable` so the `yarn` shim picks up the Node version pinned in [`.nvmrc`](.nvmrc).
+> If you manage Node.js with `asdf`, run `asdf reshim nodejs` after `corepack enable` so the `pnpm` shim picks up the Node version pinned in [`.nvmrc`](.nvmrc).
 
-Dependencies are installed with `--ignore-scripts` to avoid running third-party lifecycle scripts by default.
+pnpm does not run third-party install scripts unless `allowBuilds` in [`pnpm-workspace.yaml`](pnpm-workspace.yaml) allows them.
 
 The React Native dependencies are not included, because Web work does not need them. To run the native tests or the `packages/labnative` app, install them too:
 
 ```bash
-yarn install:native
+pnpm install:native
 ```
 
 ### 4. Git hooks
 
-Turn on the git hooks once per clone. `--ignore-scripts` keeps Lefthook from doing it during the install:
+Turn on the git hooks once per clone. The install does not do it, because the install script of Lefthook is not allowed:
 
 ```bash
-yarn lefthook install
+pnpm lefthook install
 ```
 
 On each commit, [`lefthook.yml`](lefthook.yml) runs Biome on the staged files, adds its fixes to the commit, and stops the commit if an error is left.
@@ -66,8 +66,8 @@ On each commit, [`lefthook.yml`](lefthook.yml) runs Biome on the staged files, a
 The site in `packages/docs` has its own dependencies:
 
 ```bash
-yarn install:docs
-yarn dev:web
+pnpm install:docs
+pnpm dev:web
 ```
 
 Then open <http://localhost:3000>. Pull requests that change components or documentation also get a preview deployment on Vercel.
@@ -76,15 +76,15 @@ Then open <http://localhost:3000>. Pull requests that change components or docum
 
 1. Create a descriptive branch from `main` (for example, `fix/jest-dist-ignore` or `docs/update-setup`).
 2. Write commit messages following [Conventional Commits](https://www.conventionalcommits.org/) (for example, `feat:`, `fix:`, `chore:`, `docs:`).
-3. Verify locally before pushing. `yarn verify` runs lint, typecheck, and the tests related to your changes. It skips the native tests unless you ran `yarn install:native`. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
+3. Verify locally before pushing. `pnpm verify` runs lint, typecheck, and the tests related to your changes. It skips the native tests unless you ran `pnpm install:native`. See [AGENTS.md](AGENTS.md) for the repo map, commands, and conventions.
 
    ```bash
-   yarn verify
+   pnpm verify
    ```
 
-   If you changed a component or the documentation, also run `yarn build:docs` and `yarn check:docs`, which opens every page in Google Chrome.
+   If you changed a component or the documentation, also run `pnpm build:docs` and `pnpm check:docs`, which opens every page in Google Chrome.
 
-   If you changed how a Web component looks, also run `yarn test:visual`, which needs Docker. See [the visual tests](packages/yoga/visual/README.md).
+   If you changed how a Web component looks, also run `pnpm test:visual`, which needs Docker. See [the visual tests](packages/yoga/visual/README.md).
 
 4. Push your branch and open a pull request against `main` on [`caiotracera/krama`](https://github.com/caiotracera/krama/pulls):
    - Fill in the pull request template, and link any related issue (for example, `Closes #2`).

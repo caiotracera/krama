@@ -11,7 +11,8 @@
   "license": "MIT",
   "publishConfig": {
     "access": "public",
-    "directory": "dist"
+    "directory": "dist",
+    "linkDirectory": false
   },
   "main": "src/index.ts",
   "types": "src/index.ts",
@@ -20,14 +21,14 @@
     "url": "git+https://github.com/caiotracera/krama.git"
   },
   "scripts": {
-    "prebuild": "rm -rf ./dist && yarn tsc -p ./tsconfig.json",
-    "build": "yarn build:cjs && yarn build:esm && yarn build:native",
+    "prebuild": "rm -rf ./dist && pnpm tsc -p ./tsconfig.json",
+    "build": "pnpm build:cjs && pnpm build:esm && pnpm build:native",
     "build:cjs": "tsup --outDir dist/cjs --format=cjs",
     "build:esm": "tsup --format=esm --legacy-output",
     "build:native": "tsup src/**/*.svg --outDir dist/cjs/svg --format=cjs -- native",
-    "postbuild": "yarn build:types && yarn build:types:native",
+    "postbuild": "pnpm build:types && pnpm build:types:native",
     "build:types": "node ../../scripts/generate-d-ts.js src/index.ts",
-    "build:types:native": "yarn build:types --native",
+    "build:types:native": "pnpm build:types --native",
     "prepack": "node ../../scripts/prepare-publish.js"
   },
   "peerDependencies": {

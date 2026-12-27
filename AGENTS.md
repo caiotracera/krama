@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Krama is a React and React Native design system, a Yarn v1 + Lerna + Nx monorepo. Active work targets the Web library; native packages stay in the repo but their modernization is deferred. Everything in docs, code comments, issues and commits is English.
+Krama is a React and React Native design system, a pnpm + Lerna + Nx monorepo. Active work targets the Web library; native packages stay in the repo but their modernization is deferred. Everything in docs, code comments, issues and commits is English.
 
 ## Repo map
 
@@ -10,53 +10,57 @@ All packages live in `packages/` and are published under the `@kramaui/*` names.
 - `tokens` (`@kramaui/tokens`): design tokens (colors, spacing, fonts). Depends on `common`. Web components that moved to Tailwind CSS read them from `theme.css`, the others through the theme in `packages/yoga/src/Theme`. Change a value in both places: a test compares them.
 - `system` (`@kramaui/system`): styled-system style props. `helpers`: media and matcher helpers. `common`: small shared utilities.
 - `icons`, `illustrations`: SVG files in `src/svg`, exported through `ui.ts` and `flags.ts` (icons) or `index.ts` (illustrations). Add an `.svg` and its export line, do not hand-write components.
-- `docs` (`@kramaui/docs`): the documentation site, in Next.js and Fumadocs. Content is MDX in `packages/docs/content`. Like `labnative`, it is not a workspace: it has its own `yarn.lock`. See `packages/docs/AGENTS.md`.
-- `labnative`: React Native playground app, one page per component in `packages/labnative/pages`. It is not a workspace: it has its own `yarn.lock` and holds every native dependency, including those of the native tests.
+- `docs` (`@kramaui/docs`): the documentation site, in Next.js and Fumadocs. Content is MDX in `packages/docs/content`. Like `labnative`, it is not a workspace: it has its own `pnpm-lock.yaml`. See `packages/docs/AGENTS.md`.
+- `labnative`: React Native playground app, one page per component in `packages/labnative/pages`. It is not a workspace: it has its own `pnpm-lock.yaml` and holds every native dependency, including those of the native tests.
+
+A new package goes in the list in `pnpm-workspace.yaml`.
 
 The reasons behind the fork, the styling engine and the tooling are in `docs/decisions/`. Read them before you replace any of those.
 
 ## Setup
 
-Node comes from `.nvmrc`. Yarn is v1 and resolves through Corepack (`packageManager` in `package.json`).
+Node comes from `.nvmrc`. pnpm resolves through Corepack (`packageManager` in `package.json`).
 
 ```bash
 corepack enable
-yarn --ignore-scripts
+pnpm install
 ```
 
-Run `yarn lefthook install` once per clone to turn on the pre-commit hook in `lefthook.yml`. It runs Biome on the staged files and adds its fixes to the commit.
+pnpm fails the install when a dependency has an install script that is neither allowed nor refused. Review it and add an `allowBuilds` entry in the `pnpm-workspace.yaml` of that install.
 
-The install above is all that Web work needs to lint, test and build, native files included. To run the native tests or labnative, also run `yarn install:native`. Without it, `yarn test` and `yarn verify` skip the native tests and say so, so run it before you change native or shared code.
+Run `pnpm lefthook install` once per clone to turn on the pre-commit hook in `lefthook.yml`. It runs Biome on the staged files and adds its fixes to the commit.
+
+The install above is all that Web work needs to lint, test and build, native files included. To run the native tests or labnative, also run `pnpm install:native`. Without it, `pnpm test` and `pnpm verify` skip the native tests and say so, so run it before you change native or shared code.
 
 ## Commands
 
 Run from the repo root.
 
 ```bash
-yarn verify                                  # definition of done, see below
-yarn lint:all                                # Biome over the repo: lint and format
-yarn lint:fix                                # apply the safe Biome fixes and format
-yarn typecheck                               # tsc --noEmit
-yarn typecheck:dist                          # typecheck the built types, after build:packages
-yarn test packages/yoga/src/Tag              # tests for one path
-yarn install:native                          # install the native dependencies (optional)
-yarn test:native packages/yoga/src/Tag       # native tests, need install:native
-yarn test:visual                             # compare the Web components with saved images, needs Docker
-yarn build:tokens                            # build one package (build:yoga, build:system, ...)
-yarn pack:packages                           # build and pack what npm would get, into .packs/
-yarn audit:packages                          # security audit of what the published packages install
-yarn new MyComponent                         # scaffold a component, see "Adding a component"
-yarn dev:web                                 # dev server of the docs site, needs install:docs
-yarn install:docs                            # install the dependencies of the docs site
-yarn build:docs                              # typecheck and build the docs site
-yarn check:docs                              # open every built page: links and live examples
+pnpm verify                                  # definition of done, see below
+pnpm lint:all                                # Biome over the repo: lint and format
+pnpm lint:fix                                # apply the safe Biome fixes and format
+pnpm typecheck                               # tsc --noEmit
+pnpm typecheck:dist                          # typecheck the built types, after build:packages
+pnpm test packages/yoga/src/Tag              # tests for one path
+pnpm install:native                          # install the native dependencies (optional)
+pnpm test:native packages/yoga/src/Tag       # native tests, need install:native
+pnpm test:visual                             # compare the Web components with saved images, needs Docker
+pnpm build:tokens                            # build one package (build:yoga, build:system, ...)
+pnpm pack:packages                           # build and pack what npm would get, into .packs/
+pnpm audit:packages                          # security audit of what the published packages install
+pnpm new MyComponent                         # scaffold a component, see "Adding a component"
+pnpm dev:web                                 # dev server of the docs site, needs install:docs
+pnpm install:docs                            # install the dependencies of the docs site
+pnpm build:docs                              # typecheck and build the docs site
+pnpm check:docs                              # open every built page: links and live examples
 ```
 
-`yarn test` builds the workspace packages first (`pretest`), so the first run is slow. Run a path or a small set tied to your change, never the whole suite locally. CI runs the full suite.
+`pnpm test` builds the workspace packages first (`pretest`), so the first run is slow. Run a path or a small set tied to your change, never the whole suite locally. CI runs the full suite.
 
 ## Definition of done
 
-`yarn verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/main`. Any lint, type or test error makes it exit non-zero.
+`pnpm verify` exits 0. It runs lint, typecheck, and the tests related to files changed since `origin/main`. Any lint, type or test error makes it exit non-zero.
 
 CI runs the same lint and typecheck, the full Web test suite, the native tests when native or shared code changes, the visual tests when Web or shared code changes, and the builds your files affect. The `changes`, `checks`, `visual`, `build_packages` and `build_docs` jobs must pass to merge. Update the branch rule when you add or rename a job.
 
@@ -75,7 +79,7 @@ CI runs the same lint and typecheck, the full Web test suite, the native tests w
 
 ## Adding a component
 
-Use the `add-component` skill in `.claude/skills/add-component/SKILL.md`. It documents what `yarn new` generates and the steps it leaves manual.
+Use the `add-component` skill in `.claude/skills/add-component/SKILL.md`. It documents what `pnpm new` generates and the steps it leaves manual.
 
 ## Package entry points
 
@@ -84,7 +88,7 @@ In the workspace, `main` and `types` point to `src`, so the docs, Jest and labna
 ## Boundaries
 
 - Never edit build output (`dist/`, `.nx/`, `coverage/`) by hand. Rebuild instead.
-- Never hand-edit `yarn.lock`. Change `package.json` and run `yarn --ignore-scripts`. For `packages/labnative` and `packages/docs`, add `--cwd` with the folder.
+- Never hand-edit `pnpm-lock.yaml`. Change `package.json` and run `pnpm install`. For `packages/labnative` and `packages/docs`, add `--dir` with the folder.
 - Renovate updates the dependencies weekly, as set in `renovate.json`. It leaves out `packages/labnative`, and major versions wait for approval in its Dependency Dashboard issue.
 - Do not add dependencies for a few lines of code.
 - Native-only dependencies go in `packages/labnative/package.json`. If published code of a package imports one, also list it there as an optional peer dependency.
