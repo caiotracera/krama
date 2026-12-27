@@ -29,6 +29,6 @@ not_native=$(grep -vE '\.test\.[jt]sx?$|/__snapshots__/|/native/|\.native\.[jt]s
 
 echo "code=$(matches . "$files")"
 echo "packages=$(matches "$config|$libraries" "$built")"
-echo "docs=$(matches "$config|$libraries|^packages/(doc|docs)/" "$built")"
+echo "docs=$(matches "$config|$libraries|^packages/docs/" "$built")"
 echo "native=$(matches "$config|$libraries|$native" "$not_web")"
 echo "visual=$(matches "$config|$libraries" "$not_native")"

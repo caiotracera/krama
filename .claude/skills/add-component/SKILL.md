@@ -14,7 +14,7 @@ description: Add a new component to the Krama library (web, native, or both). Us
 
 - `packages/yoga/src/<Name>/` for web: `index.ts` and a `web/` folder with `<Name>.tsx`, `index.ts` and a test. The component uses Tailwind CSS and TypeScript.
 - `packages/yoga/src/<Name>/` for native: `index.native.js`, `<Name>.theme.js` and a `native/` folder with `<Name>.jsx`, `index.js` and a snapshot test. The component uses styled-components.
-- `packages/doc/content/components/components/<name>/`: an `index.mdx` plus web and native doc pages.
+- `packages/docs/content/components/<name>.mdx`: the documentation page, with a tab for each platform.
 - `packages/labnative/pages/<Name>.jsx`: the native playground page.
 - Export lines in `packages/yoga/src/index.ts`, `packages/yoga/src/index.native.js` and `packages/labnative/pages/index.js`.
 
@@ -24,9 +24,9 @@ description: Add a new component to the Krama library (web, native, or both). Us
 2. Web: describe each prop in a comment on its type. The documentation shows it. Reuse the helpers in `packages/yoga/src/shared/types.d.ts`.
 3. Native: implement the stub and its `propTypes`. It reads `components.<name>` from the theme, which does not exist yet and fails lint until you use or remove it. Fill `<Name>.theme.js` with values from `@kramaui/tokens` and register it in `packages/yoga/src/Theme/theme/componentThemes.js`.
 4. Write real tests beside the generated ones. Web uses `@testing-library/react`, native uses `@testing-library/react-native` (`toJSON()`, no `container`).
-5. Fill the doc MDX pages with props, defaults, and what is available on web and native. Look at `packages/doc/content/components/components/tag` for the shape.
+5. Fill the documentation page with a description, examples, and what is available on web and native. The props table comes from the types of a web component and the `propTypes` of a native one. Look at `packages/docs/content/components/divider.mdx` for the shape, and run `yarn build:docs` and `yarn check:docs`. The page appears at the end of the side menu until you list it in `meta.json`.
 6. For a web component, add `packages/yoga/visual/examples/<Name>.jsx` and record its images, as `packages/yoga/visual/README.md` explains.
-7. If the component is web-only or native-only, delete the other platform's folder, entry file, doc page and export line.
+7. If the component is web-only or native-only, delete the other platform's folder, entry file, documentation tab and export line.
 
 ## Verify
 

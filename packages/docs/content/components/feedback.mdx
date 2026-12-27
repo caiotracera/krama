@@ -1,0 +1,168 @@
+---
+title: Feedback
+description: A screen that tells the user about success, information or attention
+---
+
+## Reference
+
+This screen can be used to give feedback to the user of success, information, or attention.
+
+## Usage
+
+### Success variant
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Informative variant
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="informative"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Attention variant
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="attention"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Delayed variant
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="delayed"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### With Caption
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.Caption>Caption description here</Feedback.Caption>
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Only with primary button
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+  </Feedback>
+</Box>
+```
+
+### Without buttons
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    title="Welcome to Krama, Feedback."
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  />
+</Box>
+```
+
+### Overriding title props
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+  >
+    <Feedback.Title as="h1">Welcome to Krama, Feedback.</Feedback.Title>
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Not centered vertically
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    description="Enjoy your membership! Access thousands of gyms, studios and wellness  app."
+    center={false}
+  >
+    <Feedback.Title as="h1">Welcome to Krama, Feedback.</Feedback.Title>
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+### Multiple paragraphs in description
+
+Use an array of strings to render multiple paragraphs (each string becomes a separate Body1 block).
+
+```jsx live
+<Box h={611} w="100%">
+  <Feedback
+    variant="success"
+    title="Welcome to Krama, Feedback."
+    description={[
+      'Enjoy your membership! Access thousands of gyms, studios and wellness app.',
+      'Track your wellbeing journey and discover new activities every week.',
+      'Need help? Reach out to our support anytime.'
+    ]}
+  >
+    <Feedback.PrimaryButton>Ok</Feedback.PrimaryButton>
+    <Feedback.SecondaryButton>Cancel</Feedback.SecondaryButton>
+  </Feedback>
+</Box>
+```
+
+## Props
+
+<PropsTable component="Feedback" platform="web" />

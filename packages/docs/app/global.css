@@ -81,7 +81,14 @@ html > body {
     vertical-align: baseline;
   }
 
-  /* The Gatsby site sets this too. */
+  .example-preview .example-canvas {
+    display: flex;
+    align-items: center;
+    /* safe: content that is too wide starts at the edge, to scroll to it. */
+    justify-content: safe center;
+  }
+
+  /* The components are designed with it, as the visual tests also set it. */
   .example-preview :where(*) {
     box-sizing: border-box;
   }

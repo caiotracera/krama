@@ -1,0 +1,57 @@
+---
+title: Flex
+description: The style props for flexbox layouts
+---
+
+```jsx live noInline
+const Stack = styled.div`
+  width: 140px;
+  height: 110px;
+  border: 1px solid #ccc;
+  padding: 4px;
+
+  ${display}
+  ${flexes}
+`;
+
+const Item = styled.div`
+  background-color: lavender;
+  padding: 4px;
+
+  ${order}
+`;
+
+render(() => {
+  return (
+    <Stack
+      d="flex"
+      flexDirection="column"
+      alignItems="center"
+      justifyContent="space-around"
+    >
+      <Item order={0}>Making</Item>
+      <Item order={2}>wellbeing</Item>
+      <Item order={1}>universal</Item>
+    </Stack>
+  );
+});
+```
+
+The `flexes` module has all the props listed below
+
+| Module           | Prop             | CSS Property      |
+| ---------------- | ---------------- | ----------------- |
+| `flex`           | `flex`           | `flex`            |
+| `flexBasis`      | `flexBasis`      | `flex-basis`      |
+| `flexFlow`       | `flexFlow`       | `flex-flow`       |
+| `flexGrow`       | `flexGrow`       | `flex-grow`       |
+| `flexShrink`     | `flexShrink`     | `flex-shrink`     |
+| `flexWrap`       | `flexWrap`       | `flex-wrap`       |
+| `flexDirection`  | `flexDirection`  | `flex-direction`  |
+| `alignItems`     | `alignItems`     | `align-items`     |
+| `alignContent`   | `alignContent`   | `align-content`   |
+| `alignSelf`      | `alignSelf`      | `align-self`      |
+| `justifyContent` | `justifyContent` | `justify-content` |
+| `justifySelf`    | `justifySelf`    | `justify-self`    |
+| `order`          | `order`          | `order`           |
+| `gap`            | `gap`            | `gap`             |

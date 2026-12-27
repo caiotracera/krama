@@ -7,7 +7,6 @@
       "!packages/labnative/android",
       "!packages/labnative/ios",
       "!packages/labnative/metro.config.js",
-      "!packages/doc/content",
       "!**/CHANGELOG.md",
       "!**/*.svg"
     ]
@@ -54,7 +53,7 @@
       "css": { "parser": { "tailwindDirectives": true } }
     },
     {
-      "includes": ["packages/*/src/**", "!packages/doc/**", "!**/*.test.*"],
+      "includes": ["packages/*/src/**", "!**/*.test.*"],
       "linter": {
         "rules": {
           "correctness": { "noUndeclaredDependencies": "error" }

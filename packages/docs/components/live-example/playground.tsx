@@ -30,14 +30,15 @@ export default function Playground({ code, noInline }: PlaygroundProps) {
 
   return (
     <LiveProvider code={code} scope={scope} noInline={noInline}>
-      <div className="not-prose my-6 overflow-hidden rounded-xl border">
+      <div className="live-example not-prose my-6 rounded-xl border">
+        {/* Visible on large screens, so that a menu can open over the code. */}
         <div
-          className={`example-preview overflow-x-auto p-6 text-(--krama-staminaNew) sm:p-10 ${
+          className={`example-preview overflow-x-auto rounded-t-xl p-6 text-(--krama-staminaNew) sm:p-10 lg:overflow-visible ${
             dark ? 'bg-(--krama-staminaNew)' : 'bg-(--krama-white)'
           }`}
         >
           <Theme>
-            <LivePreview />
+            <LivePreview className="example-canvas" />
           </Theme>
         </div>
         <button
@@ -48,9 +49,9 @@ export default function Playground({ code, noInline }: PlaygroundProps) {
         >
           Dark background
         </button>
-        <LiveError className="overflow-x-auto bg-fd-error/10 px-4 py-3 font-mono text-xs text-fd-error" />
+        <LiveError className="example-error overflow-x-auto bg-fd-error/10 px-4 py-3 font-mono text-xs text-fd-error" />
         {/* The colors of the default theme of the editor, Night Owl. */}
-        <div className="bg-[#011627] font-mono text-[13px]">
+        <div className="overflow-hidden rounded-b-xl bg-[#011627] font-mono text-[13px]">
           <Imports />
           <LiveEditor />
         </div>

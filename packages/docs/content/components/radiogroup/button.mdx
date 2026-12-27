@@ -1,0 +1,59 @@
+---
+title: RadioGroup.Button
+description: Radio options with the looks of a button
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live noInline
+render(() => {
+  const [selectedValue, setSelectedValue] = useState('now');
+
+  return (
+    <RadioGroup
+      name="openning"
+      selectedValue={selectedValue}
+      onChange={({ target: { value } }) => setSelectedValue(value)}
+    >
+      <RadioGroup.Button value="24h">24 hours</RadioGroup.Button>
+      <RadioGroup.Button value="now">Open now</RadioGroup.Button>
+      <RadioGroup.Button value="sundays">At Sundays</RadioGroup.Button>
+    </RadioGroup>
+  );
+});
+```
+
+### Props
+
+<PropsTable component="RadioGroup" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+`<RadioGroup.Button />` creates a button instead of a radio default looks, be sure to use `<RadioGroup.Button />` as `<RadioGroup />` children so it inherit default spacing, border and color palette tokens.
+
+### Usage
+
+```jsx
+<RadioGroup selectedValue={'now'}>
+  <RadioGroup.Button value="24h">24 hours</RadioGroup.Button>
+  <RadioGroup.Button value="now">Open now</RadioGroup.Button>
+  <RadioGroup.Button value="sundays">At Sundays</RadioGroup.Button>
+</RadioGroup>
+```
+
+### Props
+
+<PropsTable component="RadioGroup" platform="native" />
+
+</Platform>
+</Platforms>

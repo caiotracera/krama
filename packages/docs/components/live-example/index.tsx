@@ -1,10 +1,9 @@
 'use client';
 
-import { lazy, type ReactNode, Suspense, useSyncExternalStore } from 'react';
+import { lazy, type ReactNode, Suspense } from 'react';
+import { useIsBrowser } from '@/lib/use-is-browser';
 
 const Playground = lazy(() => import('./playground'));
-
-const subscribe = () => () => {};
 
 type LiveExampleProps = {
   code: string;
@@ -16,16 +15,13 @@ type LiveExampleProps = {
 
 /** An editable example. It runs only in the browser: the library needs `document`. */
 export function LiveExample({ children, ...props }: LiveExampleProps) {
-  const isBrowser = useSyncExternalStore(
-    subscribe,
-    () => true,
-    () => false,
-  );
+  // scripts/check-site.mjs waits until nothing is loading.
+  const loading = <div data-loading>{children}</div>;
 
-  if (!isBrowser) return children;
+  if (!useIsBrowser()) return loading;
 
   return (
-    <Suspense fallback={children}>
+    <Suspense fallback={loading}>
       <Playground {...props} />
     </Suspense>
   );

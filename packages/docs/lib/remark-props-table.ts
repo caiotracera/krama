@@ -58,6 +58,19 @@ export const remarkPropsTable = (): Transformer<Root, Root> => (tree, file) => {
     }
 
     const { props } = getComponentProps(component, platform);
+
+    if (!props.length) {
+      const value = 'This component has no props of its own.';
+
+      parent.children[index] = {
+        type: 'paragraph',
+        children: [{ type: 'text', value }],
+        position: node.position,
+      };
+      replaceSource(file, parent.children[index], value);
+      return undefined;
+    }
+
     const rows = [
       HEADER.map((value): PhrasingContent[] => [{ type: 'text', value }]),
       ...props.map(cells),

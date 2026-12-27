@@ -1,0 +1,47 @@
+---
+title: Getting started
+description: Use the decisions of the theme as style props
+---
+
+We use tokens as our options and our theme is built based on these options. We name
+it as a **decision**.
+
+To make the usage of our decisions easier, we created the package
+`@kramaui/system`
+
+## Installing
+
+```bash
+yarn add @kramaui/system
+
+# or
+
+npm install @kramaui/system
+```
+
+## Usage
+
+As a shorthand for all our system properties, we use the `system` module:
+
+```jsx
+import styled from 'styled-components';
+import { ThemeProvider } from '@kramaui/react';
+import { system } from '@kramaui/system';
+
+const Hero = styled.div`
+  ${system}
+`;
+
+const App = () => (
+  <ThemeProvider>
+    <Hero
+      border="small"
+      padding="small"
+      borderRadius="small"
+      color="feedback.success.dark"
+    >
+      Making wellbeing universal
+    </Hero>
+  </ThemeProvider>
+);
+```

@@ -1,28 +1,11 @@
-const { indexMdx, webMdx, nativeMdx, labNative } = require('../templates');
-const { createDirectory, createFile } = require('../utils');
+const { doc, labNative } = require('../templates');
+const { createFile } = require('../utils');
 
-const createWebDoc = (name, { doc: { web } }, platform) => {
-  const lowerCasedName = name.toLowerCase();
+/** Without a platform, the page has one tab for Web and one for Native. */
+const createDoc = (name, { doc: { page } }, platform) =>
+  createFile(page, doc(name, platform));
 
-  createDirectory([web]);
-
-  createFile(`${web}/index.mdx`, indexMdx(name, platform));
-  if (!platform) {
-    createFile(`${web}/${lowerCasedName}-web.mdx`, webMdx(name));
-  }
-};
-
-const createNativeDoc = (name, { doc: { web, native } }, platform) => {
-  const lowerCasedName = name.toLowerCase();
-
-  createDirectory([web]);
-
-  createFile(`${web}/index.mdx`, indexMdx(name, platform));
-  if (!platform) {
-    createFile(`${web}/${lowerCasedName}-native.mdx`, nativeMdx(name));
-  }
-
+const createLabNativePage = (name, { doc: { native } }) =>
   createFile(`${native}/${name}.jsx`, labNative(name));
-};
 
-module.exports = { createWebDoc, createNativeDoc };
+module.exports = { createDoc, createLabNativePage };

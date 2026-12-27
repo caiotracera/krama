@@ -22,7 +22,7 @@ module.exports = {
     '!<rootDir>/packages/**/babel.config.js',
     '!<rootDir>/**/node_modules/**',
     '!<rootDir>/packages/labnative/**',
-    '!<rootDir>/packages/doc/**',
+    '!<rootDir>/packages/docs/**',
     '!<rootDir>/packages/yoga/visual/**',
   ],
   rootDir: '../../',

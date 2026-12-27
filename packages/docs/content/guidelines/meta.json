@@ -1,0 +1,5 @@
+{
+  "title": "Guidelines",
+  "root": true,
+  "pages": ["typography", "tokens"]
+}

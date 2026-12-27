@@ -1,0 +1,107 @@
+---
+title: Icon
+description: A wrapper that sets the color, size and stroke of an icon with tokens
+---
+
+The Icon works as a wrapper for our icons abstracting color, size and stroke
+usage, which are all received as strings representing a spacing token name.
+
+## Reference
+
+- Refer to [Icons](/components/icons) to check already existing icons which can be used in
+  conjunction with this component.
+- Refer to [spacing](/guidelines/tokens/spacing) tokens to check possible
+  string values for both width and height dimensions.
+- Refer to [colors](/guidelines/tokens/colors) tokens to check possible string
+  values for both fill and stroke properties.
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Basic usage
+
+```jsx live
+<Icon as={Accessibility} />
+```
+
+### Usage with custom size, fill and stroke
+
+```jsx live
+<>
+  <Icon
+    as={AlertCircle}
+    width="medium"
+    height="medium"
+    fill="energy"
+  />
+  <Icon as={Home} size="medium" fill="hope" />
+</>
+```
+
+### Usage with system props
+
+```jsx live
+<>
+  <Icon
+    as={AlertCircle}
+    size="medium" 
+    margin="medium"
+    fill="energy"
+  />
+  <Icon as={Home} size="medium" fill="hope" />
+</>
+```
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Basic usage
+
+```jsx
+<>
+  <Icon as={Accessibility} />
+</>
+```
+
+### Usage with custom size, fill and stroke
+
+```jsx
+<>
+  <Icon
+    as={AlertCircle}
+    width="medium"
+    height="medium"
+    fill="energy"
+    stroke="energy"
+  />
+  <Icon as={Home} size="medium" fill="hope" />
+</>
+```
+
+### Usage with system props
+
+```jsx
+<>
+  <Icon
+    as={AlertCircle}
+    size="medium"
+    margin="medium"
+    fill="energy"
+    stroke="energy"
+  />
+  <Icon as={Home} size="medium" fill="hope" />
+</>
+```
+
+</Platform>
+</Platforms>
+
+## Props
+
+The Icon component also has support for system props as you can see in [our system](/system/getting-started)
+
+<PropsTable component="Icon" platform="web" />

@@ -1,1 +1,0 @@
-# Krama Design System Documentation

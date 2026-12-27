@@ -7,10 +7,10 @@
   ],
   "description": [
     "The repository is a GitHub fork, which Renovate skips unless forkProcessing is enabled.",
-    "ignorePaths: phase 3 replaces the Gatsby site, and the native modernization is deferred."
+    "ignorePaths: the native modernization is deferred."
   ],
   "forkProcessing": "enabled",
-  "ignorePaths": ["packages/doc/**", "packages/labnative/**"],
+  "ignorePaths": ["packages/labnative/**"],
   "timezone": "Europe/Lisbon",
   "schedule": ["* 0-6 * * 1"],
   "prConcurrentLimit": 5,
@@ -59,12 +59,6 @@
       "description": "Peer ranges are part of the public API of the packages. Change them by hand.",
       "matchManagers": ["npm"],
       "matchDepTypes": ["peerDependencies"],
-      "enabled": false
-    },
-    {
-      "description": "The Gatsby 2 site in packages/doc fixes the versions of these two. The new site has its own.",
-      "matchFileNames": ["!packages/docs/**"],
-      "matchPackageNames": ["react-dom", "sharp"],
       "enabled": false
     }
   ]

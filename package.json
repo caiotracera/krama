@@ -1,7 +1,7 @@
 {
   "scripts": {
     "audit:packages": "node ./scripts/audit-packages.js",
-    "clean": "lerna clean -y && rm -rf .nx packages/*/dist packages/labnative/node_modules packages/docs/node_modules packages/docs/.next packages/docs/out && yarn --cwd packages/doc gatsby clean",
+    "clean": "lerna clean -y && rm -rf .nx packages/*/dist packages/labnative/node_modules packages/docs/node_modules packages/docs/.next packages/docs/out",
     "install:native": "yarn --cwd packages/labnative --ignore-scripts --frozen-lockfile",
     "install:docs": "yarn --cwd packages/docs --ignore-scripts --frozen-lockfile",
     "typecheck": "tsc --noEmit",
@@ -9,20 +9,19 @@
     "verify": "yarn -s lint:all && yarn -s typecheck && yarn -s test --changedSince=origin/main --silent",
     "test": "NODE_ENV=test jest --config=./jest/config/config.js",
     "test:coverage": "NODE_ENV=test jest --config=./jest/config/config.js --coverage --ci",
-    "pretest": "lerna run prebuild --ignore=@kramaui/doc",
+    "pretest": "lerna run prebuild",
     "test:native": "NODE_ENV=test jest --config=./jest/config/native.js",
     "test:helpers": "NODE_ENV=test jest --config=./jest/config/helpers.js",
     "test:system": "NODE_ENV=test jest --config=./jest/config/system.js",
     "test:web": "NODE_ENV=test jest --config=./jest/config/web.js",
     "test:visual": "node ./packages/yoga/visual/run.mjs",
-    "dev:web": "lerna run dev --scope=@kramaui/doc --stream",
+    "dev:web": "yarn dev:docs",
     "dev:docs": "yarn --cwd packages/docs dev",
     "dev:native:android": "yarn --cwd packages/labnative android",
     "dev:native:ios": "yarn --cwd packages/labnative ios",
     "lint": "biome check --error-on-warnings",
     "lint:fix": "biome check --write",
     "lint:yoga": "yarn lint packages/yoga",
-    "lint:doc": "yarn lint packages/doc",
     "lint:docs": "yarn lint packages/docs",
     "lint:labnative": "yarn lint packages/labnative",
     "lint:tokens": "yarn lint packages/tokens",
@@ -33,9 +32,9 @@
     "build:helpers": "lerna run build --scope=@kramaui/helpers --stream",
     "build:common": "lerna run build --scope=@kramaui/common --stream",
     "build:tokens": "lerna run build --scope=@kramaui/tokens --stream",
-    "build:doc": "lerna run build --scope=@kramaui/doc --stream",
     "build:docs": "yarn --cwd packages/docs build",
-    "build:packages": "lerna run build --ignore=@kramaui/doc --stream",
+    "check:docs": "node ./packages/docs/scripts/check-site.mjs",
+    "build:packages": "lerna run build --stream",
     "build:system": "lerna run build --scope=@kramaui/system --stream",
     "pack:packages": "lerna run prepack && rm -rf .packs && mkdir .packs && lerna exec --no-private -- npm pack ./dist --pack-destination ../../.packs",
     "build": "lerna run build --stream --parallel",
@@ -62,7 +61,6 @@
     "babel-plugin-import-glob": "^2.0.0",
     "babel-plugin-module-resolver": "^3.2.0",
     "commander": "^11.0.0",
-    "core-js": "^2.6.5",
     "esbuild": "^0.18.2",
     "esbuild-plugin-replace": "^1.4.0",
     "fs-extra": "^11.2.0",
@@ -73,6 +71,7 @@
     "lefthook": "^2.3.3",
     "lerna": "^9.0.0",
     "metro-react-native-babel-preset": "^0.67.0",
+    "react": "18.2.0",
     "react-dom": "^18.0.0",
     "tsup": "^7.1.0",
     "typescript": "5.9.3",
@@ -80,7 +79,6 @@
   },
   "workspaces": [
     "packages/common",
-    "packages/doc",
     "packages/helpers",
     "packages/icons",
     "packages/illustrations",
@@ -89,7 +87,6 @@
     "packages/yoga"
   ],
   "resolutions": {
-    "sharp": "0.29.0",
     "semver": "^7.7.0"
   }
 }

@@ -1,0 +1,78 @@
+---
+title: Input.Phone
+description: Lets users enter and edit telephone numbers contextualized to their country
+---
+
+Input.Phone let users enter and edit telephone numbers contextualized to their country.
+
+## Default
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+
+  return (
+    <Input.Phone
+      defaultCountry="br"
+      label="Mobile number"
+      value={value}
+      onChange={(value = '') => {
+        const newValue = value.length > 0 ? `+${value}` : '';
+        setValue(newValue);
+      }}
+      helper={'This is an helper text'}
+    />
+  );
+});
+```
+
+## With countries props for filtering countries
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+  const countries = ['br', 'pt'];
+  return (
+    <Input.Phone
+      defaultCountry="br"
+      label="Mobile number"
+      value={value}
+      countries={countries}
+      onChange={(value = '') => {
+        const newValue = value.length > 0 ? `+${value}` : '';
+        setValue(newValue);
+      }}
+      helper={'This is an helper text'}
+    />
+  );
+});
+```
+
+## with custom event, eg:onblur
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+  const countries = ['br', 'pt'];
+  return (
+    <Input.Phone
+      defaultCountry="br"
+      label="Mobile number"
+      value={value}
+      onBlur={() => {
+        console.log('custom onblur event');
+      }}
+      countries={countries}
+      onChange={(value = '') => {
+        const newValue = value.length > 0 ? `+${value}` : '';
+        setValue(newValue);
+      }}
+      helper={'This is an helper text'}
+    />
+  );
+});
+```
+
+## Props
+
+<PropsTable component="Input" platform="web" />

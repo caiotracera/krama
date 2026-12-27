@@ -1,0 +1,55 @@
+---
+title: Input
+description: Inputs let users enter and edit text
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Usage
+
+```jsx live noInline
+render(() => {
+  const [value, setValue] = useState('');
+
+  return (
+    <Input
+      label="Find an activity"
+      helper="Helper text"
+      maxLength={20}
+      value={value}
+      onChange={e => setValue(e.target.value)}
+      onClean={cleaned => setValue(cleaned)}
+    />
+  );
+});
+```
+
+### Props
+
+<PropsTable component="Input" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Input extends from
+[TextInput](https://facebook.github.io/react-native/docs/textinput) component.
+
+### Usage
+
+```jsx
+<Input label="Find an activity" helper="Helper text" maxLength={20} />
+```
+
+### Props
+
+<PropsTable component="Input" platform="native" />
+
+</Platform>
+</Platforms>

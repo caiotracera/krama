@@ -5,8 +5,8 @@ const {
   createNativeComponent,
   createWebTest,
   createNativeTest,
-  createWebDoc,
-  createNativeDoc,
+  createDoc,
+  createLabNativePage,
   createComponentTheme,
 } = require('./creators');
 
@@ -16,24 +16,25 @@ const cli = ({ name, web, native }) => {
   if (web) {
     createWebComponent(name, paths);
     createWebTest(name, paths);
-    createWebDoc(name, paths, 'web');
+    createDoc(name, paths, 'web');
     editIndexFiles(name, paths, 'web');
   }
 
   if (native) {
     createNativeComponent(name, paths);
     createNativeTest(name, paths);
-    createNativeDoc(name, paths, 'native');
+    createDoc(name, paths, 'native');
+    createLabNativePage(name, paths);
     editIndexFiles(name, paths, 'native');
   }
 
   if (!web && !native) {
     createWebComponent(name, paths);
     createWebTest(name, paths);
-    createWebDoc(name, paths);
     createNativeComponent(name, paths);
     createNativeTest(name, paths);
-    createNativeDoc(name, paths);
+    createDoc(name, paths);
+    createLabNativePage(name, paths);
     editIndexFiles(name, paths);
   }
 

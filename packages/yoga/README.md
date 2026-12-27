@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../doc/src/images/krama-banner.png" alt="Krama" />
+  <img src="../../docs/brand/krama-banner.png" alt="Krama" />
 </p>
 
 [![All Contributors](https://img.shields.io/badge/all_contributors-4-orange.svg?style=flat-square)](#contributors)

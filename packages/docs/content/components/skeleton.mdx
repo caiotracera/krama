@@ -1,0 +1,77 @@
+---
+title: Skeleton
+description: A preview of the content, shown before the data is loaded
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+The `Skeleton` component displays a preview of a content right before the data is loaded. Using this component you can reduce the user perception of slow loading since your component data may not be immediately available. With it the data is shown incrementally on the screen.
+
+With this resource available we suggest that you avoid the use of Progress components (spinners).
+
+#### Circular
+
+```jsx live
+<Skeleton type="circular" width={48} height={48} />
+```
+
+#### Rectangular
+
+```jsx live
+<Skeleton type="rectangular" width={400} height={200} />
+```
+
+#### Text
+
+```jsx live
+<Skeleton type="text" variant="h1" width={500} />
+```
+
+The text type can receive a prop called `variant`, that can be one of the following values:
+
+- `h1` - 56px height;
+- `h2` - 48px height;
+- `h3` - 40px height;
+- `h4` - 32px height;
+- `h5` - 28px height;
+- `body1` - 24px height;
+- `body2` - 20px height;
+- `overline` - 16px height;
+- `exception` - 12px height;
+
+#### Background
+
+```jsx live
+<Skeleton type="text" variant="h1" width={500} color="secondary"/>
+```
+
+### Props
+
+<PropsTable component="Skeleton" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<Skeleton />` description
+
+### Usage
+
+```jsx
+<Skeleton />
+```
+
+### Props
+
+<PropsTable component="Skeleton" platform="native" />
+
+</Platform>
+</Platforms>

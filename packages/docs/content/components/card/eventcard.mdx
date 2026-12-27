@@ -1,0 +1,71 @@
+---
+title: EventCard
+description: Event Card are used to apply a container around a related grouping of information about events
+---
+
+<Platforms>
+<Platform name="Web">
+
+## Web
+
+### Reference
+
+Krama `<EventCard />` is used to apply a container around a related
+grouping of information about events.
+
+### Usage
+
+```jsx live
+<EventCard
+  style={{ width: 250 }}
+  event={{
+    name: 'Yoga Class',
+    place: 'Krama - Live the Mission',
+    time: '19 am',
+  }}
+  date={{
+    day: '19',
+    dayOfWeek: 'thu',
+    month: 'dez',
+  }}
+/>
+```
+
+### Props
+
+<PropsTable component="EventCard" platform="web" />
+
+</Platform>
+<Platform name="Native">
+
+## Native
+
+### Reference
+
+Krama `<EventCard />` is used to apply a container around a related
+grouping of information about events.
+
+### Usage
+
+```jsx
+<EventCard
+  style={{ width: 250 }}
+  event={{
+    name: 'Yoga Class',
+    place: 'Krama - Live the Mission',
+    time: '19 am',
+  }}
+  date={{
+    day: '19',
+    dayOfWeek: 'thu',
+    month: 'dez',
+  }}
+/>
+```
+
+### Props
+
+<PropsTable component="EventCard" platform="native" />
+
+</Platform>
+</Platforms>
