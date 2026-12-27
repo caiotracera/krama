@@ -9,7 +9,6 @@
     "verify": "pnpm -s lint:all && pnpm -s typecheck && pnpm -s test --changedSince=origin/main --silent",
     "test": "NODE_ENV=test jest --config=./jest/config/config.js",
     "test:coverage": "NODE_ENV=test jest --config=./jest/config/config.js --coverage --ci",
-    "pretest": "lerna run prebuild",
     "test:native": "NODE_ENV=test jest --config=./jest/config/native.js",
     "test:helpers": "NODE_ENV=test jest --config=./jest/config/helpers.js",
     "test:system": "NODE_ENV=test jest --config=./jest/config/system.js",
